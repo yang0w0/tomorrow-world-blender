@@ -17,7 +17,32 @@ GATES = (
     ("viewport_performance", "interactive_in_scope"),
     ("reopen_and_package", None),
 )
-FLAGS = frozenset(flag for _, flag in GATES if flag)
+FLAGS = frozenset(flag for _, flag in GATES if flag) | {"photo_reference_in_scope"}
+PHOTO_RECORDS = ("calibration", "reference_outline", "matched_render", "overlay", "visibility", "finding")
+
+
+def nonempty(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def distinct_ids(records, minimum):
+    return (isinstance(records, list) and len(records) >= minimum and
+            all(nonempty(value) for value in records) and len(set(records)) == len(records))
+
+
+def photo_check_issue(manifest, row):
+    needed, checks = manifest.get("required_photo_checks"), row.get("photo_checks")
+    if not distinct_ids(needed, 1) or not isinstance(checks, dict) or set(needed) != set(checks):
+        return "requires complete frozen view × region photo calibration and overlay records"
+    for key in needed:
+        check = checks[key]
+        if (not isinstance(check, dict) or check.get("status") != "pass" or
+            check.get("candidate") != manifest["candidate"] or
+            check.get("method") not in ("camera", "plane") or not distinct_ids(check.get("anchors"), 4)
+            or not all(nonempty(check.get(field)) for field in PHOTO_RECORDS)
+            or check["matched_render"] == check["overlay"]):
+            return f"photo check {key} must pass with same-candidate calibration and distinct overlay evidence"
+    return None
 
 
 def check_depth(ids, checks):
@@ -55,6 +80,8 @@ def audit(manifest, load_multiview=None):
     flags, records = manifest["scope"], manifest["gates"]
     if set(flags) != FLAGS or any(type(flag) is not bool for flag in flags.values()):
         raise ValueError("declare all applicability flags as booleans before testing")
+    if flags["strict_photo_match"] and not flags["photo_reference_in_scope"]:
+        raise ValueError("strict photo matching requires photo calibration records")
     if not all(isinstance(records.get(name, {}), dict) for name, _ in GATES):
         raise ValueError("each gate must be an object")
     if set(records) - {name for name, _ in GATES}:
@@ -80,6 +107,8 @@ def audit(manifest, load_multiview=None):
         if (not issue and name == "component_and_junction_geometry" and
                 ("depth_ids" in manifest or "depth_checks" in row)):
             issue = check_depth(manifest.get("depth_ids"), row.get("depth_checks"))
+        if not issue and name == "matched_view_geometry" and flags["photo_reference_in_scope"]:
+            issue = photo_check_issue(manifest, row)
         if not issue and name == "independent_multiview" and applicable:
             if load_multiview is None or not row.get("record"):
                 issue = "requires the separately checked strict multiview record"

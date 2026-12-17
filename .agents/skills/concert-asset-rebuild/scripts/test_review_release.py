@@ -6,8 +6,17 @@ from test_review_multiview import fixture as multi
 def fixture(strict=False):
     scope = dict.fromkeys(FLAGS,False)
     scope["strict_photo_match"] = strict
+    scope["photo_reference_in_scope"] = strict
     return {"candidate":"release-candidate-hash","scope":scope,
-            "gates":{name:({"status":"pass","evidence":["audit-01"]}
+            **({"required_photo_checks":["front.region"],
+                } if strict else {}),
+            "gates":{name:({"status":"pass","evidence":["audit-01"],
+                            **({"photo_checks":{"front.region":{"status":"pass","candidate":"release-candidate-hash",
+                                  "method":"plane","anchors":["a","b","c","d"],
+                                  "calibration":"corners.json","reference_outline":"board#source",
+                                  "matched_render":"board#model","overlay":"board#overlay",
+                                  "visibility":"visible-mask","finding":"local QA receipt"}}}
+                               if strict and name == "matched_view_geometry" else {})}
                            if flag is None or scope[flag] else
                            {"status":"not-applicable","reason":"approved static geometry sample",
                             "evidence":["scope-01"]}) for name,flag in GATES}}
@@ -45,6 +54,29 @@ class ReleaseTest(unittest.TestCase):
         m=multi()
         m["strict"]["shape"]["conflicts"]=[{"issue":"unexplained edge"}]
         self.assertEqual(audit(d, lambda _:m)["blocking"],["independent_multiview"])
+    def test_photo_before_after_without_overlay_is_blocked(self):
+        d=fixture(True)
+        row=d["gates"]["matched_view_geometry"]["photo_checks"]["front.region"]
+        row["overlay"]=row["matched_render"]
+        self.assertIn("matched_view_geometry",audit(d)["blocking"])
+
+    def test_failed_or_stale_photo_check_cannot_pass(self):
+        for field,value in (("status","unverified"),("candidate","older"),("anchors",["a","a","c","d"])):
+            d=fixture(True)
+            d["gates"]["matched_view_geometry"]["photo_checks"]["front.region"][field]=value
+            self.assertIn("matched_view_geometry",audit(d)["blocking"])
+
+    def test_missing_required_view_is_blocked(self):
+        d=fixture(True)
+        d["required_photo_checks"].append("side.region")
+        self.assertIn("matched_view_geometry",audit(d)["blocking"])
+
+    def test_strict_photo_scope_cannot_be_waived(self):
+        d=fixture(True)
+        d["scope"]["photo_reference_in_scope"]=False
+        with self.assertRaises(ValueError):
+            audit(d)
+
     def test_unknown_checkbox_cannot_replace_gates(self):
         d=fixture()
         d["gates"]["global_score"]={"status":"pass","evidence":["99%"]}

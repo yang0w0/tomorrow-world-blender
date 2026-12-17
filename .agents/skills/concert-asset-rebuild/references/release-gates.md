@@ -18,7 +18,9 @@
 
 **执行是 AND，不是投票或总分。** 可以准备下一步资料，但未完成前一关，不解锁会掩盖其问题的下一步加工。任何一关、任一必须核验角度或子项失败或缺测，保留上一已交版本，把当前版记为候选；修完重跑失败关和所有受影响的下游关。未复验的不沿用旧版的通过状态。样稿可标注「未验收预览」，不可标成最终成品，不得发布到正式发行渠道。
 
-用 `python scripts/review_release.py manifest.json` 做交付记录检查。清单中 `candidate` 为此次候选版本或摘要，`scope` 明确声明 `appearance_in_scope`、`animated_in_scope`、`strict_photo_match`、`interactive_in_scope` 四个布尔值。涉及几何层级且有定量依据时，按[层级记录格式](depth-relations.md)填入 depth_ids 和 depth_checks。只有定性证据时逐对记录已知与未知，不能将未测退距判作通过。九关 ID 见下方，每条记录需有 `status` 和非空 `evidence`（记录、图或测试报告编号）；条件项范围外必须 `"status":"not-applicable"` 并附 `reason` 和范围证据。
+**照片交付关卡。** 在冻结范围时列出必验的「机位 × 区域」编号。保持原始画幅，先用不参与精修的稳定地标配准并记录残差；近似共面的图案可用分布在外框的四个非共线点作平面变换，不能把同一个变换套给有深度的其他部件。输出可见实拍描线、同机位同尺度的模型图、实际叠图、遮挡标注和局部差异判定。每个区域单独给结果，不能用总平均掩盖错位。看不见的关键位置若无独立证据仍记未验；不得硬描。发送验收预览时，随图一并标明结果和剩余差异。
+
+用 `python scripts/review_release.py manifest.json` 做交付记录检查。清单中 `candidate` 为此次候选版本或摘要，`scope` 明确声明 `appearance_in_scope`、`animated_in_scope`、`strict_photo_match`、`interactive_in_scope` 以及 `photo_reference_in_scope`，共五个布尔值。涉及几何层级且有定量依据时，按[层级记录格式](depth-relations.md)填入 depth_ids 和 depth_checks。只有定性证据时逐对记录已知与未知，不能将未测退距判作通过。九关 ID 见下方，每条记录需有 `status` 和非空 `evidence`（记录、图或测试报告编号）；条件项范围外必须 `"status":"not-applicable"` 并附 `reason` 和范围证据。
 
 ```
 reference_and_scope
@@ -31,5 +33,7 @@ independent_multiview
 viewport_performance
 reopen_and_package
 ```
+
+使用照片作几何依据时，设 `photo_reference_in_scope: true`；严格照片复刻必须为 true。根字段 `required_photo_checks` 是事先冻结的编号数组（如 `["front.region-a","oblique.region-a"]`），`matched_view_geometry.photo_checks` 必须恰好覆盖这些编号。每项附 `candidate`（与清单候选一致）、`status: "pass"`、`method`（`"camera"` 或 `"plane"`）、`anchors`（至少四个互不相同的稳定地标编号），以及非空的 `calibration`、`reference_outline`、`matched_render`、`overlay`、`visibility`、`finding` 证据引用。后几项可引用同一对照板的不同区域，模型截图和叠图要分开指认。脚本核查记录，不代替人工检查图像与误差。
 
 严格复刻时，`independent_multiview` 还要填写 `record`（清单同目录内证据 JSON 的相对路径）；脚本实际执行严格多视角记录校验，不能手写「通过」跳过。退出 1 表示至少一关阻断，退出 2 表示记录不合法。脚本检查人工审查记录，不自己判断叠图长得像不像；人工需打开清单引用的证据。不把未经授权的实拍资料随项目发布。

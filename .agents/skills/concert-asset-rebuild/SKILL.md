@@ -2,7 +2,7 @@
 name: concert-asset-rebuild
 description: Build, revise, and verify editable 3D models or scenes in Blender, from individual components to large multi-zone environments. Use for reference research, modeling from photos or dimensions, surface ownership, depth layers, proportions and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
 metadata:
-  version: "1.3.0"
+  version: "1.3.1"
 ---
 
 # 通用 Blender 建模与精修
@@ -17,6 +17,8 @@ metadata:
 - **现有模型精修**：复制基线并圈定改动范围；按[精修流程](references/revision-workflow.md)定位误差，再对编辑区走完粗分色、大形、分块、原图材质与叠图流程，复查邻件和保护区。只改一处时，「从头核对」不等于重建整个资产。
 
 两条路径都按下列步骤执行；任一适用项失败、缺证据或未复验，只算候选，不得当成品发布。
+
+**先校准，再发图。** 凡是照片驱动的复刻或精修，发任何用于判断「像不像」的预览前，先用不参与改动的地标校准机位与尺度，发原图、模型和实际叠图，标明通过、失败和遮挡未验。只有用户明确要看未校准过程稿，才单独给图并在图与消息中标「未校准，不用于验收」。模型改前/改后图、作品图或仅并排原图都不能替代叠图。要发布同一候选成品，还须跑[交付门槛](references/release-gates.md)，通过全部适用关卡。
 
 **只有一张图也能开始。** 先判断这张图能约束什么，以可见投影构建可编辑的最简三维体块。若相机或深度无法确定，记录假设和待补视角，只交「单视图重建候选」，不能把未观测部分算通过。按[从图片到三维展示与人工审图](references/photo-to-3d-review.md)输出原图逐段描边、同机位模型叠图及换机位展示；有更多参考时逐张按同一套方法核对，不限物体类别、主色或材质。
 
