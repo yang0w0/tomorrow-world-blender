@@ -1,9 +1,11 @@
 ---
 name: concert-asset-rebuild
-description: Rebuild and validate editable Blender replicas of the Tomorrow World concert visual assets. Use when asked to correct the stage, costume or Revive 09 prop from reference photos or video, adjust component proportions, or publish a verified revision to the same GitHub repository.
+description: Rebuild and validate editable Blender replicas of the Tomorrow World concert visual assets. Use when asked to correct the stage, costume or giant stage mech prop from reference photos or video, adjust component proportions, or publish a verified revision to the same GitHub repository.
 ---
 
 # 明日世界 Blender 资产精修
+
+工程、图注与新发行版统一写「巨型机甲」。实拍照片中可确证的印字和编号属于道具表面，不当作项目名称。
 
 1. **锁定基线。** 找到用户选中的版本或同一资产最新已发布的 `.blend`，先重新打开验证。只在副本中动单个部件；舞台、独立模型和旧发行版不要相互覆盖。
 2. **按角度取证。** 正面定轮廓和零件间距，侧／斜侧看厚度、投影重叠与真实留空，背面看接合，白底或中性光看配色。晚场变体不套进基础版。基于图片估算的只叫图像比例。未证实的暗面、内部和遮挡要明确留空或标记。
