@@ -30,3 +30,10 @@ python scripts/review_images.py groups photo.png roi.png palette.json coarse/
 python scripts/review_images.py overlay photo.png blender.png photo-mask.png blender-mask.png checks/ --ignore hidden.png
 ```
 掩膜白色代表有效前景；`hidden.png` 白色代表不参与。程序拒绝尺寸不一致，不自动配准。输出橙线为原图、青线为模型、浅绿为线重合；`report.json` 给可见掩膜 IoU、各自独有像素、外框和外框中心偏移。不自动判断材料，不用它代替人工证据审核；色组拆分需要分开画 ROI 或手动描边。
+
+### 两种颜色或材质交界单独验收
+主体外轮廓过关不等于内部交界正确。先按实际部件或材质把相邻 A、B 分开描成互不重叠的可见掩膜。先排掉暗影、彩灯、涂鸦、曝光变化与真正的孔洞，并用其他视角确认归属；配准仍用目标外的固定地标。照片的颜色只协助选区，不能在几何验收时凭字面 RGB 强制两块同色。用部件 ID 或人工审核的素材分区输出 Blender 的同画幅 A、B 掩膜。
+```bash
+python scripts/review_boundary.py photo.png render.png photo-A.png photo-B.png render-A.png render-B.png joint-check/ --budget-px 2 --ignore hidden.png
+```
+这里的 2 px 只是用法示例，不是验收标准。工具仅描 A 靠 B 的边，不把两块整体的外围、照片涂鸦或遮挡边当接缝；会拒绝同张图上 A/B 互相覆盖或无可见接缝。叠图分别显示原照、渲染与精确重合像素；报告同时给出「原照落在模型容差内」和「模型落在原照容差内」比例，防止一段多出来或被漏描却被单向分数掩盖。逐张再看弧顶、两端、四分点、转折及哪一侧退进；整体平均分不能代替局部检查。
