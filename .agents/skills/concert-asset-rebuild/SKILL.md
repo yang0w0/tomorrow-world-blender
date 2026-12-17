@@ -1,8 +1,8 @@
 ---
 name: concert-asset-rebuild
-description: Build, revise, and verify editable 3D models or scenes in Blender. Use for reference research, modeling from photos or dimensions, component proportions, shape and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
+description: Build, revise, and verify editable 3D models or scenes in Blender, including large venues, concert stages, architectural layouts and multi-zone environments. Use for reference research, modeling from photos or dimensions, component proportions, shape and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # 通用 Blender 建模与精修
@@ -10,6 +10,8 @@ metadata:
 此目录为项目内副本，见 [主维护仓库与对应版本](UPSTREAM.md)。
 
 不按项目名或材质换流程。单体、角色、道具或大型场景都走一条线：**取证与粗分色 → 大形粗模（MVP）→ 分块精修 → 材质与表现 → 同机位核验 → 交付**。只增加当前需求用得到的精度和检查。 **验收逐关通过，不做平均分。** 按[发布关卡](references/release-gates.md)留下每一步的证据；任一适用项失败、缺证据或未复验，当前只算候选，不能发布为成品。
+
+**整场与跨区改动**　搭建舞台、场馆、街区等多区域场景或改动其布局、标高、视线时，开始前读[大型场景与舞台搭建](references/large-scenes.md)。先以全场平面、纵横剖面和观众视角锁定各区关系，再对区内单件执行下列精修。只修局部时保留邻区接口和全景复验，不重建无关区域。
 
 1. **明确基准。** 先定用途、主要观察距离、要交付的文件、哪些不能改。返工先打开旧版并留副本。按版本、角度和可见部位整理用户图、可信图文或视频时码；同一角度也要独立交叉核对：重要形体的有效角度组至少两份独立、可见的素材，不拿同一视频多帧凑数。没有可确认的深度、背面或实物尺寸就标出来，不用猜测填成事实。
 2. **先交得出大形粗模，再做细节。** 参考保留原图，另做[粗分色和几何截图的核对副本](references/image-blockout-review.md)；仅在同一色系确属同一主体或部件时，把明暗暂合成一块便于描大形，留住真正的边界、孔洞和遮挡。先用简单体块与少量截面确认主体、邻件、空隙、长宽高关系及位置；先锁正面、侧面及关键斜面的轮廓，通过了才加饰件、绒毛或材质。从主要角度锁外轮廓、朝向、支点和留白，再对齐邻件。按同一投影先比较每个件自己的宽高，再比较相邻件的倍数和同高线，最后用全高或主宽复核总比例。先定边缘走向、凹凸和开口，再量数；用一个共同分母比较不同版本。例如 A 件宽是 B 件的 1.5 倍，A 件底沿与 C 件上缘近同高，记录地标和差值。建议用「分件｜宽高或比例｜边界／对齐｜来源｜待验证」做小表。正面看高宽，第二视角看厚度、交叠与缝；不同机位的像素不能直接相除。列出每一处可见或影响变形的[连接口](references/junction-review.md)，分别定连续、贴合、留缝或活动；每拼合一对就验收两侧结构与材质，不留到总装后。有精确复刻要求时，按[三层地标联验](references/landmark-fit.md)同时记录轮廓内位置、邻件尺寸和跨区对齐；宽、高、厚分开校准，而不是锁纵横比硬拉。
