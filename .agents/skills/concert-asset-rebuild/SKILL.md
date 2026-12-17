@@ -1,9 +1,13 @@
 ---
 name: concert-asset-rebuild
 description: Build, revise, and verify editable 3D models or scenes in Blender. Use for reference research, modeling from photos or dimensions, component proportions, shape and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
+metadata:
+  version: "1.0.1"
 ---
 
 # 通用 Blender 建模与精修
+
+此目录为项目内副本，见 [主维护仓库与对应版本](UPSTREAM.md)。
 
 不按项目名或材质换流程。单体、角色、道具或大型场景都走一条线：**取证与粗分色 → 大形粗模（MVP）→ 分块精修 → 材质与表现 → 同机位核验 → 交付**。只增加当前需求用得到的精度和检查。 **验收逐关通过，不做平均分。** 按[发布关卡](references/release-gates.md)留下每一步的证据；任一适用项失败、缺证据或未复验，当前只算候选，不能发布为成品。
 
