@@ -2,7 +2,7 @@
 name: concert-asset-rebuild
 description: Build, revise, and verify editable 3D models or scenes in Blender, from individual components to large multi-zone environments. Use for reference research, modeling from photos or dimensions, surface ownership, depth layers, proportions and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
 metadata:
-  version: "1.3.2"
+  version: "1.3.3"
 ---
 
 # 通用 Blender 建模与精修
@@ -17,6 +17,8 @@ metadata:
 - **现有模型精修**：复制基线并圈定改动范围；按[精修流程](references/revision-workflow.md)定位误差，再对编辑区走完粗分色、大形、分块、原图材质与叠图流程，复查邻件和保护区。只改一处时，「从头核对」不等于重建整个资产。
 
 两条路径都按下列步骤执行；任一适用项失败、缺证据或未复验，只算候选，不得当成品发布。
+
+**多图先用于建模和精修，不是只在最后验收。** 有多张实拍时，动网格前先完成[多图建模与迭代](references/multiview-modeling.md)：拆分施工图与独立留出图，在锁定的机位上标明每张施工图实际约束哪些部位及属性。先校正主视图的可见大形，再在同一三维模型里用其他可靠机位补深度、转折和不可见面；每轮修改都回查主视图与受影响机位。没有实际修改与回查记录，仅拿旧版做多图叠比称为「诊断」，不能算完成这一阶段。候选冻结后，才用留出图独立验收。
 
 **遮挡段不计分，也不拦截。** 逐机位标注已确认的遮挡，仅验目标件实际可见、能可靠测量的边。可见处达标即可通过；所有参考都被挡的段落可排除，不必无限找图，也不声称已复刻。其他机位若能看见，同一段就在该机位正常验。可见错位、归属不明或校准失败不能当遮挡排除。
 
