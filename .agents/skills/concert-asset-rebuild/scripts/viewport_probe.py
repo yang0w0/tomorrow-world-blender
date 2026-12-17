@@ -78,13 +78,13 @@ def bench(a):
         if not is_gui:
             gpu.init()
             off = gpu.types.GPUOffScreen(w, h)
-            camera = scene.camera
-            if camera is None:
-                raise RuntimeError("offscreen mode uses the scene camera lens")
-            if camera.data.type != "PERSP":
-                raise RuntimeError("offscreen mode requires a perspective scene camera")
-            projection = camera.calc_matrix_camera(bpy.context.evaluated_depsgraph_get(),
-                                                  x=w, y=h, scale_x=1, scale_y=1)
+            # Use a fixed perspective projection from the saved viewport lens.
+            # This exercises navigation even in scenes with orthographic or no cameras.
+            near, far = sp.clip_start, sp.clip_end
+            fx = 2 * sp.lens / 36.0
+            projection = Matrix(((fx, 0, 0, 0), (0, fx*w/h, 0, 0),
+                                 (0, 0, -(far+near)/(far-near), -2*far*near/(far-near)),
+                                 (0, 0, -1, 0)))
         for action in ("orbit", "pan", "zoom"):
             times = []
             for i in range(a.warmup + a.samples):
@@ -116,7 +116,7 @@ def bench(a):
                     driver=gpu.platform.version_get(), display=[w, h],
                     frame=scene.frame_current, shading=a.shading, overlays=False,
                     view_location=list(start[0]), view_rotation=list(start[1]),
-                    view_distance=start[2], lens_mm=sp.lens if is_gui else scene.camera.data.lens,
+                    view_distance=start[2], lens_mm=sp.lens, projection="gui perspective" if is_gui else "fixed 36 mm reference gate",
                     warmup=a.warmup, timings=results)
     finally:
         if off is not None:

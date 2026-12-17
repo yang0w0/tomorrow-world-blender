@@ -6,5 +6,5 @@
    ```sh
    blender FILE.blend --python-exit-code 1 -P scripts/viewport_probe.py -- --mode gui
    ```
-   离屏对照：`blender -b FILE.blend --python-exit-code 1 -P scripts/viewport_probe.py -- --mode offscreen`。这只测同环境重绘开销，不是用户硬件的交互帧率。没有帧时就明确只核了复杂度。
+   离屏对照：`blender -b FILE.blend --python-exit-code 1 -P scripts/viewport_probe.py -- --mode offscreen`。离屏使用保存的视口焦距与固定透视门幅，可测正交相机或无相机工程；只对照同环境重绘开销，不代表用户硬件的交互帧率。没有帧时就明确只核了复杂度。
 4. 用约定相机、帧、分辨率、引擎和质量设置渲染关键画面复查，验证必要的材质、阴影和动态效果没有被编辑模式优化删掉。报告试验环境、指标、掉帧位置和仍待本机确认的项目。
