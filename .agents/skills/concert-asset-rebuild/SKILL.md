@@ -1,15 +1,12 @@
 ---
 name: concert-asset-rebuild
-description: Rebuild and validate editable Blender replicas of the Tomorrow World concert visual assets. Use when asked to correct the stage, costume or giant stage mech prop from reference photos or video, adjust component proportions, or publish a verified revision to the same GitHub repository.
+description: Research, build, compare and publish editable Blender concert replicas and standalone assets. Use for photo or video reference libraries, plush mascots and fur grooming, hard-surface stage props, stage and stadium construction, animated lighting or ribbons, and smooth viewport navigation without reducing final render quality.
 ---
 
-# 明日世界 Blender 资产精修
+# 明日世界 Blender 复刻与验收
 
-工程、图注与新发行版统一写「巨型机甲」。实拍照片中可确证的印字和编号属于道具表面，不当作项目名称。
-
-1. **锁定基线。** 找到用户选中的版本或同一资产最新已发布的 `.blend`，先重新打开验证。只在副本中动单个部件；舞台、独立模型和旧发行版不要相互覆盖。
-2. **按角度取证。** 正面定轮廓和零件间距，侧／斜侧看厚度、投影重叠与真实留空，背面看接合，白底或中性光看配色。晚场变体不套进基础版。基于图片估算的只叫图像比例。未证实的暗面、内部和遮挡要明确留空或标记。
-3. **先比局部比例，再做整体验证。** 用 [比例记录与迭代清单](references/review.md)；需要逐件记量，可用 `scripts/normalize_landmarks.py`。把母件拆成可编辑子件，独立打光和取景，量同一张图中的相邻部件，再把子件接回总装。不要用一个全局缩放补偿多个局部比例。原本透空的地方不要加黑片假装阴影；单独看前、斜和背面有没有穿插。
-4. **材质后置。** 先确认几何，再单测粗糙度、边缘磨损、布绒和遮挡。运动视口与最终渲染分开；毛层、彩带和高成本特效默认可关闭导航，但最终渲染可见。不要以无 GPU 的静态计数冒充实测帧率。
-5. **复开、比图、再交付。** 对比同一灯光、机位、焦距、取景与分辨率；至少给一个部件特写和一个整体验证。用 `blender -b ASSET.blend --python-exit-code 1 -P scripts/audit_blend.py -- --standalone` 检查独立模型，舞台资源不用 `--standalone`（分别检查依赖和性能）。对硬表面或独立软附件另执行[上游 QA 和剪影检查](references/upstream-qa.md)。汇报哪些部件变了、哪些不变及仍不确定之处。
-6. **版本化发布。** 用户授权发布项目修订时，把编辑版和校验文件放新 Release；私有附件和抽帧不进发行包，也不嵌入工程。对照公开链接能下载且摘要匹配后才说上传成功。每次按用户反馈修订模型时同步更新 Skill 的检查项或比例记录；只改有新证据、且确实影响后续工作的条目。不需要等待定时任务再开始。
+1. **锁定版本与参考。** 重新打开用户指定或最新已验证的 .blend，只在副本中做事。按 [资料与比对](references/reference-library.md) 建素材索引，用户指定的照片先用。没有足够视角的细节不要猜成已确认；不能把图像比例说成实测尺寸。
+2. **按工作类型建模。** 先卡大形、位置和留空，再拆可编辑部件。棉绒玩偶读 [绒毛与织物](references/plush-groom.md)；主舞台、灯光、彩带、中控和鸟巢读 [舞台搭建](references/stage-build.md)；巨型机甲按 [部件比例](references/review.md) 与 [硬表面 QA](references/upstream-qa.md)。工程、图注和发行版统一写「巨型机甲」。三个玩偶与巨型机甲各自保留独立工程；舞台版是另一个文件。
+3. **先验形、再上材质、最后合场。** 用同一机位、焦距、光线、取景和分辨率出前后图；先查轮廓、相对位置、真实缝隙与遮挡，再查绒毛、做旧、光色和阴影。正面＋斜侧是最低交叉检查；用户指定角度单独对照。归一化部件比例可用 `scripts/normalize_landmarks.py`。
+4. **视角流畅与最终画质分别验。** 按 [视口与渲染验收](references/viewport-performance.md) 测旋转、平移和缩放，不用面数替代帧时。毛层、喷彩带、光束、观众细节用分层和代理保证编辑；独立用既定 F12 相机、4K 和质量设置验最终渲染，不能为了流畅删掉渲染内容。云端软件渲染不冒充用户 Windows 的交互成绩。
+5. **复开并发布。** 用 `blender -b FILE.blend --python-exit-code 1 -P scripts/audit_blend.py -- --standalone` 检查独立模型；舞台去掉 `--standalone`，另外验证相机、动画和依赖。确认公开范围后，按用户授权发同一仓库的新 Release；不覆盖旧版、不把私人附件或抽帧打包/嵌入。核对公开资产大小与 SHA-256，再报告改动、保留项及待验证点。
