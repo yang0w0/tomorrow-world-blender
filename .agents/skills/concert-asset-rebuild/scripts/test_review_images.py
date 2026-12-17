@@ -3,20 +3,20 @@ from PIL import Image, ImageDraw
 from review_images import coarse, count, overlay
 
 class ReviewImagesTest(unittest.TestCase):
-    def test_red_hue_wrap_groups_bright_and_dark(self):
+    def test_cyclic_hue_wrap_groups_bright_and_dark(self):
         im=Image.new('RGB',(7,1))
         im.putdata([(255,0,24),(206,52,58),(98,15,20),(255,17,0),(205,210,221),(9,1,3),(33,155,44)])
-        _, groups, unknown=coarse(im,Image.new('L',im.size,255),{'red':{'hue':[[345,20]],'display':'#dd3344'}})
-        self.assertEqual(list(groups['red'][0].getdata()),[255,255,255,255,0,0,0])
+        _, groups, unknown=coarse(im,Image.new('L',im.size,255),{'A':{'hue':[[345,20]],'display':im.getpixel((0,0))}})
+        self.assertEqual(list(groups['A'][0].tobytes()),[255,255,255,255,0,0,0])
         self.assertEqual(count(unknown),3)
 
     def test_overlapping_groups_are_not_assigned_by_order(self):
-        im=Image.new('RGB',(2,1),'red')
+        im=Image.new('HSV',(2,1),(0,255,255)).convert('RGB')
         roi=Image.new('L',im.size); roi.putpixel((0,0),255)
-        c={'x':{'hue':[[355,15]],'display':'red'},'y':{'hue':[[0,20]],'display':'pink'}}
+        c={'x':{'hue':[[355,15]],'display':im.getpixel((0,0))},'y':{'hue':[[0,20]],'display':im.getpixel((1,0))}}
         _, groups, unknown=coarse(im,roi,c)
         self.assertEqual([n for _,n in groups.values()],[0,0])
-        self.assertEqual(list(unknown.getdata()),[255,0])
+        self.assertEqual(list(unknown.tobytes()),[255,0])
 
     def test_shift_changes_shape_overlap_and_center(self):
         im=Image.new('RGB',(20,20))

@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | 1 | 范围与基准 | 源图、同款/姿态与来源清单；或尺寸/设计约束。冻结必验项和旧版。 |
 | 2 | 大形粗模与比例 | 无重材质的多面图，主体/分件比例和对齐地标；粗模没过不加细节。 |
-| 3 | 局部轮廓与连接处 | 逐组件测轮廓、留空、位置和接合；内外边界分开，逐件保存；照片验收先标[边线归属与遮挡](occlusion-ownership.md)，关键被挡边无独立证据则未验；疑似鼓包的连续曲面保存[无遮挡截面与高光复核](surface-fairness.md)，不用大区域抵消小错误。 |
+| 3 | 局部轮廓与连接处 | 涉及层级时按[深度关系](depth-relations.md)核承载面、法向、退距、接触和前后顺序，关键关系未知则未验。逐组件测轮廓、留空、位置和接合；内外边界分开，逐件保存；照片验收先标[边线归属与遮挡](occlusion-ownership.md)，关键被挡边无独立证据则未验；疑似鼓包的连续曲面保存[无遮挡截面与高光复核](surface-fairness.md)，不用大区域抵消小错误。 |
 | 4 | 材质与灯光（条件项） | 中性照明的材质核对；有现场灯光要求再核现场效果。 |
 | 5 | 动画与特效（条件项） | 关键时刻和代表姿态回放，视情况核穿插与动态开关。 |
 | 6 | 同视角几何 | 锁机位、尺度和姿态后对照设计基准；照片复刻需逐张输出原图描线、同机位截图和实际叠图。颜色或材质分区各自描掩膜，内部交界另外叠核。每个可辨的真实异色区域按[分色逐区验收](secondary-color-review.md)在多个可见机位独立核位置、尺寸、比例、形状、轮廓、颜色和材质，不用主体轮廓抵消。遮挡段退出目标轮廓评分，单件真实轮廓与组合遮挡分别验。 |
@@ -18,7 +18,7 @@
 
 **执行是 AND，不是投票或总分。** 可以准备下一步资料，但未完成前一关，不解锁会掩盖其问题的下一步加工。任何一关、任一必须核验角度或子项失败或缺测，保留上一已交版本，把当前版记为候选；修完重跑失败关和所有受影响的下游关。未复验的不沿用旧版的通过状态。样稿可标注「未验收预览」，不可标成最终成品，不得发布到正式发行渠道。
 
-用 `python scripts/review_release.py manifest.json` 做交付记录检查。清单中 `candidate` 为此次候选版本或摘要，`scope` 明确声明 `appearance_in_scope`、`animated_in_scope`、`strict_photo_match`、`interactive_in_scope` 四个布尔值。九关 ID 见下方，每条记录需有 `status` 和非空 `evidence`（记录、图或测试报告编号）；条件项范围外必须 `"status":"not-applicable"` 并附 `reason` 和范围证据。
+用 `python scripts/review_release.py manifest.json` 做交付记录检查。清单中 `candidate` 为此次候选版本或摘要，`scope` 明确声明 `appearance_in_scope`、`animated_in_scope`、`strict_photo_match`、`interactive_in_scope` 四个布尔值。涉及几何层级且有定量依据时，按[层级记录格式](depth-relations.md)填入 depth_ids 和 depth_checks。只有定性证据时逐对记录已知与未知，不能将未测退距判作通过。九关 ID 见下方，每条记录需有 `status` 和非空 `evidence`（记录、图或测试报告编号）；条件项范围外必须 `"status":"not-applicable"` 并附 `reason` 和范围证据。
 
 ```
 reference_and_scope

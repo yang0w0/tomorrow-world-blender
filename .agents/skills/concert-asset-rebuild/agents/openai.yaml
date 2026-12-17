@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Asset Rebuild"
+  short_description: "从单件到多区域场景，用多视角核对布局、形体与材质"
+  default_prompt: "Use $concert-asset-rebuild to rebuild this Blender asset from matched references and validate every applicable release gate."

@@ -53,7 +53,8 @@ def coarse(photo, roi, groups):
         claimed = ImageChops.lighter(claimed, a)
     for name, a in candidates:
         accepted = ImageChops.subtract(a, overlap)
-        im.paste(ImageColor.getrgb(groups[name]["display"]), mask=accepted)
+        display = groups[name]["display"]
+        im.paste(ImageColor.getrgb(display) if isinstance(display, str) else tuple(display), mask=accepted)
         result[name] = (accepted, count(accepted))
     unknown = ImageChops.subtract(roi, ImageChops.subtract(claimed, overlap))
     return im, result, unknown

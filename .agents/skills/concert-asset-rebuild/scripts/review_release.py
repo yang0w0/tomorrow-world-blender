@@ -2,6 +2,7 @@
 """Block release until every applicable, evidenced Blender review stage passes."""
 import argparse
 import json
+import math
 from pathlib import Path
 from review_multiview import review as review_multiview
 
@@ -17,6 +18,37 @@ GATES = (
     ("reopen_and_package", None),
 )
 FLAGS = frozenset(flag for _, flag in GATES if flag)
+
+
+def check_depth(ids, checks):
+    if (not isinstance(ids, list) or not ids or
+            not all(isinstance(k, str) and k.strip() for k in ids) or
+            len(set(ids)) != len(ids) or not isinstance(checks, dict) or set(ids) != set(checks)):
+        return "declare a unique scope and cover every depth relation"
+    for key in ids:
+        item = checks[key]
+        if not isinstance(item, dict):
+            return f"{key}: invalid depth record"
+        kind = item.get("relation")
+        source = item.get("evidence")
+        if not isinstance(source, str) or not source.strip() or kind not in ("coplanar", "offset", "contact", "gap"):
+            return f"{key}: unresolved relation or missing evidence"
+        samples = item.get("distances")
+        target, tol, angle, limit = (item.get(k) for k in ("target", "tolerance", "angle", "angle_limit"))
+        if (not isinstance(samples, list) or not samples or
+                not all(type(v) in (float, int) and math.isfinite(v)
+                        for v in (target, tol, angle, limit, *samples))):
+            return f"{key}: missing or invalid measurements"
+        if tol < 0 or not 0 <= angle <= limit <= 90:
+            return f"{key}: invalid tolerance or orientation mismatch"
+        if kind in ("contact", "coplanar"):
+            if target != 0:
+                return f"{key}: expected a zero target"
+        elif abs(target) <= tol or (kind == "gap" and target < 0):
+            return f"{key}: separation not distinguishable within tolerance"
+        if any(abs(v - target) > tol for v in samples):
+            return f"{key}: local depth mismatch"
+    return None
 
 
 def audit(manifest, load_multiview=None):
@@ -45,6 +77,9 @@ def audit(manifest, load_multiview=None):
                 issue = "must pass with review evidence"
         elif state != "not-applicable" or not isinstance(reason,str) or not reason.strip() or not has_evidence:
             issue = "record why it is out of scope and cite the scope evidence"
+        if (not issue and name == "component_and_junction_geometry" and
+                ("depth_ids" in manifest or "depth_checks" in row)):
+            issue = check_depth(manifest.get("depth_ids"), row.get("depth_checks"))
         if not issue and name == "independent_multiview" and applicable:
             if load_multiview is None or not row.get("record"):
                 issue = "requires the separately checked strict multiview record"
