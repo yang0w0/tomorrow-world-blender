@@ -2,14 +2,19 @@
 name: concert-asset-rebuild
 description: Build, revise, and verify editable 3D models or scenes in Blender, including large venues, concert stages, architectural layouts and multi-zone environments. Use for reference research, modeling from photos or dimensions, component proportions, shape and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # 通用 Blender 建模与精修
 
 此目录为项目内副本，见 [主维护仓库与对应版本](UPSTREAM.md)。
 
-不按项目名或材质换流程。单体、角色、道具或大型场景都走一条线：**取证与粗分色 → 大形粗模（MVP）→ 分块精修 → 材质与表现 → 同机位核验 → 交付**。只增加当前需求用得到的精度和检查。 **验收逐关通过，不做平均分。** 按[发布关卡](references/release-gates.md)留下每一步的证据；任一适用项失败、缺证据或未复验，当前只算候选，不能发布为成品。
+单体、角色、道具和场景共用同一套证据与[九关验收](references/release-gates.md)。按任务范围选入口；**分开的是施工起点，不是验收标准**。
+
+- **从零建造**：没有可用基线，或重做已明确授权。用粗分色和无材质 MVP 验主体、分件和空隙，再逐层细化。
+- **现有模型精修**：复制基线并圈定改动范围；按[精修流程](references/revision-workflow.md)定位误差，再对编辑区走完粗分色、大形、分块、原图材质与叠图流程，复查邻件和保护区。只改一处时，「从头核对」不等于重建整个资产。
+
+两条路径都按下列步骤执行；任一适用项失败、缺证据或未复验，只算候选，不得当成品发布。
 
 **整场与跨区改动**　搭建舞台、场馆、街区等多区域场景或改动其布局、标高、视线时，开始前读[大型场景与舞台搭建](references/large-scenes.md)。先以全场平面、纵横剖面和观众视角锁定各区关系，再对区内单件执行下列精修。只修局部时保留邻区接口和全景复验，不重建无关区域。
 
