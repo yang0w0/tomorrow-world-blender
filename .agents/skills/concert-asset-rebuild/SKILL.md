@@ -1,12 +1,16 @@
 ---
 name: concert-asset-rebuild
-description: Research, build, compare and publish editable Blender concert replicas and standalone assets. Use for photo or video reference libraries, plush mascots and fur grooming, hard-surface stage props, stage and stadium construction, animated lighting or ribbons, and smooth viewport navigation without reducing final render quality.
+description: Build, revise, and verify editable 3D models or scenes in Blender. Use for reference research, modeling from photos or dimensions, component proportions and shape, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
 ---
 
-# 明日世界 Blender 复刻与验收
+# 通用 Blender 建模与精修
 
-1. **锁定版本与参考。** 重新打开用户指定或最新已验证的 .blend，只在副本中做事。按 [资料与比对](references/reference-library.md) 建素材索引，用户指定的照片先用。没有足够视角的细节不要猜成已确认；不能把图像比例说成实测尺寸。
-2. **按工作类型建模。** 先卡大形、位置和留空，再拆可编辑部件。棉绒玩偶读 [绒毛与织物](references/plush-groom.md)；主舞台、灯光、彩带、中控和鸟巢读 [舞台搭建](references/stage-build.md)；巨型机甲按 [部件比例](references/review.md) 与 [硬表面 QA](references/upstream-qa.md)。工程、图注和发行版统一写「巨型机甲」。三个玩偶与巨型机甲各自保留独立工程；舞台版是另一个文件。
-3. **先验形、再上材质、最后合场。** 用同一机位、焦距、光线、取景和分辨率出前后图；先查轮廓、相对位置、真实缝隙与遮挡，再查绒毛、做旧、光色和阴影。正面＋斜侧是最低交叉检查；用户指定角度单独对照。归一化部件比例可用 `scripts/normalize_landmarks.py`。
-4. **视角流畅与最终画质分别验。** 按 [视口与渲染验收](references/viewport-performance.md) 测旋转、平移和缩放，不用面数替代帧时。毛层、喷彩带、光束、观众细节用分层和代理保证编辑；独立用既定 F12 相机、4K 和质量设置验最终渲染，不能为了流畅删掉渲染内容。云端软件渲染不冒充用户 Windows 的交互成绩。
-5. **复开并发布。** 用 `blender -b FILE.blend --python-exit-code 1 -P scripts/audit_blend.py -- --standalone` 检查独立模型；舞台去掉 `--standalone`，另外验证相机、动画和依赖。确认公开范围后，按用户授权发同一仓库的新 Release；不覆盖旧版、不把私人附件或抽帧打包/嵌入。核对公开资产大小与 SHA-256，再报告改动、保留项及待验证点。
+不按项目名或材质换流程。单体、角色、道具或大型场景都走一条线：**取证 → 定尺度和轮廓 → 分件 → 材质与表现 → 验收和交付**。只增加当前需求用得到的精度和检查。
+
+1. **明确基准。** 先定用途、主要观察距离、要交付的文件、哪些不能改。返工先打开旧版并留副本。按版本、角度和可见部位整理用户图、可信图文或视频时码；同一视频多帧不是独立来源。没有可确认的深度、背面或实物尺寸就标出来，不用猜测填成事实。
+2. **先大形，后分件。** 从主要角度锁外轮廓、朝向、支点和留白，再对齐邻件。按同一投影先比较每个件自己的宽高，再比较相邻件的倍数和同高线，最后用全高或主宽复核总比例。先定边缘走向、凹凸和开口，再量数；用一个共同分母比较不同版本。例如 A 件宽是 B 件的 1.5 倍，A 件底沿与 C 件上缘近同高，记录地标和差值。建议用「分件｜宽高或比例｜边界／对齐｜来源｜待验证」做小表。正面看高宽，第二视角看厚度、交叠与缝；不同机位的像素不能直接相除。明确各部件是连接、贴合还是分开，保持可编辑。可选用 `scripts/normalize_landmarks.py` 计算图内比例。
+3. **逐项增加表现。** 轮廓过关后，再查边缘、接缝、材质变化和光影。只针对材质添加必要手段：硬壳用有根据的折面、倒角或磨损；布或绒先做体积、缝片与软轮廓，再用纤维表现；大型场景把可重复单元实例化。动作、灯光与特效若在范围内就分组控制，静态项目跳过。这些是同一流程的选择，不要求硬表面模型做梳毛，也不要求绒面使用硬壳拓扑标准。
+4. **用可重复的检查验收。** 同机位、焦距、光线、构图出改前改后：先看整体，再看重点局部，再换一个角度查穿插、阴影与边缘。对局部几何有疑问才跑[只读几何 QA](references/upstream-qa.md)。交互场景按[性能验收](references/viewport-performance.md)测绕转、平移、缩放；编辑时的代理与低毛量不能改变最终渲染。注明实际测试机器、场景配置和未测项目，离屏重绘或三角数不代表本机帧率。
+5. **复开交付。** 验证可编辑结构、依赖和约定输出；可用 `scripts/audit_blend.py` 列清单。独立交付加 `--standalone` 检查外部依赖；只有项目明确不能带媒体才加 `--no-media`，需要相机才加 `--require-camera`。发布保留旧版本，只发布获授权的资产，不误传参考源。核对可下载和文件校验值，并用同一张变更表交代已改、未改、未证实。
+
+验收标准取决于用途和证据：单张照片优先对齐可见投影，不冒充实物测绘；有可靠多视角或尺寸再约束三维结构。不用增加面数替代修正形状。
