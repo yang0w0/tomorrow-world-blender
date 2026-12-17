@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>车身花色对照</title><style>body{max-width:900px;margin:3% auto;background:#15121b;color:#fff;padding:16px;font:16px system-ui}section{position:relative;aspect-ratio:800/570}img{position:absolute;width:100%}input{width:65%;accent-color:orange}button{padding:9px;background:#ffb755;border:none;border-radius:5px}</style>
+<h2>广州跨年 · 车身花色</h2>
+<button onclick="view('F6')">近景</button> <button onclick="view('侧视')">侧视</button> <button onclick="view('斜后')">斜后</button>
+<p>V08 <input type="range" aria-label="左右版本分隔线" value="50" oninput="document.getElementById('old').style.clipPath='inset(0 '+(100-this.value)+'% 0 0)'"> V09</p>
+<section><img id="new" src="F6-09.png"><img id="old" src="F6-08.png" style="clip-path:inset(0 50% 0 0)"></section>
+<script>function view(n){document.getElementById('old').src=n+'-08.png';document.getElementById('new').src=n+'-09.png'}</script></html>
