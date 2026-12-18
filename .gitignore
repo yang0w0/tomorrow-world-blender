@@ -1,0 +1,6 @@
+/明日世界/work/
+/明日世界/outputs/*
+!/明日世界/outputs/Tomorrow-Arc-Smooth.blend
+/大娱乐家-广州跨年-20241231/本地制作/
+*.blend[0-9]*
+__pycache__/
