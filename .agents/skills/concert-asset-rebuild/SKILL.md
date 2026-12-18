@@ -2,7 +2,7 @@
 name: concert-asset-rebuild
 description: Build, revise, and verify editable 3D models or scenes in Blender, from individual components to large multi-zone environments. Use for reference research, modeling from photos or dimensions, surface ownership, depth layers, proportions and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
 metadata:
-  version: "1.3.4"
+  version: "1.3.5"
 ---
 
 # 通用 Blender 建模与精修
@@ -21,6 +21,8 @@ metadata:
 **多图先用于建模和精修，不是只在最后验收。** 有多张实拍时，动网格前先完成[多图建模与迭代](references/multiview-modeling.md)：拆分施工图与独立留出图，在锁定的机位上标明每张施工图实际约束哪些部位及属性。先校正主视图的可见大形，再在同一三维模型里用其他可靠机位补深度、转折和不可见面；每轮修改都回查主视图与受影响机位。没有实际修改与回查记录，仅拿旧版做多图叠比称为「诊断」，不能算完成这一阶段。候选冻结后，才用留出图独立验收。
 
 **遮挡段不计分，也不拦截。** 逐机位标注已确认的遮挡，仅验目标件实际可见、能可靠测量的边。可见处达标即可通过；所有参考都被挡的段落可排除，不必无限找图，也不声称已复刻。其他机位若能看见，同一段就在该机位正常验。可见错位、归属不明或校准失败不能当遮挡排除。
+
+**硬门槛：先认件，再锁机位，最后才匹对。** 逐图给目标、相邻件和遮挡件独立编号；用不参与改动、跨多个方向和深度的稳定地标拟合，并用未参与拟合的地标验机位。裁切、尺度、朝向、部件身份和留出误差未通过前，不画验收轮廓、不用目标做相机拟合、不用叠图引导挪件或填空。多个解释都成立时记「机位未锁」，改找独立角度。
 
 **先校准，再发图。** 凡是照片驱动的复刻或精修，发任何用于判断「像不像」的预览前，先用不参与改动的地标校准机位与尺度，发原图、模型和实际叠图，标明可见区通过或失败，以及哪些遮挡段已排除。只有用户明确要看未校准过程稿，才单独给图并在图与消息中标「未校准，不用于验收」。模型改前/改后图、作品图或仅并排原图都不能替代叠图。要发布同一候选成品，还须跑[交付门槛](references/release-gates.md)，通过全部适用关卡。
 
