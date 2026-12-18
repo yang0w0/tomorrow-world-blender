@@ -2,7 +2,7 @@
 name: concert-asset-rebuild
 description: Build, revise, and verify editable 3D models or scenes in Blender, from individual components to large multi-zone environments. Use for reference research, modeling from photos or dimensions, surface ownership, depth layers, proportions and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
 metadata:
-  version: "1.3.6"
+  version: "1.3.7"
 ---
 
 # 通用 Blender 建模与精修
@@ -27,6 +27,8 @@ metadata:
 **证据不足时的交付例外。** 遮挡处在所有可用独立视角都不可测时，不按未证实的轮廓裁形；可根据可见证据给出合理位置估计。经用户授权可交可编辑候选，标出假设、未验范围和可逆调整方式；候选不等于通过验收，不覆盖已验版本。见 [交付关卡](references/release-gates.md)。
 
 **先校准，再发图。** 凡是照片驱动的复刻或精修，发任何用于判断「像不像」的预览前，先用不参与改动的地标校准机位与尺度，发原图、模型和实际叠图，标明可见区通过或失败，以及哪些遮挡段已排除。只有用户明确要看未校准过程稿，才单独给图并在图与消息中标「未校准，不用于验收」。模型改前/改后图、作品图或仅并排原图都不能替代叠图。要发布同一候选成品，还须跑[交付门槛](references/release-gates.md)，通过全部适用关卡。
+
+**人工校机位只确认答到的那一项。** 把实拍原图、同画幅模型试拍、俯视机位和朝向放在一张审图板上，请用户分别核方向、地标归属和高低／远近。方向确认只是保留方位，不等于锁定镜头或尺度。被纠正的地标立即从拟合与验收移除；从冻结模型重算，只用独立、能约束前后深度的地标做最终复验。详见[人工校机位与反证](references/multiview-arbitration.md#人工校机位与反证)。
 
 **视角冲突先做「仅改相机」检验。** 同一部位在不同照片上偏差明显时，先冻结几何和布局，按[机位与布局判别](references/multiview-arbitration.md#相机修正与三维布局分开验)逐图重新标定。相机锁定后，才用未参与相机拟合的目标边或位置检查几何；不要拿待修件反过来对准镜头。
 
