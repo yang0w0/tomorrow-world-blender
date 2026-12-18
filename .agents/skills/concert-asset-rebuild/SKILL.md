@@ -2,7 +2,7 @@
 name: concert-asset-rebuild
 description: Build, revise, and verify editable 3D models or scenes in Blender, from individual components to large multi-zone environments. Use for reference research, modeling from photos or dimensions, surface ownership, depth layers, proportions and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
 metadata:
-  version: "1.3.3"
+  version: "1.3.4"
 ---
 
 # 通用 Blender 建模与精修
@@ -23,6 +23,8 @@ metadata:
 **遮挡段不计分，也不拦截。** 逐机位标注已确认的遮挡，仅验目标件实际可见、能可靠测量的边。可见处达标即可通过；所有参考都被挡的段落可排除，不必无限找图，也不声称已复刻。其他机位若能看见，同一段就在该机位正常验。可见错位、归属不明或校准失败不能当遮挡排除。
 
 **先校准，再发图。** 凡是照片驱动的复刻或精修，发任何用于判断「像不像」的预览前，先用不参与改动的地标校准机位与尺度，发原图、模型和实际叠图，标明可见区通过或失败，以及哪些遮挡段已排除。只有用户明确要看未校准过程稿，才单独给图并在图与消息中标「未校准，不用于验收」。模型改前/改后图、作品图或仅并排原图都不能替代叠图。要发布同一候选成品，还须跑[交付门槛](references/release-gates.md)，通过全部适用关卡。
+
+**视角冲突先做「仅改相机」检验。** 同一部位在不同照片上偏差明显时，先冻结几何和布局，按[机位与布局判别](references/multiview-arbitration.md#相机修正与三维布局分开验)逐图重新标定。相机锁定后，才用未参与相机拟合的目标边或位置检查几何；不要拿待修件反过来对准镜头。
 
 **只有一张图也能开始。** 先判断这张图能约束什么，以可见投影构建可编辑的最简三维体块。若相机或深度无法确定，记录假设和待补视角，只交「单视图重建候选」，不能把未观测部分算通过。按[从图片到三维展示与人工审图](references/photo-to-3d-review.md)输出原图逐段描边、同机位模型叠图及换机位展示；有更多参考时逐张按同一套方法核对，不限物体类别、主色或材质。
 
