@@ -1,0 +1,44 @@
+[
+  {
+    "tag": "v09-beijing",
+    "name": "Jiongx3-Stance-Textile.blend",
+    "digest": "sha256:578e19ab13b5d56da8531606e0b642cef120d0de876e20c1ac6f0a7b3db40516",
+    "url": "https://github.com/yang0w0/tomorrow-world-blender/releases/download/v09-beijing/Jiongx3-Stance-Textile.blend",
+    "size": 6473090
+  },
+  {
+    "tag": "v09-beijing",
+    "name": "Tomorrow-Arc-Beijing-Reference-09.blend",
+    "digest": "sha256:2dbb7f894ba8f4519435dc5cc96e23deef1599d1806fafb001b7a3724dbf5de0",
+    "url": "https://github.com/yang0w0/tomorrow-world-blender/releases/download/v09-beijing/Tomorrow-Arc-Beijing-Reference-09.blend",
+    "size": 79476512
+  },
+  {
+    "tag": "assets-v20",
+    "name": "Giant-Mech-Standalone-R26.blend",
+    "digest": "sha256:47aca0ca6107dbf9531f23568a53f017dabc09f2a36ebd007d8a51d4e2c436a9",
+    "url": "https://github.com/yang0w0/tomorrow-world-blender/releases/download/assets-v20/Giant-Mech-Standalone-R26.blend",
+    "size": 2528488
+  },
+  {
+    "tag": "assets-v16",
+    "name": "Futa-Standalone-R13.blend",
+    "digest": "sha256:aa85cd027b542bc98a98c58c2dd726d25e7946f1c669cfde4689fcda88183554",
+    "url": "https://github.com/yang0w0/tomorrow-world-blender/releases/download/assets-v16/Futa-Standalone-R13.blend",
+    "size": 25639395
+  },
+  {
+    "tag": "assets-v05",
+    "name": "Happy-Standalone-R12.blend",
+    "digest": "sha256:54c6b02ee0afbe6ea5b5b9f9c42b8cd6ca286611381125ba43717d0138017af5",
+    "url": "https://github.com/yang0w0/tomorrow-world-blender/releases/download/assets-v05/Happy-Standalone-R12.blend",
+    "size": 12871197
+  },
+  {
+    "tag": "assets-v03",
+    "name": "Revive-09-Standalone-R13.blend",
+    "digest": "sha256:4a9042786c35b64c1043e816e28b7bb03e10c8d742a2078ecab8254cd221cadc",
+    "url": "https://github.com/yang0w0/tomorrow-world-blender/releases/download/assets-v03/Revive-09-Standalone-R13.blend",
+    "size": 1819464
+  }
+]

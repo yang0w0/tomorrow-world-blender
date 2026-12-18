@@ -1,0 +1,3 @@
+[submodule "blender-asset-rebuild-skill"]
+	path = 配套资料/blender-asset-rebuild-skill
+	url = https://github.com/yang0w0/blender-asset-rebuild-skill.git

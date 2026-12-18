@@ -1,6 +1,20 @@
 # 演唱会舞台复刻
 
-- [明日世界 · 鸟巢](明日世界/)
-- [大娱乐家 · 广州跨年](大娱乐家-广州跨年-20241231/)
+| 项目 | 工程入口 | 其他版本 |
+| --- | --- | --- |
+| [明日世界 · 鸟巢](明日世界/) | [主分支原工程](明日世界/outputs/Tomorrow-Arc-Smooth.blend) | [舞台 09 与独立模型下载](明日世界/releases/) · [舞台 R03 评审](明日世界/review/stage-r03/) |
+| [大娱乐家 · 广州跨年](大娱乐家-广州跨年-20241231/) | [舞台总装 V09](大娱乐家-广州跨年-20241231/stage/) · [过山车 V09](大娱乐家-广州跨年-20241231/coaster/) | [独立轨道 V17](大娱乐家-广州跨年-20241231/coaster/releases/v17/) |
+| [配套资料](配套资料/) | [机甲 R43 评审](配套资料/机甲评审/giant-mech-r43/) | [项目复刻 Skill](.agents/skills/concert-asset-rebuild/) · [通用 Skill](配套资料/blender-asset-rebuild-skill) |
 
-两个项目共用此仓库。明日世界的主工程在 outputs，大娱乐家的舞台总装和过山车分别在 stage 和 coaster。旧版工程、工作素材与本地制作目录默认不参与同步。
+## 同步
+
+首次下载可运行以下命令，已有仓库可在仓库根目录执行最后两行。
+
+```sh
+git clone --recurse-submodules https://github.com/yang0w0/tomorrow-world-blender.git
+cd tomorrow-world-blender
+git pull --ff-only
+git submodule update --init --recursive
+```
+
+GitHub Releases 中的模型按[下载清单](明日世界/releases/)另取。工作素材、备份与本地制作目录留在本机。评审文件和独立轨道均单独存放，未替换总装。

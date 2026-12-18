@@ -1,0 +1,185 @@
+{
+  "venue": {
+    "01 · 连续主钢架与交错斜撑": {
+      "moved": 375,
+      "max": 4.894
+    },
+    "02 · 横跨屋面的交织钢条": {
+      "moved": 1372,
+      "max": 4.905
+    },
+    "03 · 环屋顶膜片与开口": {
+      "moved": 384,
+      "max": 2.421
+    },
+    "10 · 次钢网 / 斜切控制面": {
+      "moved": 834,
+      "max": 4.861
+    },
+    "11 · 楼梯斜线 / 连续屋缘": {
+      "moved": 144,
+      "max": 4.446
+    }
+  },
+  "viewport_before_raw_mesh_triangles": 1896988,
+  "viewport_after_raw_mesh_triangles": 1459903,
+  "proxy_objects": [
+    {
+      "object": "三层看台 · 石墨.003",
+      "before": 20732,
+      "preview": 7463
+    },
+    {
+      "object": "三层看台 · 冷紫.003",
+      "before": 7680,
+      "preview": 2634
+    },
+    {
+      "object": "三层看台 · 穹顶.003",
+      "before": 7680,
+      "preview": 2634
+    },
+    {
+      "object": "三层看台 · 拉丝钢.003",
+      "before": 118800,
+      "preview": 40718
+    },
+    {
+      "object": "三层看台 · 氧化铝",
+      "before": 75600,
+      "preview": 27102
+    },
+    {
+      "object": "三层看台 · 看台预制板",
+      "before": 25200,
+      "preview": 9034
+    },
+    {
+      "object": "弧架 01 / 暗银钢材",
+      "before": 16024,
+      "preview": 5660
+    },
+    {
+      "object": "弧架 01 / 铝合金",
+      "before": 28700,
+      "preview": 10308
+    },
+    {
+      "object": "弧架 02 / 暗银钢材",
+      "before": 16024,
+      "preview": 5694
+    },
+    {
+      "object": "弧架 02 / 铝合金",
+      "before": 28700,
+      "preview": 10308
+    },
+    {
+      "object": "弧架 03 / 暗银钢材",
+      "before": 16024,
+      "preview": 5738
+    },
+    {
+      "object": "弧架 03 / 铝合金",
+      "before": 28700,
+      "preview": 10310
+    },
+    {
+      "object": "弧架 04 / 暗银钢材",
+      "before": 16024,
+      "preview": 5684
+    },
+    {
+      "object": "弧架 04 / 铝合金",
+      "before": 28700,
+      "preview": 10322
+    },
+    {
+      "object": "弧架 05 / 暗银钢材",
+      "before": 16024,
+      "preview": 5726
+    },
+    {
+      "object": "弧架 05 / 铝合金",
+      "before": 28700,
+      "preview": 10318
+    },
+    {
+      "object": "弧架 06 / 暗银钢材",
+      "before": 16024,
+      "preview": 5706
+    },
+    {
+      "object": "弧架 06 / 铝合金",
+      "before": 28700,
+      "preview": 10318
+    },
+    {
+      "object": "弧架 07 / 暗银钢材",
+      "before": 16024,
+      "preview": 5668
+    },
+    {
+      "object": "弧架 07 / 铝合金",
+      "before": 28700,
+      "preview": 10322
+    },
+    {
+      "object": "六边形交汇台 / 暗银钢材.001",
+      "before": 8688,
+      "preview": 3034
+    },
+    {
+      "object": "中桥 · 喇叭口至窄颈 / 暗银钢材.001",
+      "before": 10136,
+      "preview": 3614
+    },
+    {
+      "object": "中桥 · 喇叭口至窄颈 / 分隔缝.001",
+      "before": 13760,
+      "preview": 4766
+    },
+    {
+      "object": "西侧斜桥 / 暗银钢材.001",
+      "before": 9048,
+      "preview": 3182
+    },
+    {
+      "object": "西侧斜桥 / 分隔缝.001",
+      "before": 12128,
+      "preview": 4208
+    },
+    {
+      "object": "西侧低台 / 暗银钢材.001",
+      "before": 8100,
+      "preview": 2890
+    },
+    {
+      "object": "西侧低台 / 分隔缝.001",
+      "before": 8320,
+      "preview": 2896
+    },
+    {
+      "object": "东侧斜桥 / 暗银钢材.001",
+      "before": 9048,
+      "preview": 3182
+    },
+    {
+      "object": "东侧斜桥 / 分隔缝.001",
+      "before": 12128,
+      "preview": 4224
+    },
+    {
+      "object": "东侧低台 / 暗银钢材.001",
+      "before": 8100,
+      "preview": 2890
+    },
+    {
+      "object": "东侧低台 / 分隔缝.001",
+      "before": 8320,
+      "preview": 2898
+    }
+  ],
+  "viewport_test": "Blender visible source mesh audit only; Windows interactive orbit not tested.",
+  "scope": "FOH R03b preserved; shoulder steel/membrane coordinated; responsive preview only; no full-scene integration of R43 before photo QA."
+}

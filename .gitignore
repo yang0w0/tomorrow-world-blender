@@ -4,3 +4,10 @@
 /大娱乐家-广州跨年-20241231/本地制作/
 *.blend[0-9]*
 __pycache__/
+/配套资料/*
+!/配套资料/README.md
+!/配套资料/blender-asset-rebuild-skill
+!/配套资料/机甲评审/
+/配套资料/机甲评审/*
+!/配套资料/机甲评审/giant-mech-r43/
+/明日世界/releases/*.blend
