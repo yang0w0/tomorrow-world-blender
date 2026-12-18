@@ -30,19 +30,62 @@ def distinct_ids(records, minimum):
             all(nonempty(value) for value in records) and len(set(records)) == len(records))
 
 
+def bounded_px(value, limit=None):
+    return (type(value) in (int, float) and 0 <= value <= 1e9 and math.isfinite(value)
+            and (limit is None or value <= limit))
+
+
 def photo_check_issue(manifest, row):
     needed, checks = manifest.get("required_photo_checks"), row.get("photo_checks")
-    if not distinct_ids(needed, 1) or not isinstance(checks, dict) or set(needed) != set(checks):
-        return "requires complete frozen view × region photo calibration and overlay records"
+    scopes = manifest.get("required_photo_scopes")
+    if (not distinct_ids(needed, 1) or not isinstance(checks, dict) or set(needed) != set(checks)
+            or not isinstance(scopes, dict) or set(scopes) != set(needed)):
+        return "requires complete frozen view × region photo calibration, scope and overlay records"
     for key in needed:
         check = checks[key]
+        scope = scopes[key]
+        if (scope not in ("cross-depth", "plane-only") or
+                (manifest["scope"]["strict_photo_match"] and scope != "cross-depth")):
+            return f"photo check {key}: strict 3D matching requires cross-depth evidence"
+        full = scope == "cross-depth"
         if (not isinstance(check, dict) or check.get("status") != "pass" or
             check.get("candidate") != manifest["candidate"] or
-            check.get("method") not in ("camera", "plane") or not distinct_ids(check.get("anchors"), 4)
-            or not all(nonempty(check.get(field)) for field in PHOTO_RECORDS)
-            or check["matched_render"] == check["overlay"]):
-            return f"photo check {key} must pass with same-candidate calibration and distinct overlay evidence"
+            check.get("method") != ("camera" if full else "plane") or
+            check.get("camera_status") != ("locked" if full else "plane-locked") or
+            not all(nonempty(check.get(field)) for field in PHOTO_RECORDS) or
+            check["matched_render"] == check["overlay"] or
+            not all(nonempty(check.get(field)) for field in
+                    ("identity_evidence", "frame_geometry", "anchor_geometry", "threshold_basis",
+                     "occlusion_evidence")) or
+            (not full and not nonempty(check.get("plane_id")))):
+            return f"photo check {key}: need an appropriate locked camera/plane and distinct review evidence"
+        target, occluders = check.get("target_id"), check.get("occluder_ids")
+        if not nonempty(target) or not distinct_ids(occluders, 0) or target in occluders:
+            return f"photo check {key}: identify the target and separate occluders"
+        fit, hold = check.get("anchors"), check.get("holdout_anchors")
+        if (not distinct_ids(fit, 4) or not distinct_ids(hold, 2) or set(fit) & set(hold)):
+            return f"photo check {key}: use independent fit and holdout landmarks"
+        ids = set(fit) | set(hold)
+        parts, errors, limit = (check.get(k) for k in ("anchor_parts", "errors_px", "threshold_px"))
+        if (not isinstance(parts, dict) or set(parts) != ids or
+            any(not nonempty(v) or v == target for v in parts.values()) or
+            not isinstance(errors, dict) or set(errors) != ids or not bounded_px(limit) or limit <= 0 or
+            any(not bounded_px(v, limit) for v in errors.values())):
+            return f"photo check {key}: stable non-target landmarks must all meet the prior error limit"
     return None
+
+
+def editable_handoff(manifest, result):
+    receipt = manifest.get("editable_handoff", {})
+    require = ("authorization", "artifact", "assumptions", "uncertainty", "edit_control")
+    valid = (isinstance(receipt, dict) and receipt.get("status") == "editable-estimate" and
+             receipt.get("candidate") == manifest["candidate"] and
+             all(nonempty(receipt.get(k)) for k in require) and
+             "reopen_and_package" not in result["blocking"])
+    return {"state":"editable-estimate" if valid else "hold",
+            "eligible":valid, "acceptance_state":result["state"],
+            "blocking":result["blocking"],
+            "note":"Editable, explicitly unverified handoff only; not a verified release."}
 
 
 def check_depth(ids, checks):
@@ -104,6 +147,8 @@ def audit(manifest, load_multiview=None):
                 issue = "must pass with review evidence"
         elif state != "not-applicable" or not isinstance(reason,str) or not reason.strip() or not has_evidence:
             issue = "record why it is out of scope and cite the scope evidence"
+        if not issue and name == "matched_view_geometry" and flags["photo_reference_in_scope"]:
+            issue = photo_check_issue(manifest, row)
         if (not issue and name == "component_and_junction_geometry" and
                 ("depth_ids" in manifest or "depth_checks" in row)):
             issue = check_depth(manifest.get("depth_ids"), row.get("depth_checks"))
@@ -129,6 +174,7 @@ def audit(manifest, load_multiview=None):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("manifest", type=Path)
+    p.add_argument("--editable-handoff", action="store_true", help="Check a labeled, unverified handoff only")
     a = p.parse_args()
     try:
         base=a.manifest.resolve().parent
@@ -137,11 +183,14 @@ def main():
             if Path(raw).is_absolute() or not candidate.is_relative_to(base):
                 raise ValueError("use an evidence record contained within the manifest folder")
             return json.loads(candidate.read_text(encoding="utf-8"))
-        result=audit(json.loads(a.manifest.read_text(encoding="utf-8")),read_relative)
+        manifest = json.loads(a.manifest.read_text(encoding="utf-8"))
+        result = audit(manifest, read_relative)
+        if a.editable_handoff:
+            result = editable_handoff(manifest, result)
     except (AttributeError, KeyError, OSError, TypeError, ValueError) as err:
         p.error(str(err))
     print(json.dumps(result,ensure_ascii=False,indent=2))
-    return 1 if result["blocking"] else 0
+    return 0 if result["state"] in ("record-complete", "editable-estimate") else 1
 
 
 if __name__ == "__main__":

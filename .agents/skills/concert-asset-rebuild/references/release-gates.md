@@ -38,6 +38,17 @@ viewport_performance
 reopen_and_package
 ```
 
-使用照片作几何依据时，设 `photo_reference_in_scope: true`；严格照片复刻必须为 true。根字段 `required_photo_checks` 是事先冻结的可见、可测编号数组（如 `["front.region-a","oblique.region-a"]`），`matched_view_geometry.photo_checks` 必须恰好覆盖这些编号。每项附 `candidate`（与清单候选一致）、`status: "pass"`、`method`（`"camera"` 或 `"plane"`）、`anchors`（至少四个互不相同的稳定地标编号），以及非空的 `calibration`、`reference_outline`、`matched_render`、`overlay`、`visibility`、`finding` 证据引用。后几项可引用同一对照板的不同区域，模型截图和叠图要分开指认。脚本核查记录，不代替人工检查图像与误差。
+使用照片作几何依据时，设 `photo_reference_in_scope: true`。匹对前冻结 `required_photo_checks`（机位 × 可见区域编号）和 `required_photo_scopes`（同一编号映射到 `cross-depth` 或 `plane-only`）。严格三维复刻只接受 `cross-depth`；单平面只能验有证据的那一面，不能验立体外形、前后间距或异面遮挡。不可见段不纳入该图的几何叠验，其他独立图中可见的仍要列出，已知可见且不匹配不能改标为不可见。
+
+每条 `matched_view_geometry.photo_checks` 记录：
+- `candidate`、`status: "pass"`；跨深度使用 `method: "camera"` + `camera_status: "locked"`，局部平面使用 `method: "plane"` + `camera_status: "plane-locked"`，并附 `plane_id`。
+- `target_id`、`occluder_ids`（无挡件可为空数组）、`identity_evidence`、`occlusion_evidence`。先独立确认实体和遮挡归属，不以外包框或颜色替代。
+- `anchors` 至少 4 个稳定拟合点，`holdout_anchors` 至少 2 个完全未参与拟合的点；两组不重复。`anchor_parts` 把两组地标编号映射到非目标实体。`frame_geometry` 记录画幅、裁切、焦距、姿态和朝向；`anchor_geometry` 记录分布和深度证据。数量只是底线，满不了跨深度的几何约束不能锁整机位。
+- `threshold_px` 是拟合前规定的正像素误差上限，`threshold_basis` 记录依据；`errors_px` 按同一画幅记录每个拟合与留出点的残差，任何一点超限均不通过。
+- 保留 `calibration`、`reference_outline`、`matched_render`、`overlay`、`visibility`、`finding` 的独立可追溯证据；模型截图与叠图不能共用同一引用。脚本检查记录完整性，不代替人工核对机位真实性或图像。
+
+### 经授权的可编辑候选
+
+默认运行只判断正式验收。证据不足且用户明确允许预览时，可另运行 `python scripts/review_release.py manifest.json --editable-handoff`。先验证文件可以重新打开，在清单中加入 `editable_handoff`：`status: "editable-estimate"`、同版 `candidate`、`authorization`、`artifact`、`assumptions`、`uncertainty`、`edit_control`。收件人应能在文件中找到单件或成组控制，改动可撤销。该模式保留原验收状态和阻塞项，不能把候选发为已验成品，也不自动授权公开发布。
 
 严格复刻时，`independent_multiview` 还要填写 `record`（清单同目录内证据 JSON 的相对路径）；脚本实际执行严格多视角记录校验，不能手写「通过」跳过。退出 1 表示至少一关阻断，退出 2 表示记录不合法。脚本检查人工审查记录，不自己判断叠图长得像不像；人工需打开清单引用的证据。不把未经授权的实拍资料随项目发布。
