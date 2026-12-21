@@ -2,10 +2,12 @@
 name: concert-asset-rebuild
 description: Build, revise, and verify editable 3D models or scenes in Blender, from individual components to large multi-zone environments. Use for reference research, modeling from photos or dimensions, surface ownership, depth layers, proportions and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
 metadata:
-  version: "1.3.7"
+  version: "1.3.8"
 ---
 
 # 通用 Blender 建模与精修
+
+**角色与玩偶。** 新建或精修涉及头身比例、软连接或落地部件时，必须走[角色体块、软连接与接地复核](references/character-form-junctions.md)。先用裸模核比例、截面和接地，再加绒毛；微调尺寸时保留已确认的接合点，只动本轮范围。颜色调整不能代替厚度调整。
 
 **适用范围。** 执行规则、判定条件、模板和工具默认行为不绑定具体颜色、物体类别、专属部位或项目。依据当前任务的参考和约束确定颜色、形态、数量、层数、间距、朝向与误差预算。允许在明确标为示例的独立段落或测试中使用具体对象和数值；不得将其作为当前任务的识别条件、默认参数或验收标准。移除示例后，执行流程仍须完整。版本来源见 [UPSTREAM.md](UPSTREAM.md)。
 
