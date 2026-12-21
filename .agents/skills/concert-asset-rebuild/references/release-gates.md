@@ -49,6 +49,9 @@ reopen_and_package
 - `threshold_px` 是拟合前规定的正像素误差上限，`threshold_basis` 记录依据；`errors_px` 按同一画幅记录每个拟合与留出点的残差，任何一点超限均不通过。
 - 保留 `calibration`、`reference_outline`、`matched_render`、`overlay`、`visibility`、`finding` 的独立可追溯证据；模型截图与叠图不能共用同一引用。脚本检查记录完整性，不代替人工核对机位真实性或图像。
 
+
+**角色与玩偶附加检查（纳入对应关卡）。** 关卡 1 先确认原版或指定造型；关卡 3 验证移除配饰后露出的接口和接地；关卡 6 保留正、侧、背审看图，但不替代同机位叠图；关卡 9 按[角色参考流程](character-reference-workflow.md)核对交付工程、配饰状态与图的版本一致。
+
 ### 经授权的可编辑候选
 
 默认运行只判断正式验收。证据不足且用户明确允许预览时，可另运行 `python scripts/review_release.py manifest.json --editable-handoff`。先验证文件可以重新打开，在清单中加入 `editable_handoff`：`status: "editable-estimate"`、同版 `candidate`、`authorization`、`artifact`、`assumptions`、`uncertainty`、`edit_control`。收件人应能在文件中找到单件或成组控制，改动可撤销。该模式保留原验收状态和阻塞项，不能把候选发为已验成品，也不自动授权公开发布。
