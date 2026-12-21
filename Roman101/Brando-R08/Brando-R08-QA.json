@@ -1,0 +1,20 @@
+{
+  "source": "Brando-R07.blend",
+  "sha256": "ffb0cea02e462c21d352a6b2caaaa62039c75dc44430bb8736e5a8047467a1fc",
+  "chest_bolt_height": [
+    0.625314474105835,
+    0.8254151344299316
+  ],
+  "chest_bolt_width": [
+    0.331446573138237,
+    0.3016163855791092
+  ],
+  "forehead_top_gap": [
+    0.017162799835205078,
+    0.007999897003173828
+  ],
+  "sole_and_lower_leg_protected": true,
+  "suit_hood_ears_manifold": true,
+  "photo_calibrated": false,
+  "reopened": true
+}
