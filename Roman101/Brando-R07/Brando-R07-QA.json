@@ -1,0 +1,17 @@
+{
+  "source": "Brando-R06.blend",
+  "reopened": true,
+  "sha256": "4941a974676d03e329b99304219dfebea976c97966269ed33ceb2f64b5ced16c",
+  "hood_height_factor": 0.9099998546926023,
+  "hood_upper_width_factor": 0.8554963144241902,
+  "hood_lower_width_factor": 0.9283014515095818,
+  "applique_width_before": 0.28821440786123276,
+  "applique_width_after": 0.331446573138237,
+  "applique_height_before": 0.7271099090576172,
+  "applique_height_after": 0.625314474105835,
+  "leg_extension_max": 0.145,
+  "sole_protected": true,
+  "manifold": true,
+  "matched_camera_model_comparison": true,
+  "photo_calibrated": false
+}
