@@ -18,3 +18,7 @@ blender -b BASELINE.blend --python-exit-code 1 -P lightning_confetti.py -- \
 ```
 
 追加进片段时以实际时间轴的显示范围替换 `--start`、`--end`。独立版本的 `--count`、`--sheet-scale`、`--motion-scale` 可调。
+
+### 主舞台收官剪影
+
+`Lightning-Finale-Nozzles-Runway.json` 是推荐的舞台合版配置：保留大中控台顶部参照喷射点，再在延伸台前方六边形交汇处加入两处**推定**的扩散区。Bilibili [BV1wd8x6dEGc p19](https://www.bilibili.com/video/BV1wd8x6dEGc/?p=19) 约 1:52 的实演画面可看到粉色落纸主要覆盖延伸台和附近观众，无法从镜头确定发射器数量或实测点位。约 2:19 可看主要舞台灯屏在终段持续粉紫。合版短段用 24 fps、70–250 帧做压缩表现，不代表真实段落持续时间。
