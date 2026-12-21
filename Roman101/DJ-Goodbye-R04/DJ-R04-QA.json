@@ -1,0 +1,411 @@
+{
+  "file": "DJ-R04-Editable.blend",
+  "sha256": "e521db000f30daf77cde9fe134f4d0c621251954a1f3fe3a4e9068fe0a9071d1",
+  "producer": "5.2.0 LTS",
+  "reopened": true,
+  "source_images_embedded": false,
+  "library_links": 0,
+  "cameras": [
+    "Front",
+    "Oblique",
+    "Rear",
+    "Side"
+  ],
+  "editable_objects": 63,
+  "costume_ranges_xyz": [
+    [
+      -1.1745847463607788,
+      1.1745846271514893
+    ],
+    [
+      -0.4479999840259552,
+      0.3930000066757202
+    ],
+    [
+      0.028999999165534973,
+      3.0839617252349854
+    ]
+  ],
+  "manifold_mesh_checks": [
+    {
+      "name": "Body \u2022 sewn radio cabinet",
+      "vertices": 384,
+      "faces": 386,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Head \u2022 continuous radio case, sewn two-tone panel",
+      "vertices": 1058,
+      "faces": 1152,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Antenna loop stem -1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Left antenna sewn lightning",
+      "vertices": 304,
+      "faces": 298,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Soft padded antenna wrap",
+      "vertices": 560,
+      "faces": 560,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Soft padded antenna wrap.001",
+      "vertices": 560,
+      "faces": 560,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Soft padded antenna wrap.002",
+      "vertices": 560,
+      "faces": 560,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Antenna loop stem 1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Right antenna sewn heart",
+      "vertices": 1016,
+      "faces": 922,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Soft padded antenna wrap.003",
+      "vertices": 560,
+      "faces": 560,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Soft padded antenna wrap.004",
+      "vertices": 560,
+      "faces": 560,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Soft padded antenna wrap.005",
+      "vertices": 560,
+      "faces": 560,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Rear understated sewn diamond",
+      "vertices": 152,
+      "faces": 150,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large \u2022 outer padded bezel",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large \u2022 recessed graphite face",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large dial woven index 1",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large dial woven index 2",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large dial woven index 3",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large dial woven index 4",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large dial woven index 5",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large dial woven index 6",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large dial woven index 7",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large dial woven index 8",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large dial woven index 9",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large dial woven index 10",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large dial woven index 11",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large dial woven index 12",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Large hub stitch",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small \u2022 outer padded bezel",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small \u2022 recessed graphite face",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small dial woven index 1",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small dial woven index 2",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small dial woven index 3",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small dial woven index 4",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small dial woven index 5",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small dial woven index 6",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small dial woven index 7",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small dial woven index 8",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small dial woven index 9",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small dial woven index 10",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small dial woven index 11",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small dial woven index 12",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small hub stitch",
+      "vertices": 554,
+      "faces": 576,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Short soft sage sound slot",
+      "vertices": 384,
+      "faces": 386,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Lilac cassette strip",
+      "vertices": 384,
+      "faces": 386,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Cassette indicator",
+      "vertices": 384,
+      "faces": 386,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Cassette indicator.001",
+      "vertices": 384,
+      "faces": 386,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Cassette indicator.002",
+      "vertices": 384,
+      "faces": 386,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Cassette indicator.003",
+      "vertices": 384,
+      "faces": 386,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Cassette indicator.004",
+      "vertices": 384,
+      "faces": 386,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Cassette corner embroidery",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Cassette corner embroidery.001",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Left raised button 1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Left raised button 2",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Left raised button 3",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Outer sleeve -1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Yellow fabric mitten -1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Outer sleeve 1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Yellow fabric mitten 1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Lilac lower pile leg -1",
+      "vertices": 362,
+      "faces": 432,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Red softened DJ footwear -1",
+      "vertices": 290,
+      "faces": 360,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Lilac lower pile leg 1",
+      "vertices": 362,
+      "faces": 432,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Red softened DJ footwear 1",
+      "vertices": 290,
+      "faces": 360,
+      "boundary_edges": 0
+    }
+  ],
+  "groom_strands": 5170,
+  "scope": "Stand-alone, external-photo, front-guided digital costumes only. Real camera lock, real-life scale and independent physical rear/side not verified."
+}

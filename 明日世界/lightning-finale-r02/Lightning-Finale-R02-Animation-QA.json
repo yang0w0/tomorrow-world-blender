@@ -1,0 +1,93 @@
+{
+  "effect": "Lightning Finale | Rectangles & Hearts",
+  "points": 4200,
+  "seed": 52101,
+  "fps": 24.0,
+  "source_count": 3,
+  "both_scenes_linked": true,
+  "stage_reference_validation": false,
+  "variant_counts": {
+    "0": 932,
+    "1": 0,
+    "2": 906,
+    "3": 880,
+    "4": 0,
+    "5": 523,
+    "6": 290,
+    "7": 0,
+    "8": 261,
+    "9": 251,
+    "10": 0,
+    "11": 157
+  },
+  "frames": [
+    {
+      "frame": 69,
+      "vertices": 0,
+      "min_z": null,
+      "max_z": null,
+      "materials": [],
+      "geometry_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "frame": 118,
+      "vertices": 59470,
+      "min_z": 7.005,
+      "max_z": 52.577,
+      "materials": [
+        "Finale Paper | coral",
+        "Finale Paper | pearl",
+        "Finale Paper | rose",
+        "Finale Paper | violet"
+      ],
+      "geometry_hash": "3dbd8d76213183ddf69b564fc7dd1437c3682f593ced9bad92ff107335e39a52"
+    },
+    {
+      "frame": 214,
+      "vertices": 49120,
+      "min_z": 7.047,
+      "max_z": 57.2,
+      "materials": [
+        "Finale Paper | coral",
+        "Finale Paper | pearl",
+        "Finale Paper | rose",
+        "Finale Paper | violet"
+      ],
+      "geometry_hash": "21ec677a44b1ccf839bed5b638dae2340d510cf21e2fe1eeca152c88e167a9bb"
+    },
+    {
+      "frame": 250,
+      "vertices": 57380,
+      "min_z": 7.065,
+      "max_z": 56.685,
+      "materials": [
+        "Finale Paper | coral",
+        "Finale Paper | pearl",
+        "Finale Paper | rose",
+        "Finale Paper | violet"
+      ],
+      "geometry_hash": "3909bb032e00fb63cb244f343c09c91bf672055352eaf280de40f81661298c00"
+    },
+    {
+      "frame": 250,
+      "vertices": 57380,
+      "min_z": 7.065,
+      "max_z": 56.685,
+      "materials": [
+        "Finale Paper | coral",
+        "Finale Paper | pearl",
+        "Finale Paper | rose",
+        "Finale Paper | violet"
+      ],
+      "geometry_hash": "3909bb032e00fb63cb244f343c09c91bf672055352eaf280de40f81661298c00"
+    },
+    {
+      "frame": 251,
+      "vertices": 0,
+      "min_z": null,
+      "max_z": null,
+      "materials": [],
+      "geometry_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "file": "Goodbye-R04-Editable.blend",
+  "sha256": "8fc46f607866e7f0554b78288996d19ca63b0f2996b5f9085cf10bdb72e91768",
+  "producer": "5.2.0 LTS",
+  "reopened": true,
+  "source_images_embedded": false,
+  "library_links": 0,
+  "cameras": [
+    "Front",
+    "Oblique",
+    "Rear",
+    "Side"
+  ],
+  "editable_objects": 31,
+  "costume_ranges_xyz": [
+    [
+      -1.2660467624664307,
+      1.2660467624664307
+    ],
+    [
+      -0.6679999828338623,
+      0.7630000114440918
+    ],
+    [
+      0.027000000700354576,
+      3.0203378200531006
+    ]
+  ],
+  "manifold_mesh_checks": [
+    {
+      "name": "Yellow plush \u2022 continuous face and torso",
+      "vertices": 650,
+      "faces": 720,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Yellow leg -1",
+      "vertices": 362,
+      "faces": 432,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Goodbye warm dark foot -1",
+      "vertices": 290,
+      "faces": 360,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Elongated furry mitten sleeve -1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Orange soft cap-side seed -1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Yellow leg 1",
+      "vertices": 362,
+      "faces": 432,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Goodbye warm dark foot 1",
+      "vertices": 290,
+      "faces": 360,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Elongated furry mitten sleeve 1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Orange soft cap-side seed 1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Broad soft mushroom canopy",
+      "vertices": 794,
+      "faces": 864,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Left cap patch",
+      "vertices": 130,
+      "faces": 192,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Right cap patch",
+      "vertices": 130,
+      "faces": 192,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Upper cap patch",
+      "vertices": 130,
+      "faces": 192,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Side patch inferred",
+      "vertices": 130,
+      "faces": 192,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Rear patch inferred",
+      "vertices": 130,
+      "faces": 192,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Top orange sprout neck",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Top padded heart",
+      "vertices": 1016,
+      "faces": 922,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Orange front heart appliqu\u00e9",
+      "vertices": 1016,
+      "faces": 922,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Warm yellow embroidered split lightning",
+      "vertices": 266,
+      "faces": 261,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Small orange rear seam button",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Embroidered eye -1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Eye ivory reflection -1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Embroidered eye 1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Eye ivory reflection 1",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Tiny outlined nose",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Nose highlight",
+      "vertices": 922,
+      "faces": 960,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Larger visible pale fang",
+      "vertices": 114,
+      "faces": 113,
+      "boundary_edges": 0
+    },
+    {
+      "name": "Smaller pale fang \u2022 reference styling estimate",
+      "vertices": 114,
+      "faces": 113,
+      "boundary_edges": 0
+    }
+  ],
+  "groom_strands": 31921,
+  "scope": "Stand-alone, external-photo, front-guided digital costumes only. Real camera lock, real-life scale and independent physical rear/side not verified."
+}

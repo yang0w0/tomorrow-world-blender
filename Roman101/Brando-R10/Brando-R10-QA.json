@@ -1,0 +1,76 @@
+{
+  "source": "Brando-R09.blend",
+  "sha256": "8792a112df1f405cb4dff64666fb5e8288394c082f46af06c4d1c9baa3c5b37b",
+  "reopened": true,
+  "head_unchanged": true,
+  "soles_unchanged": true,
+  "tail_tip_unchanged": true,
+  "crest_roots_inside": [
+    [
+      "Tail dorsal padded crest 01",
+      6,
+      0.03623
+    ],
+    [
+      "Tail dorsal padded crest 02",
+      6,
+      0.03331
+    ],
+    [
+      "Tail dorsal padded crest 03",
+      6,
+      0.07429
+    ],
+    [
+      "Tail dorsal padded crest 04",
+      6,
+      0.19878
+    ],
+    [
+      "Tail dorsal padded crest 05",
+      6,
+      0.1008
+    ],
+    [
+      "Tail dorsal padded crest 06",
+      6,
+      0.10821
+    ],
+    [
+      "Tail dorsal padded crest 07",
+      6,
+      0.0949
+    ],
+    [
+      "Tail dorsal padded crest 08",
+      6,
+      0.21143
+    ],
+    [
+      "Tail dorsal padded crest 09",
+      6,
+      0.13078
+    ],
+    [
+      "Tail dorsal padded crest 10",
+      6,
+      0.07393
+    ],
+    [
+      "Tail dorsal padded crest 11",
+      6,
+      0.02838
+    ],
+    [
+      "Tail dorsal padded crest 12",
+      6,
+      0.03655
+    ],
+    [
+      "Tail dorsal padded crest 13",
+      6,
+      0.04632
+    ]
+  ],
+  "photo_calibrated": false
+}

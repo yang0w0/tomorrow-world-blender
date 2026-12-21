@@ -1,0 +1,104 @@
+[
+  {
+    "file": "Brando-R10.blend",
+    "sha256": "8792a112df1f405cb4dff64666fb5e8288394c082f46af06c4d1c9baa3c5b37b",
+    "scenes": 1,
+    "meshes": 63,
+    "vertices": 34141,
+    "cameras": [
+      "Front | orthographic review",
+      "Oblique | orthographic review",
+      "Side | orthographic review",
+      "Rear | orthographic review"
+    ],
+    "missing_images": [],
+    "libraries": []
+  },
+  {
+    "file": "RabbitTwo-R01.blend",
+    "sha256": "fa7f375a97f2ecd5cb835cb11b796d667ee793f8522b17bf104c659e4377dbeb",
+    "scenes": 1,
+    "meshes": 42,
+    "vertices": 16758,
+    "cameras": [
+      "Front",
+      "Three quarter",
+      "Side",
+      "Rear"
+    ],
+    "missing_images": [],
+    "libraries": []
+  },
+  {
+    "file": "Okk-R01.blend",
+    "sha256": "f0f0e60881ee28caf3bf6c00e7ebc6cc683bd0a250edaa63442d00fd3d44d05f",
+    "scenes": 1,
+    "meshes": 22,
+    "vertices": 13433,
+    "cameras": [
+      "Front",
+      "ThreeQuarter",
+      "Side",
+      "Back"
+    ],
+    "missing_images": [],
+    "libraries": []
+  },
+  {
+    "file": "Welcome-R01.blend",
+    "sha256": "dc1277c9e80bc1cc9600df4706cc957e1ba0889f3999a2e10d90106260ff5a39",
+    "scenes": 1,
+    "meshes": 26,
+    "vertices": 22725,
+    "cameras": [
+      "Front",
+      "ThreeQuarter",
+      "Side",
+      "Back"
+    ],
+    "missing_images": [],
+    "libraries": []
+  },
+  {
+    "file": "DJ-R04-Editable.blend",
+    "sha256": "e521db000f30daf77cde9fe134f4d0c621251954a1f3fe3a4e9068fe0a9071d1",
+    "scenes": 1,
+    "meshes": 64,
+    "vertices": 34240,
+    "cameras": [
+      "Front",
+      "Oblique",
+      "Side",
+      "Rear"
+    ],
+    "missing_images": [],
+    "libraries": []
+  },
+  {
+    "file": "Goodbye-R04-Editable.blend",
+    "sha256": "8fc46f607866e7f0554b78288996d19ca63b0f2996b5f9085cf10bdb72e91768",
+    "scenes": 1,
+    "meshes": 29,
+    "vertices": 14551,
+    "cameras": [
+      "Front",
+      "Oblique",
+      "Side",
+      "Rear"
+    ],
+    "missing_images": [],
+    "libraries": []
+  },
+  {
+    "file": "Lightning-Confetti-V04.blend",
+    "sha256": "8e09c0b9d81b4e9ddf98010461530bdc56b08128270736feff8b4c362921ca97",
+    "scenes": 1,
+    "meshes": 13,
+    "vertices": 3306,
+    "cameras": [
+      "Show preview camera"
+    ],
+    "missing_images": [],
+    "libraries": []
+  }
+]

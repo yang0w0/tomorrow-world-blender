@@ -1,0 +1,100 @@
+{
+  "effect": "Lightning Finale | Rectangles & Hearts",
+  "points": 3000,
+  "seed": 52101,
+  "fps": 24.0,
+  "source_count": 6,
+  "stage_reference_validation": false,
+  "variant_counts": {
+    "0": 377,
+    "1": 399,
+    "2": 352,
+    "3": 405,
+    "4": 381,
+    "5": 365,
+    "6": 115,
+    "7": 143,
+    "8": 113,
+    "9": 122,
+    "10": 104,
+    "11": 124
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "vertices": 0,
+      "min_z": null,
+      "max_z": null,
+      "materials": [],
+      "geometry_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "frame": 49,
+      "vertices": 40847,
+      "min_z": 0.14,
+      "max_z": 25.088,
+      "materials": [
+        "Finale Paper | coral",
+        "Finale Paper | gold",
+        "Finale Paper | ice",
+        "Finale Paper | pearl",
+        "Finale Paper | rose",
+        "Finale Paper | violet"
+      ],
+      "geometry_hash": "11fdd54eea4795eb71a1c76414b9d0075c4bc5e954dedf868e5acfb8b05c67f1"
+    },
+    {
+      "frame": 145,
+      "vertices": 47032,
+      "min_z": 0.153,
+      "max_z": 36.799,
+      "materials": [
+        "Finale Paper | coral",
+        "Finale Paper | gold",
+        "Finale Paper | ice",
+        "Finale Paper | pearl",
+        "Finale Paper | rose",
+        "Finale Paper | violet"
+      ],
+      "geometry_hash": "a4d5601f8299983df72284635d3be7bd4ef3f756704fa16466c2e0e9020b2de5"
+    },
+    {
+      "frame": 265,
+      "vertices": 48122,
+      "min_z": 0.151,
+      "max_z": 29.662,
+      "materials": [
+        "Finale Paper | coral",
+        "Finale Paper | gold",
+        "Finale Paper | ice",
+        "Finale Paper | pearl",
+        "Finale Paper | rose",
+        "Finale Paper | violet"
+      ],
+      "geometry_hash": "c6e0b3468135f9ff6635cfdca2079ad54fa6abd6949d95c55c097648ece725d8"
+    },
+    {
+      "frame": 384,
+      "vertices": 42011,
+      "min_z": 0.113,
+      "max_z": 36.8,
+      "materials": [
+        "Finale Paper | coral",
+        "Finale Paper | gold",
+        "Finale Paper | ice",
+        "Finale Paper | pearl",
+        "Finale Paper | rose",
+        "Finale Paper | violet"
+      ],
+      "geometry_hash": "382a303839381ad0401918f09bbe3ede3993e9976ab7c67e0b4bcdbd162510f8"
+    },
+    {
+      "frame": 385,
+      "vertices": 0,
+      "min_z": null,
+      "max_z": null,
+      "materials": [],
+      "geometry_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "baseline": "Beijing-Tomorrow-Arc-Stage-20261221.blend",
+  "baseline_sha256": "fc7b59c2c443fe4099a40633e679f93eb15bde7db062d2d29c0ec5704c37fc8c",
+  "status": "editable_stage_cue; photo_match_pending_exact_screen_art_and_camera",
+  "geometry": {
+    "main_screen_bounds_m": [
+      -40.0,
+      40.0,
+      1.26,
+      17.26,
+      6.6875,
+      26.875
+    ],
+    "main_deck_bounds_m": [
+      -35.0,
+      35.0,
+      -9.76,
+      15.68,
+      0.882522,
+      7.239985
+    ],
+    "protected_geometries_unchanged": 78,
+    "main_deck_lifts": 72,
+    "foh_original_physical_meshes_stationary": 70
+  },
+  "screen": {
+    "main": "non-destructive switch retains original",
+    "FOH_screens": 4,
+    "optional_authorized_input": false,
+    "procedural_original": true,
+    "independent_imag_slots": 2,
+    "foh_independent_return": true,
+    "perimeter_emission_cues": 8,
+    "validation": "original 80m span; blue silver branches to rose neon branches; two selectable IMAG ends"
+  },
+  "scenes": [
+    "4K 成片 - Cycles",
+    "实时渲染 - EEVEE"
+  ],
+  "render_cameras": {
+    "4K 成片 - Cycles": "J · 弧幕与凸台",
+    "实时渲染 - EEVEE": "J · 弧幕与凸台"
+  },
+  "coverage": {
+    "foh_antenna_geometry": "baseline; not a new independent photo acceptance",
+    "screen_pixels": "provisional; original VJ and singer image not recovered or distributed",
+    "confetti": "old effect hidden; new dynamic layer is separate build/dependency"
+  },
+  "resources": {
+    "external_image_dependencies": []
+  },
+  "duration": [
+    1,
+    250
+  ],
+  "reference_urls": [
+    "https://weibo.com/2/detail/5332369865179960",
+    "https://www.bilibili.com/video/BV1geta67Eej/?p=36",
+    "https://www.bilibili.com/video/BV1wd8x6dEGc/?p=19",
+    "https://www.bilibili.com/video/BV1gjhM6pEAh/?p=21"
+  ],
+  "sha256": "678901d60a9d9e805d5d9cebe1692894ac90070bdecf1ca5ab62638062f0a464"
+}
