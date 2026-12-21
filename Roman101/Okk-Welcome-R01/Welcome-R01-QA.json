@@ -1,0 +1,10 @@
+{
+  "revision": "R01",
+  "status": "editable single-photograph candidate",
+  "verified_reopen": true,
+  "external_asset_dependencies": 0,
+  "meshes": 25,
+  "sha256": "dc1277c9e80bc1cc9600df4706cc957e1ba0889f3999a2e10d90106260ff5a39",
+  "physical_reference_camera_calibrated": false,
+  "rear_depth_inferred": true
+}
