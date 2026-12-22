@@ -1,0 +1,58 @@
+{
+  "baseline": "DJ-R06b-ShortPile.blend",
+  "baseline_sha256": "6917f9e9c9768eba1f2a8b37facaf3099af0b25f674315d2fe34f383da64081f",
+  "protected_meshes": 60,
+  "arms": [
+    {
+      "arm": "Outer sleeve -1",
+      "old_axis_length": 0.655087486084085,
+      "new_axis_length": 0.7861049623024883,
+      "max_radial_scale": 0.84,
+      "root_preserved": true,
+      "shoulder_intersection_triangles_before": 50,
+      "shoulder_intersection_triangles_after": 48,
+      "cuff_intersection_triangles_before": 102,
+      "cuff_intersection_triangles_after": 100,
+      "mitten_translation": [
+        -0.10589844733476639,
+        -0.004395000170916319,
+        -0.07701807469129562
+      ],
+      "groom_strands_transformed": 6343
+    },
+    {
+      "arm": "Outer sleeve 1",
+      "old_axis_length": 0.7382037827919703,
+      "new_axis_length": 0.8858446360100061,
+      "max_radial_scale": 0.84,
+      "root_preserved": true,
+      "shoulder_intersection_triangles_before": 54,
+      "shoulder_intersection_triangles_after": 50,
+      "cuff_intersection_triangles_before": 102,
+      "cuff_intersection_triangles_after": 96,
+      "mitten_translation": [
+        0.10695969313383102,
+        -0.004439038690179586,
+        -0.10167452692985535
+      ],
+      "groom_strands_transformed": 6876
+    }
+  ],
+  "reference": "User requested slender, longer arms; physical photo used for qualitative proportions, no pose calibration.",
+  "status": "review candidate",
+  "unchanged_protected_meshes": true,
+  "original_short_pile_preserved": true,
+  "sha256": "d10cfd780be07180979c4aac426e7628a9f70731427cd6bcb61b03ea38794d98",
+  "reopened": true,
+  "changed_meshes": [
+    "Outer sleeve -1",
+    "Outer sleeve 1",
+    "Yellow fabric mitten -1",
+    "Yellow fabric mitten 1"
+  ],
+  "protected_meshes_after_reopen": 60,
+  "short_pile_strands": 94841,
+  "shoulder_cuff_intersect_after_reopen": true,
+  "reference_images": 0,
+  "linked_libraries": 0
+}
