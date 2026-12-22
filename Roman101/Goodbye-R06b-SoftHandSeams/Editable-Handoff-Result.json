@@ -1,0 +1,13 @@
+{
+  "state": "editable-estimate",
+  "eligible": true,
+  "acceptance_state": "hold",
+  "blocking": [
+    "mvp_and_proportions",
+    "component_and_junction_geometry",
+    "material_and_lighting",
+    "matched_view_geometry",
+    "independent_multiview"
+  ],
+  "note": "Editable, explicitly unverified handoff only; not a verified release."
+}

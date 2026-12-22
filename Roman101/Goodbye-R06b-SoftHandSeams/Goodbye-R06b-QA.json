@@ -1,0 +1,12 @@
+{
+  "status": "review candidate",
+  "baseline": "Goodbye-R06-ProportionHands.blend",
+  "baseline_sha256": "c80b56892e85d4d5fcb7ee4a37fe10ccd6fd8a2ffae759c2834a2001fba2b549",
+  "sha256": "bc30e54b2bfac3d176c0e63f1a9197013647f73eecc32c3ff90b74544ad3a9ea",
+  "mesh_hashes_preserved": true,
+  "groom_count": 31921,
+  "localized_trim_count": 430,
+  "trim_min_scale": 0.18,
+  "geometry_scope": "hand seam contact zone <.04 units only",
+  "prior_R06_proportion_record": "Goodbye-R06-QA.json; original overall width target failed; qualitative P47 comparison remains uncalibrated. No geometry modified in R06b."
+}

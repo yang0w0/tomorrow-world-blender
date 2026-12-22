@@ -1,0 +1,50 @@
+{
+  "candidate": "bc30e54b2bfac3d176c0e63f1a9197013647f73eecc32c3ff90b74544ad3a9ea",
+  "state": "hold",
+  "blocking": [
+    "mvp_and_proportions",
+    "component_and_junction_geometry",
+    "material_and_lighting",
+    "matched_view_geometry",
+    "independent_multiview"
+  ],
+  "gates": {
+    "reference_and_scope": {
+      "state": "pass",
+      "issue": null
+    },
+    "mvp_and_proportions": {
+      "state": "unverified",
+      "issue": "must pass with review evidence"
+    },
+    "component_and_junction_geometry": {
+      "state": "unverified",
+      "issue": "must pass with review evidence"
+    },
+    "material_and_lighting": {
+      "state": "unverified",
+      "issue": "must pass with review evidence"
+    },
+    "animation_and_effects": {
+      "state": "not-applicable",
+      "issue": null
+    },
+    "matched_view_geometry": {
+      "state": "unverified",
+      "issue": "must pass with review evidence"
+    },
+    "independent_multiview": {
+      "state": "unverified",
+      "issue": "must pass with review evidence"
+    },
+    "viewport_performance": {
+      "state": "not-applicable",
+      "issue": null
+    },
+    "reopen_and_package": {
+      "state": "pass",
+      "issue": null
+    }
+  },
+  "note": "Evidence-record gate, not image inspection or proof of physical dimensions."
+}

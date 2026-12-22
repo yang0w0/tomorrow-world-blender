@@ -1,0 +1,84 @@
+{
+  "candidate": "bc30e54b2bfac3d176c0e63f1a9197013647f73eecc32c3ff90b74544ad3a9ea",
+  "scope": {
+    "appearance_in_scope": true,
+    "animated_in_scope": false,
+    "strict_photo_match": true,
+    "interactive_in_scope": false,
+    "photo_reference_in_scope": true
+  },
+  "gates": {
+    "reference_and_scope": {
+      "status": "pass",
+      "evidence": [
+        "Private PDF physical photo, preserved privately; original baseline hash in Goodbye-R06b-QA.json"
+      ]
+    },
+    "mvp_and_proportions": {
+      "status": "unverified",
+      "evidence": [
+        "Goodbye-R06b-QA.json"
+      ],
+      "reason": "original R06 overall width/height frozen target failed, exact physical pose uncalibrated; localized hand seam treatment"
+    },
+    "component_and_junction_geometry": {
+      "status": "unverified",
+      "evidence": [
+        "Goodbye-R06b-QA.json"
+      ],
+      "reason": "original R06 overall width/height frozen target failed, exact physical pose uncalibrated; localized hand seam treatment"
+    },
+    "material_and_lighting": {
+      "status": "unverified",
+      "evidence": [
+        "Goodbye-R06b-QA.json"
+      ],
+      "reason": "original R06 overall width/height frozen target failed, exact physical pose uncalibrated; localized hand seam treatment"
+    },
+    "matched_view_geometry": {
+      "status": "unverified",
+      "evidence": [
+        "Goodbye-R06b-QA.json"
+      ],
+      "reason": "original R06 overall width/height frozen target failed, exact physical pose uncalibrated; localized hand seam treatment"
+    },
+    "independent_multiview": {
+      "status": "unverified",
+      "evidence": [
+        "Goodbye-R06b-QA.json"
+      ],
+      "reason": "original R06 overall width/height frozen target failed, exact physical pose uncalibrated; localized hand seam treatment"
+    },
+    "reopen_and_package": {
+      "status": "pass",
+      "evidence": [
+        "Goodbye-R06b-QA.json",
+        "Goodbye-R06b-SoftHandSeams.blend"
+      ],
+      "reason": "Verified Blender 5.2 reopen, no private source assets embedded."
+    },
+    "animation_and_effects": {
+      "status": "not-applicable",
+      "evidence": [
+        "Goodbye-R06b-QA.json"
+      ],
+      "reason": "Independent still character refinement; animation and desktop FPS not requested for this local revision."
+    },
+    "viewport_performance": {
+      "status": "not-applicable",
+      "evidence": [
+        "Goodbye-R06b-QA.json"
+      ],
+      "reason": "Independent still character refinement; animation and desktop FPS not requested for this local revision."
+    }
+  },
+  "editable_handoff": {
+    "status": "editable-estimate",
+    "candidate": "bc30e54b2bfac3d176c0e63f1a9197013647f73eecc32c3ff90b74544ad3a9ea",
+    "authorization": "User requested each editable revision be delivered for review and published as separate candidate.",
+    "artifact": "Goodbye-R06b-SoftHandSeams.blend",
+    "assumptions": "Same physical PDF reference; edited only requested parts; same virtual camera renders are not calibrated photos.",
+    "uncertainty": "original R06 overall width/height frozen target failed, exact physical pose uncalibrated; localized hand seam treatment",
+    "edit_control": "Independent editable .blend, prior version preserved, build and QA companion files."
+  }
+}

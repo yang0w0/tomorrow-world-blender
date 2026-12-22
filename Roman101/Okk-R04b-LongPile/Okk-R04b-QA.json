@@ -1,0 +1,799 @@
+{
+  "baseline": "Okk-R03b.blend",
+  "baseline_sha256": "89cd9cbbe019d88cdf21af632fb6fc83d56dd7f39e17f8ddcea4d0e0ba4c2359",
+  "candidate": "Okk-R04b-LongPile.blend",
+  "sha256": "4e100f2a7c52ef9d03a9ebd600bad2e348cd5ca71ef69cdecfea065e9bafdc25",
+  "status": "editable review candidate; physical photograph not calibrated",
+  "reopened": true,
+  "all_mesh_geometry_hashes_identical": true,
+  "protected_mesh_count": 24,
+  "before_ratios": {
+    "whole_w_h": 0.5274191453318584,
+    "whole_d_h": 0.28435037065996893,
+    "Okk | blunt triangular tooth -1": {
+      "w": 0.07264384999871254,
+      "d": 0.00971752405166626,
+      "h": 0.06316804885864258,
+      "w_over_h": 1.1500094005004793,
+      "d_over_h": 0.1538360647075253,
+      "h_over_whole": 0.019875807895897355,
+      "center_z_over_whole": 0.7305083328679071
+    },
+    "Okk | blunt triangular tooth 1": {
+      "w": 0.07284215465188026,
+      "d": 0.009731143712997437,
+      "h": 0.06329107284545898,
+      "w_over_h": 1.1509072508494624,
+      "d_over_h": 0.1537522319578697,
+      "h_over_whole": 0.019914517356973513,
+      "center_z_over_whole": 0.7305805755249155
+    },
+    "Okk | continuous terraced shag torso": {
+      "w": 0.9333731532096863,
+      "d": 0.7359625101089478,
+      "h": 1.0079998970031738,
+      "w_over_h": 0.9259655243861076,
+      "d_over_h": 0.7301216124098775,
+      "h_over_whole": 0.3171668695475033,
+      "center_z_over_whole": 0.47892204203359856
+    },
+    "Okk | finger cloth -1.0": {
+      "w": 0.08283710479736328,
+      "d": 0.09463991597294807,
+      "h": 0.2392985224723816,
+      "w_over_h": 0.34616638640935965,
+      "d_over_h": 0.39548892736632274,
+      "h_over_whole": 0.0752952093403529,
+      "center_z_over_whole": 0.3351397342152889
+    },
+    "Okk | finger cloth -1.1": {
+      "w": 0.08059293031692505,
+      "d": 0.09463991597294807,
+      "h": 0.22158145904541016,
+      "w_over_h": 0.3637169403258086,
+      "d_over_h": 0.42711116887064493,
+      "h_over_whole": 0.06972054057162246,
+      "center_z_over_whole": 0.3298535953418715
+    },
+    "Okk | finger cloth -1.2": {
+      "w": 0.07834863662719727,
+      "d": 0.09463991597294807,
+      "h": 0.20386433601379395,
+      "w_over_h": 0.3843175229133555,
+      "d_over_h": 0.4642298786706102,
+      "h_over_whole": 0.06414585304830817,
+      "center_z_over_whole": 0.33091082874293015
+    },
+    "Okk | finger cloth -1.3": {
+      "w": 0.07610440254211426,
+      "d": 0.09463991597294807,
+      "h": 0.18614721298217773,
+      "w_over_h": 0.4088398709971592,
+      "d_over_h": 0.5084143590267407,
+      "h_over_whole": 0.058571165524993876,
+      "center_z_over_whole": 0.3361969207298879
+    },
+    "Okk | finger cloth 1.0": {
+      "w": 0.08283710479736328,
+      "d": 0.09463991597294807,
+      "h": 0.2392985224723816,
+      "w_over_h": 0.34616638640935965,
+      "d_over_h": 0.39548892736632274,
+      "h_over_whole": 0.0752952093403529,
+      "center_z_over_whole": 0.3351397342152889
+    },
+    "Okk | finger cloth 1.1": {
+      "w": 0.08059290051460266,
+      "d": 0.09463991597294807,
+      "h": 0.22158145904541016,
+      "w_over_h": 0.36371680582754096,
+      "d_over_h": 0.42711116887064493,
+      "h_over_whole": 0.06972054057162246,
+      "center_z_over_whole": 0.3298535953418715
+    },
+    "Okk | finger cloth 1.2": {
+      "w": 0.07834863662719727,
+      "d": 0.09463991597294807,
+      "h": 0.20386433601379395,
+      "w_over_h": 0.3843175229133555,
+      "d_over_h": 0.4642298786706102,
+      "h_over_whole": 0.06414585304830817,
+      "center_z_over_whole": 0.33091082874293015
+    },
+    "Okk | finger cloth 1.3": {
+      "w": 0.07610440254211426,
+      "d": 0.09463991597294807,
+      "h": 0.18614721298217773,
+      "w_over_h": 0.4088398709971592,
+      "d_over_h": 0.5084143590267407,
+      "h_over_whole": 0.058571165524993876,
+      "center_z_over_whole": 0.3361969207298879
+    },
+    "Okk | frown opening": {
+      "w": 0.4595036059617996,
+      "d": 0.02379697561264038,
+      "h": 0.14884138107299805,
+      "w_over_h": 3.087203321073995,
+      "d_over_h": 0.15988144856684275,
+      "h_over_whole": 0.04683289654532689,
+      "center_z_over_whole": 0.7202522761594469
+    },
+    "Okk | layered elongated soft sleeve -1": {
+      "w": 0.4040534198284149,
+      "d": 0.44203080236911774,
+      "h": 1.0381994247436523,
+      "w_over_h": 0.3891867113374504,
+      "d_over_h": 0.4257667571702441,
+      "h_over_whole": 0.32666914202167435,
+      "center_z_over_whole": 0.4884778025809233
+    },
+    "Okk | layered elongated soft sleeve 1": {
+      "w": 0.4040534198284149,
+      "d": 0.44203080236911774,
+      "h": 1.0381994247436523,
+      "w_over_h": 0.3891867113374504,
+      "d_over_h": 0.4257667571702441,
+      "h_over_whole": 0.32666914202167435,
+      "center_z_over_whole": 0.4884778025809233
+    },
+    "Okk | lemon face insert": {
+      "w": 0.6331000924110413,
+      "d": 0.07854047417640686,
+      "h": 0.5040571689605713,
+      "w_over_h": 1.2560085073615213,
+      "d_over_h": 0.15581659980824616,
+      "h_over_whole": 0.15860143917425218,
+      "center_z_over_whole": 0.7460056581079123
+    },
+    "Okk | orange cushion hood": {
+      "w": 1.1126874685287476,
+      "d": 0.8229374885559082,
+      "h": 1.1349998712539673,
+      "w_over_h": 0.9803414931663661,
+      "d_over_h": 0.7250551382413046,
+      "h_over_whole": 0.35712737389427196,
+      "center_z_over_whole": 0.7508737666844998
+    },
+    "Okk | padded lightning horn -1": {
+      "w": 0.4905581474304199,
+      "d": 0.09024999663233757,
+      "h": 0.5034406185150146,
+      "w_over_h": 0.9744111408360457,
+      "d_over_h": 0.1792664185471279,
+      "h_over_whole": 0.15840744175885887,
+      "center_z_over_whole": 0.9207962791205706
+    },
+    "Okk | padded lightning horn 1": {
+      "w": 0.4905581474304199,
+      "d": 0.09024999663233757,
+      "h": 0.5034406185150146,
+      "w_over_h": 0.9744111408360457,
+      "d_over_h": 0.1792664185471279,
+      "h_over_whole": 0.15840744175885887,
+      "center_z_over_whole": 0.9207962791205706
+    },
+    "Okk | red grounded overshoe -1": {
+      "w": 0.5515870489180088,
+      "d": 0.7469401955604553,
+      "h": 0.31248003244400024,
+      "w_over_h": 1.7651913455201624,
+      "d_over_h": 2.3903613607513146,
+      "h_over_whole": 0.09832174981467658,
+      "center_z_over_whole": 0.04916087490733829
+    },
+    "Okk | red grounded overshoe 1": {
+      "w": 0.55158706381917,
+      "d": 0.7469401955604553,
+      "h": 0.31248003244400024,
+      "w_over_h": 1.7651913932069252,
+      "d_over_h": 2.3903613607513146,
+      "h_over_whole": 0.09832174981467658,
+      "center_z_over_whole": 0.04916087490733829
+    },
+    "Okk | separate long flared cloth trouser -1": {
+      "w": 0.4967209752649069,
+      "d": 0.5952481031417847,
+      "h": 1.175254613161087,
+      "w_over_h": 0.4226496707201808,
+      "d_over_h": 0.5064843791940059,
+      "h_over_whole": 0.3697935165328596,
+      "center_z_over_whole": 0.21152859554535872
+    },
+    "Okk | separate long flared cloth trouser 1": {
+      "w": 0.4967209752649069,
+      "d": 0.5952481031417847,
+      "h": 1.175254613161087,
+      "w_over_h": 0.4226496707201808,
+      "d_over_h": 0.5064843791940059,
+      "h_over_whole": 0.3697935165328596,
+      "center_z_over_whole": 0.21152859554535872
+    },
+    "Okk | small tongue": {
+      "w": 0.15032799541950226,
+      "d": 0.006034284830093384,
+      "h": 0.05712008476257324,
+      "w_over_h": 2.631788731483143,
+      "d_over_h": 0.10564208465683553,
+      "h_over_whole": 0.017972817781325978,
+      "center_z_over_whole": 0.70397205957101
+    },
+    "relative orange cushion hood / continuous terraced shag torso": {
+      "w": 1.19211428430573,
+      "d": 1.1181785447659354,
+      "h": 1.1259920508210068
+    },
+    "relative lemon face insert / orange cushion hood": {
+      "w": 0.5689828548605464,
+      "d": 0.09543917401822317,
+      "h": 0.4441032829401825
+    },
+    "relative layered elongated soft sleeve -1 / continuous terraced shag torso": {
+      "w": 0.43289590925018023,
+      "d": 0.6006159230905417,
+      "h": 1.029959852010167
+    },
+    "relative separate long flared cloth trouser -1 / continuous terraced shag torso": {
+      "w": 0.5321783399884402,
+      "d": 0.8088022079462546,
+      "h": 1.1659273147300595
+    }
+  },
+  "blockout_ratios": {
+    "whole_w_h": 0.5274191453318584,
+    "whole_d_h": 0.28435037065996893,
+    "Okk | blunt triangular tooth -1": {
+      "w": 0.07264384999871254,
+      "d": 0.00971752405166626,
+      "h": 0.06316804885864258,
+      "w_over_h": 1.1500094005004793,
+      "d_over_h": 0.1538360647075253,
+      "h_over_whole": 0.019875807895897355,
+      "center_z_over_whole": 0.7305083328679071
+    },
+    "Okk | blunt triangular tooth 1": {
+      "w": 0.07284215465188026,
+      "d": 0.009731143712997437,
+      "h": 0.06329107284545898,
+      "w_over_h": 1.1509072508494624,
+      "d_over_h": 0.1537522319578697,
+      "h_over_whole": 0.019914517356973513,
+      "center_z_over_whole": 0.7305805755249155
+    },
+    "Okk | continuous terraced shag torso": {
+      "w": 0.9333731532096863,
+      "d": 0.7359625101089478,
+      "h": 1.0079998970031738,
+      "w_over_h": 0.9259655243861076,
+      "d_over_h": 0.7301216124098775,
+      "h_over_whole": 0.3171668695475033,
+      "center_z_over_whole": 0.47892204203359856
+    },
+    "Okk | finger cloth -1.0": {
+      "w": 0.08283710479736328,
+      "d": 0.09463991597294807,
+      "h": 0.2392985224723816,
+      "w_over_h": 0.34616638640935965,
+      "d_over_h": 0.39548892736632274,
+      "h_over_whole": 0.0752952093403529,
+      "center_z_over_whole": 0.3351397342152889
+    },
+    "Okk | finger cloth -1.1": {
+      "w": 0.08059293031692505,
+      "d": 0.09463991597294807,
+      "h": 0.22158145904541016,
+      "w_over_h": 0.3637169403258086,
+      "d_over_h": 0.42711116887064493,
+      "h_over_whole": 0.06972054057162246,
+      "center_z_over_whole": 0.3298535953418715
+    },
+    "Okk | finger cloth -1.2": {
+      "w": 0.07834863662719727,
+      "d": 0.09463991597294807,
+      "h": 0.20386433601379395,
+      "w_over_h": 0.3843175229133555,
+      "d_over_h": 0.4642298786706102,
+      "h_over_whole": 0.06414585304830817,
+      "center_z_over_whole": 0.33091082874293015
+    },
+    "Okk | finger cloth -1.3": {
+      "w": 0.07610440254211426,
+      "d": 0.09463991597294807,
+      "h": 0.18614721298217773,
+      "w_over_h": 0.4088398709971592,
+      "d_over_h": 0.5084143590267407,
+      "h_over_whole": 0.058571165524993876,
+      "center_z_over_whole": 0.3361969207298879
+    },
+    "Okk | finger cloth 1.0": {
+      "w": 0.08283710479736328,
+      "d": 0.09463991597294807,
+      "h": 0.2392985224723816,
+      "w_over_h": 0.34616638640935965,
+      "d_over_h": 0.39548892736632274,
+      "h_over_whole": 0.0752952093403529,
+      "center_z_over_whole": 0.3351397342152889
+    },
+    "Okk | finger cloth 1.1": {
+      "w": 0.08059290051460266,
+      "d": 0.09463991597294807,
+      "h": 0.22158145904541016,
+      "w_over_h": 0.36371680582754096,
+      "d_over_h": 0.42711116887064493,
+      "h_over_whole": 0.06972054057162246,
+      "center_z_over_whole": 0.3298535953418715
+    },
+    "Okk | finger cloth 1.2": {
+      "w": 0.07834863662719727,
+      "d": 0.09463991597294807,
+      "h": 0.20386433601379395,
+      "w_over_h": 0.3843175229133555,
+      "d_over_h": 0.4642298786706102,
+      "h_over_whole": 0.06414585304830817,
+      "center_z_over_whole": 0.33091082874293015
+    },
+    "Okk | finger cloth 1.3": {
+      "w": 0.07610440254211426,
+      "d": 0.09463991597294807,
+      "h": 0.18614721298217773,
+      "w_over_h": 0.4088398709971592,
+      "d_over_h": 0.5084143590267407,
+      "h_over_whole": 0.058571165524993876,
+      "center_z_over_whole": 0.3361969207298879
+    },
+    "Okk | frown opening": {
+      "w": 0.4595036059617996,
+      "d": 0.02379697561264038,
+      "h": 0.14884138107299805,
+      "w_over_h": 3.087203321073995,
+      "d_over_h": 0.15988144856684275,
+      "h_over_whole": 0.04683289654532689,
+      "center_z_over_whole": 0.7202522761594469
+    },
+    "Okk | layered elongated soft sleeve -1": {
+      "w": 0.4040534198284149,
+      "d": 0.44203080236911774,
+      "h": 1.0381994247436523,
+      "w_over_h": 0.3891867113374504,
+      "d_over_h": 0.4257667571702441,
+      "h_over_whole": 0.32666914202167435,
+      "center_z_over_whole": 0.4884778025809233
+    },
+    "Okk | layered elongated soft sleeve 1": {
+      "w": 0.4040534198284149,
+      "d": 0.44203080236911774,
+      "h": 1.0381994247436523,
+      "w_over_h": 0.3891867113374504,
+      "d_over_h": 0.4257667571702441,
+      "h_over_whole": 0.32666914202167435,
+      "center_z_over_whole": 0.4884778025809233
+    },
+    "Okk | lemon face insert": {
+      "w": 0.6331000924110413,
+      "d": 0.07854047417640686,
+      "h": 0.5040571689605713,
+      "w_over_h": 1.2560085073615213,
+      "d_over_h": 0.15581659980824616,
+      "h_over_whole": 0.15860143917425218,
+      "center_z_over_whole": 0.7460056581079123
+    },
+    "Okk | orange cushion hood": {
+      "w": 1.1126874685287476,
+      "d": 0.8229374885559082,
+      "h": 1.1349998712539673,
+      "w_over_h": 0.9803414931663661,
+      "d_over_h": 0.7250551382413046,
+      "h_over_whole": 0.35712737389427196,
+      "center_z_over_whole": 0.7508737666844998
+    },
+    "Okk | padded lightning horn -1": {
+      "w": 0.4905581474304199,
+      "d": 0.09024999663233757,
+      "h": 0.5034406185150146,
+      "w_over_h": 0.9744111408360457,
+      "d_over_h": 0.1792664185471279,
+      "h_over_whole": 0.15840744175885887,
+      "center_z_over_whole": 0.9207962791205706
+    },
+    "Okk | padded lightning horn 1": {
+      "w": 0.4905581474304199,
+      "d": 0.09024999663233757,
+      "h": 0.5034406185150146,
+      "w_over_h": 0.9744111408360457,
+      "d_over_h": 0.1792664185471279,
+      "h_over_whole": 0.15840744175885887,
+      "center_z_over_whole": 0.9207962791205706
+    },
+    "Okk | red grounded overshoe -1": {
+      "w": 0.5515870489180088,
+      "d": 0.7469401955604553,
+      "h": 0.31248003244400024,
+      "w_over_h": 1.7651913455201624,
+      "d_over_h": 2.3903613607513146,
+      "h_over_whole": 0.09832174981467658,
+      "center_z_over_whole": 0.04916087490733829
+    },
+    "Okk | red grounded overshoe 1": {
+      "w": 0.55158706381917,
+      "d": 0.7469401955604553,
+      "h": 0.31248003244400024,
+      "w_over_h": 1.7651913932069252,
+      "d_over_h": 2.3903613607513146,
+      "h_over_whole": 0.09832174981467658,
+      "center_z_over_whole": 0.04916087490733829
+    },
+    "Okk | separate long flared cloth trouser -1": {
+      "w": 0.4967209752649069,
+      "d": 0.5952481031417847,
+      "h": 1.175254613161087,
+      "w_over_h": 0.4226496707201808,
+      "d_over_h": 0.5064843791940059,
+      "h_over_whole": 0.3697935165328596,
+      "center_z_over_whole": 0.21152859554535872
+    },
+    "Okk | separate long flared cloth trouser 1": {
+      "w": 0.4967209752649069,
+      "d": 0.5952481031417847,
+      "h": 1.175254613161087,
+      "w_over_h": 0.4226496707201808,
+      "d_over_h": 0.5064843791940059,
+      "h_over_whole": 0.3697935165328596,
+      "center_z_over_whole": 0.21152859554535872
+    },
+    "Okk | small tongue": {
+      "w": 0.15032799541950226,
+      "d": 0.006034284830093384,
+      "h": 0.05712008476257324,
+      "w_over_h": 2.631788731483143,
+      "d_over_h": 0.10564208465683553,
+      "h_over_whole": 0.017972817781325978,
+      "center_z_over_whole": 0.70397205957101
+    },
+    "relative orange cushion hood / continuous terraced shag torso": {
+      "w": 1.19211428430573,
+      "d": 1.1181785447659354,
+      "h": 1.1259920508210068
+    },
+    "relative lemon face insert / orange cushion hood": {
+      "w": 0.5689828548605464,
+      "d": 0.09543917401822317,
+      "h": 0.4441032829401825
+    },
+    "relative layered elongated soft sleeve -1 / continuous terraced shag torso": {
+      "w": 0.43289590925018023,
+      "d": 0.6006159230905417,
+      "h": 1.029959852010167
+    },
+    "relative separate long flared cloth trouser -1 / continuous terraced shag torso": {
+      "w": 0.5321783399884402,
+      "d": 0.8088022079462546,
+      "h": 1.1659273147300595
+    }
+  },
+  "reopened_ratios": {
+    "whole_w_h": 0.5274191453318584,
+    "whole_d_h": 0.28435037065996893,
+    "Okk | blunt triangular tooth -1": {
+      "w": 0.07264384999871254,
+      "d": 0.00971752405166626,
+      "h": 0.06316804885864258,
+      "w_over_h": 1.1500094005004793,
+      "d_over_h": 0.1538360647075253,
+      "h_over_whole": 0.019875807895897355,
+      "center_z_over_whole": 0.7305083328679071
+    },
+    "Okk | blunt triangular tooth 1": {
+      "w": 0.07284215465188026,
+      "d": 0.009731143712997437,
+      "h": 0.06329107284545898,
+      "w_over_h": 1.1509072508494624,
+      "d_over_h": 0.1537522319578697,
+      "h_over_whole": 0.019914517356973513,
+      "center_z_over_whole": 0.7305805755249155
+    },
+    "Okk | continuous terraced shag torso": {
+      "w": 0.9333731532096863,
+      "d": 0.7359625101089478,
+      "h": 1.0079998970031738,
+      "w_over_h": 0.9259655243861076,
+      "d_over_h": 0.7301216124098775,
+      "h_over_whole": 0.3171668695475033,
+      "center_z_over_whole": 0.47892204203359856
+    },
+    "Okk | finger cloth -1.0": {
+      "w": 0.08283710479736328,
+      "d": 0.09463991597294807,
+      "h": 0.2392985224723816,
+      "w_over_h": 0.34616638640935965,
+      "d_over_h": 0.39548892736632274,
+      "h_over_whole": 0.0752952093403529,
+      "center_z_over_whole": 0.3351397342152889
+    },
+    "Okk | finger cloth -1.1": {
+      "w": 0.08059293031692505,
+      "d": 0.09463991597294807,
+      "h": 0.22158145904541016,
+      "w_over_h": 0.3637169403258086,
+      "d_over_h": 0.42711116887064493,
+      "h_over_whole": 0.06972054057162246,
+      "center_z_over_whole": 0.3298535953418715
+    },
+    "Okk | finger cloth -1.2": {
+      "w": 0.07834863662719727,
+      "d": 0.09463991597294807,
+      "h": 0.20386433601379395,
+      "w_over_h": 0.3843175229133555,
+      "d_over_h": 0.4642298786706102,
+      "h_over_whole": 0.06414585304830817,
+      "center_z_over_whole": 0.33091082874293015
+    },
+    "Okk | finger cloth -1.3": {
+      "w": 0.07610440254211426,
+      "d": 0.09463991597294807,
+      "h": 0.18614721298217773,
+      "w_over_h": 0.4088398709971592,
+      "d_over_h": 0.5084143590267407,
+      "h_over_whole": 0.058571165524993876,
+      "center_z_over_whole": 0.3361969207298879
+    },
+    "Okk | finger cloth 1.0": {
+      "w": 0.08283710479736328,
+      "d": 0.09463991597294807,
+      "h": 0.2392985224723816,
+      "w_over_h": 0.34616638640935965,
+      "d_over_h": 0.39548892736632274,
+      "h_over_whole": 0.0752952093403529,
+      "center_z_over_whole": 0.3351397342152889
+    },
+    "Okk | finger cloth 1.1": {
+      "w": 0.08059290051460266,
+      "d": 0.09463991597294807,
+      "h": 0.22158145904541016,
+      "w_over_h": 0.36371680582754096,
+      "d_over_h": 0.42711116887064493,
+      "h_over_whole": 0.06972054057162246,
+      "center_z_over_whole": 0.3298535953418715
+    },
+    "Okk | finger cloth 1.2": {
+      "w": 0.07834863662719727,
+      "d": 0.09463991597294807,
+      "h": 0.20386433601379395,
+      "w_over_h": 0.3843175229133555,
+      "d_over_h": 0.4642298786706102,
+      "h_over_whole": 0.06414585304830817,
+      "center_z_over_whole": 0.33091082874293015
+    },
+    "Okk | finger cloth 1.3": {
+      "w": 0.07610440254211426,
+      "d": 0.09463991597294807,
+      "h": 0.18614721298217773,
+      "w_over_h": 0.4088398709971592,
+      "d_over_h": 0.5084143590267407,
+      "h_over_whole": 0.058571165524993876,
+      "center_z_over_whole": 0.3361969207298879
+    },
+    "Okk | frown opening": {
+      "w": 0.4595036059617996,
+      "d": 0.02379697561264038,
+      "h": 0.14884138107299805,
+      "w_over_h": 3.087203321073995,
+      "d_over_h": 0.15988144856684275,
+      "h_over_whole": 0.04683289654532689,
+      "center_z_over_whole": 0.7202522761594469
+    },
+    "Okk | layered elongated soft sleeve -1": {
+      "w": 0.4040534198284149,
+      "d": 0.44203080236911774,
+      "h": 1.0381994247436523,
+      "w_over_h": 0.3891867113374504,
+      "d_over_h": 0.4257667571702441,
+      "h_over_whole": 0.32666914202167435,
+      "center_z_over_whole": 0.4884778025809233
+    },
+    "Okk | layered elongated soft sleeve 1": {
+      "w": 0.4040534198284149,
+      "d": 0.44203080236911774,
+      "h": 1.0381994247436523,
+      "w_over_h": 0.3891867113374504,
+      "d_over_h": 0.4257667571702441,
+      "h_over_whole": 0.32666914202167435,
+      "center_z_over_whole": 0.4884778025809233
+    },
+    "Okk | lemon face insert": {
+      "w": 0.6331000924110413,
+      "d": 0.07854047417640686,
+      "h": 0.5040571689605713,
+      "w_over_h": 1.2560085073615213,
+      "d_over_h": 0.15581659980824616,
+      "h_over_whole": 0.15860143917425218,
+      "center_z_over_whole": 0.7460056581079123
+    },
+    "Okk | orange cushion hood": {
+      "w": 1.1126874685287476,
+      "d": 0.8229374885559082,
+      "h": 1.1349998712539673,
+      "w_over_h": 0.9803414931663661,
+      "d_over_h": 0.7250551382413046,
+      "h_over_whole": 0.35712737389427196,
+      "center_z_over_whole": 0.7508737666844998
+    },
+    "Okk | padded lightning horn -1": {
+      "w": 0.4905581474304199,
+      "d": 0.09024999663233757,
+      "h": 0.5034406185150146,
+      "w_over_h": 0.9744111408360457,
+      "d_over_h": 0.1792664185471279,
+      "h_over_whole": 0.15840744175885887,
+      "center_z_over_whole": 0.9207962791205706
+    },
+    "Okk | padded lightning horn 1": {
+      "w": 0.4905581474304199,
+      "d": 0.09024999663233757,
+      "h": 0.5034406185150146,
+      "w_over_h": 0.9744111408360457,
+      "d_over_h": 0.1792664185471279,
+      "h_over_whole": 0.15840744175885887,
+      "center_z_over_whole": 0.9207962791205706
+    },
+    "Okk | red grounded overshoe -1": {
+      "w": 0.5515870489180088,
+      "d": 0.7469401955604553,
+      "h": 0.31248003244400024,
+      "w_over_h": 1.7651913455201624,
+      "d_over_h": 2.3903613607513146,
+      "h_over_whole": 0.09832174981467658,
+      "center_z_over_whole": 0.04916087490733829
+    },
+    "Okk | red grounded overshoe 1": {
+      "w": 0.55158706381917,
+      "d": 0.7469401955604553,
+      "h": 0.31248003244400024,
+      "w_over_h": 1.7651913932069252,
+      "d_over_h": 2.3903613607513146,
+      "h_over_whole": 0.09832174981467658,
+      "center_z_over_whole": 0.04916087490733829
+    },
+    "Okk | separate long flared cloth trouser -1": {
+      "w": 0.4967209752649069,
+      "d": 0.5952481031417847,
+      "h": 1.175254613161087,
+      "w_over_h": 0.4226496707201808,
+      "d_over_h": 0.5064843791940059,
+      "h_over_whole": 0.3697935165328596,
+      "center_z_over_whole": 0.21152859554535872
+    },
+    "Okk | separate long flared cloth trouser 1": {
+      "w": 0.4967209752649069,
+      "d": 0.5952481031417847,
+      "h": 1.175254613161087,
+      "w_over_h": 0.4226496707201808,
+      "d_over_h": 0.5064843791940059,
+      "h_over_whole": 0.3697935165328596,
+      "center_z_over_whole": 0.21152859554535872
+    },
+    "Okk | small tongue": {
+      "w": 0.15032799541950226,
+      "d": 0.006034284830093384,
+      "h": 0.05712008476257324,
+      "w_over_h": 2.631788731483143,
+      "d_over_h": 0.10564208465683553,
+      "h_over_whole": 0.017972817781325978,
+      "center_z_over_whole": 0.70397205957101
+    },
+    "relative orange cushion hood / continuous terraced shag torso": {
+      "w": 1.19211428430573,
+      "d": 1.1181785447659354,
+      "h": 1.1259920508210068
+    },
+    "relative lemon face insert / orange cushion hood": {
+      "w": 0.5689828548605464,
+      "d": 0.09543917401822317,
+      "h": 0.4441032829401825
+    },
+    "relative layered elongated soft sleeve -1 / continuous terraced shag torso": {
+      "w": 0.43289590925018023,
+      "d": 0.6006159230905417,
+      "h": 1.029959852010167
+    },
+    "relative separate long flared cloth trouser -1 / continuous terraced shag torso": {
+      "w": 0.5321783399884402,
+      "d": 0.8088022079462546,
+      "h": 1.1659273147300595
+    }
+  },
+  "curves": [
+    {
+      "curve": "Okk | render-only hood shag pile",
+      "owner": "Okk | orange cushion hood",
+      "normal_orientation_correction": 1,
+      "strands": 11724,
+      "median_before": 0.07757867375721327,
+      "median_after": 0.11026725697622444,
+      "max_root_distance_before": 0.0010724021776695736,
+      "max_root_distance_after": 0.001072416896931827,
+      "median_root_distance_after": 0.0009598035248927772,
+      "median_visible_tip_after": 0.080377484933706,
+      "reattached": 0,
+      "guarded": 172,
+      "tip_inside_after_fraction": 0.0
+    },
+    {
+      "curve": "Okk | render-only torso pile",
+      "owner": "Okk | continuous terraced shag torso",
+      "normal_orientation_correction": 1,
+      "strands": 12000,
+      "median_before": 0.07853168587176687,
+      "median_after": 0.11160956477659822,
+      "max_root_distance_before": 0.0011200904846337854,
+      "max_root_distance_after": 0.001120329019613564,
+      "median_root_distance_after": 0.0009317216463387012,
+      "median_visible_tip_after": 0.07065728563702578,
+      "reattached": 0,
+      "guarded": 78,
+      "tip_inside_after_fraction": 0.0013333333333333333
+    },
+    {
+      "curve": "Okk | layered elongated soft sleeve -1 | shag pile",
+      "owner": "Okk | layered elongated soft sleeve -1",
+      "normal_orientation_correction": -1,
+      "strands": 5000,
+      "median_before": 0.061751681953392756,
+      "median_after": 0.09232279024041345,
+      "max_root_distance_before": 0.052959386084694415,
+      "max_root_distance_after": 0.0029824438970535994,
+      "median_root_distance_after": 0.0009999123285524547,
+      "median_visible_tip_after": 0.06609722076245816,
+      "reattached": 4438,
+      "guarded": 135,
+      "tip_inside_after_fraction": 0.0
+    },
+    {
+      "curve": "Okk | layered elongated soft sleeve 1 | shag pile",
+      "owner": "Okk | layered elongated soft sleeve 1",
+      "normal_orientation_correction": -1,
+      "strands": 5000,
+      "median_before": 0.06184515959596329,
+      "median_after": 0.09214255435729529,
+      "max_root_distance_before": 0.05402040298940847,
+      "max_root_distance_after": 0.002993405796587467,
+      "median_root_distance_after": 0.0009999109897762537,
+      "median_visible_tip_after": 0.06639221018849639,
+      "reattached": 4441,
+      "guarded": 135,
+      "tip_inside_after_fraction": 0.0
+    },
+    {
+      "curve": "Okk | separate long flared cloth trouser -1 | shag pile",
+      "owner": "Okk | separate long flared cloth trouser -1",
+      "normal_orientation_correction": -1,
+      "strands": 5600,
+      "median_before": 0.06419524174161174,
+      "median_after": 0.0905441628069209,
+      "max_root_distance_before": 0.05910494830459356,
+      "max_root_distance_after": 0.0029889941215515137,
+      "median_root_distance_after": 0.0009998841560445726,
+      "median_visible_tip_after": 0.06460675799462479,
+      "reattached": 4258,
+      "guarded": 1289,
+      "tip_inside_after_fraction": 0.0
+    },
+    {
+      "curve": "Okk | separate long flared cloth trouser 1 | shag pile",
+      "owner": "Okk | separate long flared cloth trouser 1",
+      "normal_orientation_correction": -1,
+      "strands": 5600,
+      "median_before": 0.06432647815837836,
+      "median_after": 0.08956288841951285,
+      "max_root_distance_before": 0.05836733803153038,
+      "max_root_distance_after": 0.002997166011482477,
+      "median_root_distance_after": 0.0009999005123972893,
+      "median_visible_tip_after": 0.0639577608963009,
+      "reattached": 4285,
+      "guarded": 1335,
+      "tip_inside_after_fraction": 0.0
+    }
+  ],
+  "reference_images": 0,
+  "linked_libraries": 0,
+  "privacy": "No original sources embedded.",
+  "notes": "User-directed material envelope change only. No calibrated physical-photo acceptance."
+}

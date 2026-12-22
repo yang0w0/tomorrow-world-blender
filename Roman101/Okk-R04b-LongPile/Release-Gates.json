@@ -1,0 +1,84 @@
+{
+  "candidate": "4e100f2a7c52ef9d03a9ebd600bad2e348cd5ca71ef69cdecfea065e9bafdc25",
+  "scope": {
+    "appearance_in_scope": true,
+    "animated_in_scope": false,
+    "strict_photo_match": true,
+    "interactive_in_scope": false,
+    "photo_reference_in_scope": true
+  },
+  "gates": {
+    "reference_and_scope": {
+      "status": "pass",
+      "evidence": [
+        "Private PDF physical photo, preserved privately; original baseline hash in Okk-R04b-QA.json"
+      ]
+    },
+    "mvp_and_proportions": {
+      "status": "unverified",
+      "evidence": [
+        "Okk-R04b-QA.json"
+      ],
+      "reason": "pile-only changes, protected geometry; exact multi-view physical match not calibrated"
+    },
+    "component_and_junction_geometry": {
+      "status": "unverified",
+      "evidence": [
+        "Okk-R04b-QA.json"
+      ],
+      "reason": "pile-only changes, protected geometry; exact multi-view physical match not calibrated"
+    },
+    "material_and_lighting": {
+      "status": "unverified",
+      "evidence": [
+        "Okk-R04b-QA.json"
+      ],
+      "reason": "pile-only changes, protected geometry; exact multi-view physical match not calibrated"
+    },
+    "matched_view_geometry": {
+      "status": "unverified",
+      "evidence": [
+        "Okk-R04b-QA.json"
+      ],
+      "reason": "pile-only changes, protected geometry; exact multi-view physical match not calibrated"
+    },
+    "independent_multiview": {
+      "status": "unverified",
+      "evidence": [
+        "Okk-R04b-QA.json"
+      ],
+      "reason": "pile-only changes, protected geometry; exact multi-view physical match not calibrated"
+    },
+    "reopen_and_package": {
+      "status": "pass",
+      "evidence": [
+        "Okk-R04b-QA.json",
+        "Okk-R04b-LongPile.blend"
+      ],
+      "reason": "Verified Blender 5.2 reopen, no private source assets embedded."
+    },
+    "animation_and_effects": {
+      "status": "not-applicable",
+      "evidence": [
+        "Okk-R04b-QA.json"
+      ],
+      "reason": "Independent still character refinement; animation and desktop FPS not requested for this local revision."
+    },
+    "viewport_performance": {
+      "status": "not-applicable",
+      "evidence": [
+        "Okk-R04b-QA.json"
+      ],
+      "reason": "Independent still character refinement; animation and desktop FPS not requested for this local revision."
+    }
+  },
+  "editable_handoff": {
+    "status": "editable-estimate",
+    "candidate": "4e100f2a7c52ef9d03a9ebd600bad2e348cd5ca71ef69cdecfea065e9bafdc25",
+    "authorization": "User requested each editable revision be delivered for review and published as separate candidate.",
+    "artifact": "Okk-R04b-LongPile.blend",
+    "assumptions": "Same physical PDF reference; edited only requested parts; same virtual camera renders are not calibrated photos.",
+    "uncertainty": "pile-only changes, protected geometry; exact multi-view physical match not calibrated",
+    "edit_control": "Independent editable .blend, prior version preserved, build and QA companion files."
+  }
+}

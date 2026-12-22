@@ -1,0 +1,84 @@
+{
+  "candidate": "997f971f8cb4f16b526c78af37eb39338bd2ee518007689d56ae00dc33f24049",
+  "scope": {
+    "appearance_in_scope": true,
+    "animated_in_scope": false,
+    "strict_photo_match": true,
+    "interactive_in_scope": false,
+    "photo_reference_in_scope": true
+  },
+  "gates": {
+    "reference_and_scope": {
+      "status": "pass",
+      "evidence": [
+        "Private PDF physical photo, preserved privately; original baseline hash in Welcome-R03-QA.json"
+      ]
+    },
+    "mvp_and_proportions": {
+      "status": "unverified",
+      "evidence": [
+        "Welcome-R03-QA.json"
+      ],
+      "reason": "body shape, proportion, leg contacts; physical photo pose and camera not calibrated"
+    },
+    "component_and_junction_geometry": {
+      "status": "unverified",
+      "evidence": [
+        "Welcome-R03-QA.json"
+      ],
+      "reason": "body shape, proportion, leg contacts; physical photo pose and camera not calibrated"
+    },
+    "material_and_lighting": {
+      "status": "unverified",
+      "evidence": [
+        "Welcome-R03-QA.json"
+      ],
+      "reason": "body shape, proportion, leg contacts; physical photo pose and camera not calibrated"
+    },
+    "matched_view_geometry": {
+      "status": "unverified",
+      "evidence": [
+        "Welcome-R03-QA.json"
+      ],
+      "reason": "body shape, proportion, leg contacts; physical photo pose and camera not calibrated"
+    },
+    "independent_multiview": {
+      "status": "unverified",
+      "evidence": [
+        "Welcome-R03-QA.json"
+      ],
+      "reason": "body shape, proportion, leg contacts; physical photo pose and camera not calibrated"
+    },
+    "reopen_and_package": {
+      "status": "pass",
+      "evidence": [
+        "Welcome-R03-QA.json",
+        "Welcome-R03-EggBody.blend"
+      ],
+      "reason": "Verified Blender 5.2 reopen, no private source assets embedded."
+    },
+    "animation_and_effects": {
+      "status": "not-applicable",
+      "evidence": [
+        "Welcome-R03-QA.json"
+      ],
+      "reason": "Independent still character refinement; animation and desktop FPS not requested for this local revision."
+    },
+    "viewport_performance": {
+      "status": "not-applicable",
+      "evidence": [
+        "Welcome-R03-QA.json"
+      ],
+      "reason": "Independent still character refinement; animation and desktop FPS not requested for this local revision."
+    }
+  },
+  "editable_handoff": {
+    "status": "editable-estimate",
+    "candidate": "997f971f8cb4f16b526c78af37eb39338bd2ee518007689d56ae00dc33f24049",
+    "authorization": "User requested each editable revision be delivered for review and published as separate candidate.",
+    "artifact": "Welcome-R03-EggBody.blend",
+    "assumptions": "Same physical PDF reference; edited only requested parts; same virtual camera renders are not calibrated photos.",
+    "uncertainty": "body shape, proportion, leg contacts; physical photo pose and camera not calibrated",
+    "edit_control": "Independent editable .blend, prior version preserved, build and QA companion files."
+  }
+}
