@@ -2,12 +2,12 @@
 name: concert-asset-rebuild
 description: Build, revise, and verify editable 3D models or scenes in Blender, from individual components to large multi-zone environments. Use for reference research, modeling from photos or dimensions, surface ownership, depth layers, proportions and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
 metadata:
-  version: "1.3.12"
+  version: "1.3.13"
 ---
 
 # 通用 Blender 建模与精修
 
-**开工检查：先核文件和指定证据。** 精修先记录基线的版本、路径、SHA-256、兼容的 Blender 版本，实际复开确认后复制到新版本；列出本轮须保护的部位。用户提供 PDF、图册等文件时，必须在建模前打开并检查有关页的原始图像，记录页码、目标版本、实物照片／手绘、可约束的部位与视角、缺失信息。仅有文件名、索引或低清缩略图不等于已完成比例核对。用户指定只用某份参考时，不擅自加入外部图像；该参考无法读取或缺少清晰有效视图，先恢复文件或请求补充，仅推进有用户授权且已有明确证据的独立改动，不凭默认体块假定尺寸。用户手绘修形标记是明确的设计要求，与实物测量证据分开记录；后续验收仍按适用的对照关卡执行。原始资料和私有记录不随公开模型发布。
+**开工检查：先核文件和指定证据。** 精修先记录基线的版本、路径、SHA-256、兼容的 Blender 版本，实际复开确认后复制到新版本；列出本轮须保护的部位。用户提供 PDF、图册等文件时，必须在建模前打开并检查有关页的原始图像，记录页码、目标版本、实物照片／手绘、可约束的部位与视角、缺失信息。仅有文件名、索引或低清缩略图不等于已完成比例核对。用户指定只用某份参考时，不擅自加入外部图像；该参考无法读取或缺少清晰有效视图，先恢复文件或请求补充，仅推进有用户授权且已有明确证据的独立改动，不凭默认体块假定尺寸。用户手绘修形标记是明确的设计要求，与实物测量证据分开记录；后续验收仍按适用的对照关卡执行。**公开交付的资料隔离：** 用户提供或收集的参考原图、PDF、视频帧、裁切、描边标注、含原图的对照板及其嵌入／打包副本均标记为 PRIVATE；不得发布到公共仓库。公开版本仅包含自制模型、模型渲染、脚本和不含参考像素的说明／数值记录。发布前检查文件清单、Blender 打包图像和引用，发现参考原图即停止该文件上传；私人审图材料另外交付。
 
 **实物对照是施工门槛。** 新建或精修先在原图上逐区标出比例关系、结构过渡和材质连续性，再建裸模或修改网格。把每条可见关系转成可检查的条件；不允许让默认形状、对称或独立零件替代证据。裸模和分区图未逐条通过，不进入绒毛、细化或交付。用[实物对照关卡和记录模板](references/reference-first-shape-gate.md)记录。
 
