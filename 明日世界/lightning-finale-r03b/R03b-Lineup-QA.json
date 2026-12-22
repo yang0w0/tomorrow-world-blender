@@ -1,0 +1,673 @@
+{
+  "base_sha256": "899240388b186c64e7f5d9436e2d912225818bd618c7d73b53fa612ae04c0cf7",
+  "output_sha256": "1a2dcd8b32d4b663e1675ab85991568d9c694919d68a329c2a51b820e4663aef",
+  "status": "editable lineup candidate, source-based show look not original concert master",
+  "roster_count": 22,
+  "row_width": 44.09409750056745,
+  "gap": 0.5,
+  "placements": [
+    {
+      "key": "Momo",
+      "name": "瞐瞐",
+      "source": "assets/Momo/Momo-R11.blend",
+      "source_sha256": "f1fc697f003188eb9eb17f407f53f21a634e2483916319c09339a2f97f5c4b88",
+      "geometry_objects": 67,
+      "parent_objects": 0,
+      "normalized_height": 2.37,
+      "uniform_scale": 0.6881533171491391,
+      "x": -21.298337900536463,
+      "y": -4.5,
+      "z": 4.755592956542968,
+      "foot_support_min": 4.648994445800781,
+      "foot_support_max": 4.740592956542969,
+      "support_variation": 0.0915985107421875,
+      "world_bounds": [
+        [
+          -22.047048568725586,
+          -4.8526787757873535,
+          4.755593299865723
+        ],
+        [
+          -20.54962730407715,
+          -4.147321701049805,
+          7.125593185424805
+        ]
+      ]
+    },
+    {
+      "key": "Jiong",
+      "name": "囧囧囧",
+      "source": "assets/Jiong/Jiongx3-R17-Textile-Color.blend",
+      "source_sha256": "9948eea75c639a50917cc7eaf3364b11b0a9d0a4d6764525a1e54af7fd0e4618",
+      "geometry_objects": 46,
+      "parent_objects": 1,
+      "normalized_height": 2.54,
+      "uniform_scale": 0.6195121796986736,
+      "x": -19.298468547674883,
+      "y": -4.5,
+      "z": 5.202282562255859,
+      "foot_support_min": 5.023689270019531,
+      "foot_support_max": 5.187282562255859,
+      "support_variation": 0.16359329223632812,
+      "world_bounds": [
+        [
+          -20.04962730407715,
+          -4.94326114654541,
+          5.202282905578613
+        ],
+        [
+          -18.54730987548828,
+          -4.056739330291748,
+          7.742282867431641
+        ]
+      ]
+    },
+    {
+      "key": "Futa",
+      "name": "福塔",
+      "source": "assets/Futa/Futa-Standalone-R13.blend",
+      "source_sha256": "1771717ee08accfd41545fd7760f1f7dcdbf7243af41619ed687adab4a11fceb",
+      "geometry_objects": 88,
+      "parent_objects": 4,
+      "normalized_height": 2.15,
+      "uniform_scale": 0.9542832215630243,
+      "x": -17.41652882236635,
+      "y": -4.5,
+      "z": 5.520424499511718,
+      "foot_support_min": 5.409435272216797,
+      "foot_support_max": 5.505424499511719,
+      "support_variation": 0.09598922729492188,
+      "world_bounds": [
+        [
+          -18.04730987548828,
+          -4.884099006652832,
+          5.5204243659973145
+        ],
+        [
+          -16.785747528076172,
+          -4.115900993347168,
+          7.670424461364746
+        ]
+      ]
+    },
+    {
+      "key": "Bomb",
+      "name": "怦怦",
+      "source": "assets/Bomb/Bomb-R08-Original.blend",
+      "source_sha256": "b1e0f146f899b427ceab254b5004636dfc3c0696263243c3cf60074d478bba8b",
+      "geometry_objects": 55,
+      "parent_objects": 0,
+      "normalized_height": 2.35,
+      "uniform_scale": 0.8371927268903171,
+      "x": -15.521390650900596,
+      "y": -4.5,
+      "z": 5.818615570068359,
+      "foot_support_min": 5.7479248046875,
+      "foot_support_max": 5.803615570068359,
+      "support_variation": 0.055690765380859375,
+      "world_bounds": [
+        [
+          -16.285747528076172,
+          -4.838225841522217,
+          5.818615436553955
+        ],
+        [
+          -14.757034301757812,
+          -4.161773681640625,
+          8.168615341186523
+        ]
+      ]
+    },
+    {
+      "key": "TopOne",
+      "name": "桃浦万",
+      "source": "assets/TopOne/TopOne-R07.blend",
+      "source_sha256": "231cc091faa9b08c6bc5fcff484211ad77cfae009f4a736b84f53faecfa0076f",
+      "geometry_objects": 59,
+      "parent_objects": 0,
+      "normalized_height": 2.34,
+      "uniform_scale": 0.8099688409642681,
+      "x": -13.395226846346164,
+      "y": -4.5,
+      "z": 6.126717224121093,
+      "foot_support_min": 6.0610809326171875,
+      "foot_support_max": 6.111717224121094,
+      "support_variation": 0.05063629150390625,
+      "world_bounds": [
+        [
+          -14.257033348083496,
+          -5.036199569702148,
+          6.126717567443848
+        ],
+        [
+          -12.533419609069824,
+          -3.9638006687164307,
+          8.466716766357422
+        ]
+      ]
+    },
+    {
+      "key": "Happy",
+      "name": "嗨皮牙",
+      "source": "assets/Happy/Happy-Standalone-R12.blend",
+      "source_sha256": "5f2be57e4d755f61f1f86487271c651c74801e0dbb1572ee1da7f75d5c3e4f4c",
+      "geometry_objects": 28,
+      "parent_objects": 1,
+      "normalized_height": 2.66,
+      "uniform_scale": 0.575259528336296,
+      "x": -11.219427780411824,
+      "y": -4.5,
+      "z": 6.401268615722656,
+      "foot_support_min": 6.323204040527344,
+      "foot_support_max": 6.386268615722656,
+      "support_variation": 0.0630645751953125,
+      "world_bounds": [
+        [
+          -12.03342056274414,
+          -4.925692081451416,
+          6.40126895904541
+        ],
+        [
+          -10.405435562133789,
+          -4.074308395385742,
+          9.06126880645752
+        ]
+      ]
+    },
+    {
+      "key": "Supoman",
+      "name": "酥坡曼",
+      "source": "assets/Supoman/Supoman-R08.blend",
+      "source_sha256": "23102591ba37d259e3a1a9ec06d295e7a70032521c5fc235d09d8ed9a123d21b",
+      "geometry_objects": 74,
+      "parent_objects": 0,
+      "normalized_height": 2.48,
+      "uniform_scale": 0.7542578873131733,
+      "x": -8.887187403904681,
+      "y": -4.5,
+      "z": 6.642792358398437,
+      "foot_support_min": 6.567539215087891,
+      "foot_support_max": 6.6277923583984375,
+      "support_variation": 0.060253143310546875,
+      "world_bounds": [
+        [
+          -9.905435562133789,
+          -4.891837120056152,
+          6.642792224884033
+        ],
+        [
+          -7.86893892288208,
+          -4.108162879943848,
+          9.12279224395752
+        ]
+      ]
+    },
+    {
+      "key": "DontWorry",
+      "name": "咘焦绿",
+      "source": "assets/DontWorry/DontWorry-R04.blend",
+      "source_sha256": "0523006d7fef8ceb337f78e7c549b0efe48d567db0a5fdaf359505c5391f5b40",
+      "geometry_objects": 70,
+      "parent_objects": 0,
+      "normalized_height": 2.26,
+      "uniform_scale": 0.757626524194886,
+      "x": -6.608282201615826,
+      "y": -4.5,
+      "z": 6.816448822021484,
+      "foot_support_min": 6.767852783203125,
+      "foot_support_max": 6.801448822021484,
+      "support_variation": 0.033596038818359375,
+      "world_bounds": [
+        [
+          -7.368939399719238,
+          -4.963667392730713,
+          6.816449165344238
+        ],
+        [
+          -5.847625255584717,
+          -4.036332607269287,
+          9.076449394226074
+        ]
+      ]
+    },
+    {
+      "key": "Shalala",
+      "name": "鲨啦啦",
+      "source": "assets/Shalala/Shalala-R04.blend",
+      "source_sha256": "d54b6131129abb5901e07820ca80e8cc8325ad4bf599aeb12e78189a34608012",
+      "geometry_objects": 48,
+      "parent_objects": 0,
+      "normalized_height": 2.44,
+      "uniform_scale": 0.7653701413517473,
+      "x": -4.630473360618967,
+      "y": -4.5,
+      "z": 6.920609130859375,
+      "foot_support_min": 6.884914398193359,
+      "foot_support_max": 6.905609130859375,
+      "support_variation": 0.020694732666015625,
+      "world_bounds": [
+        [
+          -5.347624778747559,
+          -4.8796234130859375,
+          6.920609474182129
+        ],
+        [
+          -3.9133212566375732,
+          -4.1203765869140625,
+          9.36060905456543
+        ]
+      ]
+    },
+    {
+      "key": "HotHot",
+      "name": "火辣辣",
+      "source": "assets/HotHot/HotHot-R15-Broader-Ankles.blend",
+      "source_sha256": "4cd894a8ca46136291eca05f668953867a36da66cc0574e57fa51e20274ac6bf",
+      "geometry_objects": 51,
+      "parent_objects": 0,
+      "normalized_height": 2.42,
+      "uniform_scale": 0.7138643219563022,
+      "x": -2.7765545669139686,
+      "y": -4.5,
+      "z": 6.979992523193359,
+      "foot_support_min": 6.955158233642578,
+      "foot_support_max": 6.964992523193359,
+      "support_variation": 0.00983428955078125,
+      "world_bounds": [
+        [
+          -3.4133214950561523,
+          -4.812315940856934,
+          6.979992389678955
+        ],
+        [
+          -2.1397876739501953,
+          -4.187684535980225,
+          9.399991989135742
+        ]
+      ]
+    },
+    {
+      "key": "Brando",
+      "name": "咘蓝朵",
+      "source": "assets/Brando/Brando-R13-UserFit.blend",
+      "source_sha256": "cc76d10f41b0443cd0b8ed8da5740cd358562eb0e750a5f031d849946f3f705f",
+      "geometry_objects": 64,
+      "parent_objects": 0,
+      "normalized_height": 2.35,
+      "uniform_scale": 0.7309486713296895,
+      "x": -0.9713350192358415,
+      "y": -4.5,
+      "z": 7.016602172851562,
+      "foot_support_min": 6.997203826904297,
+      "foot_support_max": 7.0016021728515625,
+      "support_variation": 0.004398345947265625,
+      "world_bounds": [
+        [
+          -1.6397876739501953,
+          -5.213405609130859,
+          7.016602039337158
+        ],
+        [
+          -0.30288243293762207,
+          -3.7865939140319824,
+          9.366601943969727
+        ]
+      ]
+    },
+    {
+      "key": "Dragon",
+      "name": "火泷果",
+      "source": "assets/Dragon/FireDragonFruit-R07-StageCostume.blend",
+      "source_sha256": "956fdcccc62c2a6df5b5449a43f317b9247f236f45277d3289829a5994ef6c5f",
+      "geometry_objects": 89,
+      "parent_objects": 0,
+      "normalized_height": 2.4,
+      "uniform_scale": 0.7377805325764037,
+      "x": 0.9053868347432805,
+      "y": -4.5,
+      "z": 7.011498107910156,
+      "foot_support_min": 6.993274688720703,
+      "foot_support_max": 6.996498107910156,
+      "support_variation": 0.003223419189453125,
+      "world_bounds": [
+        [
+          0.19711750745773315,
+          -4.862250328063965,
+          7.01149845123291
+        ],
+        [
+          1.6136560440063477,
+          -4.137749671936035,
+          9.411498069763184
+        ]
+      ]
+    },
+    {
+      "key": "Delay",
+      "name": "橙来迟了",
+      "source": "assets/Delay/Delay-R03.blend",
+      "source_sha256": "42fcd921c5b8b899f46945a058b3cc7c89d475cc858431171450403037976250",
+      "geometry_objects": 52,
+      "parent_objects": 0,
+      "normalized_height": 2.22,
+      "uniform_scale": 0.9507494196047225,
+      "x": 2.921793159517222,
+      "y": -4.5,
+      "z": 6.976444854736328,
+      "foot_support_min": 6.93359375,
+      "foot_support_max": 6.961444854736328,
+      "support_variation": 0.027851104736328125,
+      "world_bounds": [
+        [
+          2.1136562824249268,
+          -4.996766567230225,
+          6.976444721221924
+        ],
+        [
+          3.7299301624298096,
+          -4.003233432769775,
+          9.196444511413574
+        ]
+      ]
+    },
+    {
+      "key": "Wifi",
+      "name": "绿由器",
+      "source": "assets/Wifi/Wifi-R05.blend",
+      "source_sha256": "714c7374e87e4b6a603f2582a4f304895e0cfbe8c934140710072f1ae60aaeca",
+      "geometry_objects": 68,
+      "parent_objects": 0,
+      "normalized_height": 2.43,
+      "uniform_scale": 0.6621253547270095,
+      "x": 4.956281704878753,
+      "y": -4.5,
+      "z": 6.907112731933593,
+      "foot_support_min": 6.869403839111328,
+      "foot_support_max": 6.892112731933594,
+      "support_variation": 0.022708892822265625,
+      "world_bounds": [
+        [
+          4.2299299240112305,
+          -4.916477203369141,
+          6.9071125984191895
+        ],
+        [
+          5.682633399963379,
+          -4.083523273468018,
+          9.337112426757812
+        ]
+      ]
+    },
+    {
+      "key": "Open",
+      "name": "合不龙嘴",
+      "source": "assets/Open/Open-R03.blend",
+      "source_sha256": "ca7c8597bc1b791edf94fbc9207d5fd5da6b3a03aad91143baf080c35857074a",
+      "geometry_objects": 73,
+      "parent_objects": 0,
+      "normalized_height": 2.36,
+      "uniform_scale": 0.7442447312859155,
+      "x": 6.8159854953952745,
+      "y": -4.5,
+      "z": 6.794922485351562,
+      "foot_support_min": 6.748527526855469,
+      "foot_support_max": 6.7799224853515625,
+      "support_variation": 0.03139495849609375,
+      "world_bounds": [
+        [
+          6.182633399963379,
+          -4.780951976776123,
+          6.794922351837158
+        ],
+        [
+          7.449337959289551,
+          -4.219047546386719,
+          9.154922485351562
+        ]
+      ]
+    },
+    {
+      "key": "DJ",
+      "name": "动磁哒磁",
+      "source": "assets/DJ/DJ-R08-HeadBodyFit.blend",
+      "source_sha256": "342259c1992e4438bdccc9721a5dc42925d668fea59a17083525d2c300e6e2d9",
+      "geometry_objects": 87,
+      "parent_objects": 0,
+      "normalized_height": 2.49,
+      "uniform_scale": 0.6842539189818663,
+      "x": 8.71672855046096,
+      "y": -4.5,
+      "z": 6.644993438720703,
+      "foot_support_min": 6.6006011962890625,
+      "foot_support_max": 6.629993438720703,
+      "support_variation": 0.029392242431640625,
+      "world_bounds": [
+        [
+          7.949337959289551,
+          -4.787728786468506,
+          6.644993782043457
+        ],
+        [
+          9.484119415283203,
+          -4.212271213531494,
+          9.134993553161621
+        ]
+      ]
+    },
+    {
+      "key": "RabbitTwo",
+      "name": "蓝波兔",
+      "source": "assets/RabbitTwo/RabbitTwo-R02.blend",
+      "source_sha256": "9a06352c39611f881c16f2a42933fe23f8fc9c911dddaf135b03d193fc8b6f56",
+      "geometry_objects": 48,
+      "parent_objects": 0,
+      "normalized_height": 2.08,
+      "uniform_scale": 1.1075612229831953,
+      "x": 10.839156611554953,
+      "y": -4.5,
+      "z": 6.4526640319824216,
+      "foot_support_min": 6.344390869140625,
+      "foot_support_max": 6.437664031982422,
+      "support_variation": 0.09327316284179688,
+      "world_bounds": [
+        [
+          9.984118461608887,
+          -4.795165061950684,
+          6.452663898468018
+        ],
+        [
+          11.694193840026855,
+          -4.204834938049316,
+          8.532663345336914
+        ]
+      ]
+    },
+    {
+      "key": "Goodbye",
+      "name": "菇得拜",
+      "source": "assets/Goodbye/Goodbye-R06b-SoftHandSeams.blend",
+      "source_sha256": "bc30e54b2bfac3d176c0e63f1a9197013647f73eecc32c3ff90b74544ad3a9ea",
+      "geometry_objects": 36,
+      "parent_objects": 0,
+      "normalized_height": 2.42,
+      "uniform_scale": 0.7819063059620869,
+      "x": 13.242730217792014,
+      "y": -4.5,
+      "z": 6.165947570800781,
+      "foot_support_min": 6.059810638427734,
+      "foot_support_max": 6.150947570800781,
+      "support_variation": 0.09113693237304688,
+      "world_bounds": [
+        [
+          12.194193840026855,
+          -5.059453964233398,
+          6.165947437286377
+        ],
+        [
+          14.291266441345215,
+          -3.9405457973480225,
+          8.585947036743164
+        ]
+      ]
+    },
+    {
+      "key": "Relax",
+      "name": "放青松",
+      "source": "assets/Relax/Relax-R06.blend",
+      "source_sha256": "8085e17582de76555420fb26762d834a0c9851ce96ff065fff6eb1f34bd2c750",
+      "geometry_objects": 37,
+      "parent_objects": 0,
+      "normalized_height": 2.3,
+      "uniform_scale": 0.8434176987342159,
+      "x": 15.492990083339222,
+      "y": -4.5,
+      "z": 5.82161392211914,
+      "foot_support_min": 5.745025634765625,
+      "foot_support_max": 5.806613922119141,
+      "support_variation": 0.061588287353515625,
+      "world_bounds": [
+        [
+          14.791267395019531,
+          -4.925504684448242,
+          5.821613788604736
+        ],
+        [
+          16.194713592529297,
+          -4.074495792388916,
+          8.121613502502441
+        ]
+      ]
+    },
+    {
+      "key": "SoEasy",
+      "name": "蓝不岛",
+      "source": "assets/SoEasy/SoEasy-R02-Stage.blend",
+      "source_sha256": "1b5157262fb8bb7b5b2448a8e3e2319ab2ed27cd34fcc5580019862d79100999",
+      "geometry_objects": 68,
+      "parent_objects": 0,
+      "normalized_height": 2.26,
+      "uniform_scale": 0.7966161204578215,
+      "x": 17.356701595713684,
+      "y": -4.5,
+      "z": 5.536942138671875,
+      "foot_support_min": 5.417472839355469,
+      "foot_support_max": 5.521942138671875,
+      "support_variation": 0.10446929931640625,
+      "world_bounds": [
+        [
+          16.694713592529297,
+          -4.815858364105225,
+          5.536942005157471
+        ],
+        [
+          18.018688201904297,
+          -4.184141635894775,
+          7.796942234039307
+        ]
+      ]
+    },
+    {
+      "key": "Okk",
+      "name": "没柿哒",
+      "source": "assets/Okk/Okk-R04b-LongPile.blend",
+      "source_sha256": "4e100f2a7c52ef9d03a9ebd600bad2e348cd5ca71ef69cdecfea065e9bafdc25",
+      "geometry_objects": 31,
+      "parent_objects": 0,
+      "normalized_height": 2.4,
+      "uniform_scale": 0.755191968199313,
+      "x": 19.15154043725397,
+      "y": -4.5,
+      "z": 5.1876799011230466,
+      "foot_support_min": 5.103607177734375,
+      "foot_support_max": 5.172679901123047,
+      "support_variation": 0.06907272338867188,
+      "world_bounds": [
+        [
+          18.51869010925293,
+          -4.841346740722656,
+          5.187680244445801
+        ],
+        [
+          19.784391403198242,
+          -4.158653259277344,
+          7.587679862976074
+        ]
+      ]
+    },
+    {
+      "key": "Welcome",
+      "name": "福来",
+      "source": "assets/Welcome/Welcome-R03-EggBody.blend",
+      "source_sha256": "997f971f8cb4f16b526c78af37eb39338bd2ee518007689d56ae00dc33f24049",
+      "geometry_objects": 52,
+      "parent_objects": 0,
+      "normalized_height": 2.45,
+      "uniform_scale": 0.6712328608870107,
+      "x": 21.16572002826431,
+      "y": -4.5,
+      "z": 4.803040161132812,
+      "foot_support_min": 4.644157409667969,
+      "foot_support_max": 4.7880401611328125,
+      "support_variation": 0.14388275146484375,
+      "world_bounds": [
+        [
+          20.284391403198242,
+          -4.9443559646606445,
+          4.803040504455566
+        ],
+        [
+          22.047048568725586,
+          -4.055643558502197,
+          7.253040313720703
+        ]
+      ]
+    }
+  ],
+  "deck_support": "cast rays onto original deck; placed sole plane above highest sampled support; no skin deformation",
+  "original_geometry_intact": true,
+  "scene_names": [
+    "4K 成片 - Cycles",
+    "R03 · 闪电视听时间轴（需授权音轨）",
+    "实时渲染 - EEVEE"
+  ],
+  "original_media_embedded": false,
+  "audio": "silent replaceable timeline strip only; actual authorized audio needed",
+  "sound_placeholder_packed": true,
+  "screens": "R02 original reconstruction VJ; independently replaceable FOH / left/right IMAG nodes",
+  "references": [
+    "https://www.bilibili.com/video/BV1wd8x6dEGc/?p=19",
+    "https://www.bilibili.com/video/BV1geta67Eej/?p=36",
+    "https://www.sina.cn/news/detail/5251697153671887.html"
+  ],
+  "parent_lineup_sha256": "1a2dcd8b32d4b663e1675ab85991568d9c694919d68a329c2a51b820e4663aef",
+  "final_sha256": "56cb29dae02bce3deccbef2071a4cf7b681878769ce773a35a21d2eeb57601d0",
+  "preview_media_slots": {
+    "left": 1,
+    "right": 1,
+    "foh": 4
+  },
+  "preview_media": "Original Blender render stills of stage groups, not source concert footage; left/right independent and FOH independent control, no original singer/vocal recording",
+  "user_authorized_audio": "Awaiting file; packed silent replacement track",
+  "reopened": true,
+  "reopened_group_count": 22,
+  "media_slots_verified": {
+    "Left IMAG original video slot": 1,
+    "Right IMAG original video slot": 1,
+    "FOH IMAG original video slot": 4
+  },
+  "sequence_tracks": [
+    {
+      "name": "4K舞台画面",
+      "type": "SCENE",
+      "frame_start": 1,
+      "frame_end": 251
+    },
+    {
+      "name": "替换为已授权的《闪电》现场音频",
+      "type": "SOUND",
+      "frame_start": 1,
+      "frame_end": 251
+    }
+  ],
+  "external_images": []
+}
