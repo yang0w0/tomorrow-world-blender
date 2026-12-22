@@ -1,0 +1,53 @@
+{
+  "baseline": "DJ-R05b-PDF-Editable.blend",
+  "baseline_sha256": "588dcd0dc57f7e2ca14a57de787d75e6d50b52775bb19f119641c5d43a6c1656",
+  "sha256": "6917f9e9c9768eba1f2a8b37facaf3099af0b25f674315d2fe34f383da64081f",
+  "protected_meshes": 64,
+  "mesh_geometry_unchanged": true,
+  "short_pile_strands": 94841,
+  "strands_by_owner": {
+    "Antenna loop stem -1": 2986,
+    "Antenna loop stem 1": 2986,
+    "Body • sewn radio cabinet": 32000,
+    "Head • continuous radio case, sewn two-tone panel": 27250,
+    "Left antenna sewn lightning": 1794,
+    "Outer sleeve -1": 4905,
+    "Outer sleeve 1": 5438,
+    "Red softened DJ footwear -1": 4526,
+    "Red softened DJ footwear 1": 4526,
+    "Right antenna sewn heart": 1450,
+    "Soft padded antenna wrap": 684,
+    "Soft padded antenna wrap.001": 684,
+    "Soft padded antenna wrap.002": 684,
+    "Soft padded antenna wrap.003": 684,
+    "Soft padded antenna wrap.004": 684,
+    "Soft padded antenna wrap.005": 684,
+    "Yellow fabric mitten -1": 1438,
+    "Yellow fabric mitten 1": 1438
+  },
+  "material_names": [
+    "Vivid orange-red costume velour",
+    "Warm lemon fuzzy felt",
+    "Warm seam edge",
+    "Lilac leg pile"
+  ],
+  "image_data": 0,
+  "linked_libraries": 0,
+  "physical_photo_camera_calibrated": false,
+  "source": "User supplied physical photo, material judgment only; no source pixels stored",
+  "status": "review candidate",
+  "reopened": true,
+  "reopened_original_mesh_hashes_identical": true,
+  "new_fiber_objects": 19,
+  "render_only": true,
+  "rendered_views": [
+    "Front",
+    "Detail",
+    "Side",
+    "Rear"
+  ],
+  "same_virtual_camera_before_after": [
+    "Front",
+    "Detail"
+  ]
+}
