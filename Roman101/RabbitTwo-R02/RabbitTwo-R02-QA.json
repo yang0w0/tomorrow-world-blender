@@ -1,0 +1,16 @@
+{
+  "revision": "RabbitTwo R02",
+  "reopened": true,
+  "file_sha256": "9a06352c39611f881c16f2a42933fe23f8fc9c911dddaf135b03d193fc8b6f56",
+  "mesh_objects": 42,
+  "editable_cameras": [
+    "Front",
+    "Three quarter",
+    "Side",
+    "Rear"
+  ],
+  "external_file_dependencies": [],
+  "physical_photo_acceptance": "not passed: PDF photo covers near-front; no calibrated side/rear or independent holdout",
+  "design_only_collection": "03 Rabbit Two | design-only secondary details",
+  "root_contact": "continuous cloth feet end on z=0 flats"
+}

@@ -1,0 +1,12 @@
+{
+  "baseline_sha256": "dc1277c9e80bc1cc9600df4706cc957e1ba0889f3999a2e10d90106260ff5a39",
+  "sha256": "5686cb62fb189a67256d503bb74de4d656a4c60d2f20ab5a8308a66e52f8b71a",
+  "reopened": true,
+  "reference": "P45 left physical image and neutral drawing; pose differs; no camera lock; private only",
+  "photo_calibrated": false,
+  "objects": 60,
+  "external_libraries": 0,
+  "image_datablocks": [],
+  "leg_to_torso_target": "0.7 approximate from visible photo and neutral design, not measurement",
+  "foot_tip_and_floor_correction": true
+}
