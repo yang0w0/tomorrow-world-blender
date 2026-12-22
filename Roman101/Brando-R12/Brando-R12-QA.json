@@ -1,0 +1,72 @@
+{
+  "input_sha256": "8792a112df1f405cb4dff64666fb5e8288394c082f46af06c4d1c9baa3c5b37b",
+  "sha256": "088fb7024c4338414466cb660183b75f0cd471b18fea6f8d7ebd0d2cfec290f1",
+  "reopened": true,
+  "leg_and_sole_vertices_below_z_0_49_preserved": true,
+  "crest_buried_counts": [
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      11,
+      6
+    ],
+    [
+      12,
+      6
+    ],
+    [
+      13,
+      6
+    ]
+  ],
+  "evidence": "user directed abdomen width preservation and less rounded hem; previous head/eye retained",
+  "abdominal_x_y_preserved_vs_R10": true,
+  "external_or_packed_reference_images": 0,
+  "photo_calibrated": false,
+  "changed_mesh_or_curve_objects_vs_R11b": [
+    "Chest ice lightning fabric applique",
+    "Suit | continuous torso and two tapered cloth legs",
+    "Suit | continuous torso and two tapered cloth legs | directional pile"
+  ],
+  "nonbody_protected_geometry_unchanged": true,
+  "external_linked_libraries": 0,
+  "image_datablocks": []
+}
