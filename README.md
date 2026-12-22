@@ -1,18 +1,14 @@
-# 罗曼 101 · 六只精修候选
-Blender 5.2 LTS。尚未通过最终实拍验收。姿态、轮廓及材质仍需审阅。前两只预览关闭长绒以检查体块。
-|角色|工程|模型预览|
-|---|---|---|
-|咘蓝朵|[Brando-R13b](Brando-R13b.blend)|[PNG](Brando-R13b.png)|
-|没柿哒|[Okk-R03b](Okk-R03b.blend)|[PNG](Okk-R03b.png)|
-|蓝波兔|[RabbitTwo-R03c](RabbitTwo-R03c.blend)|[PNG](RabbitTwo-R03c.png)|
-|动磁哒磁|[DJ-R06c](DJ-R06c.blend)|[PNG](DJ-R06c.png)|
-|菇得拜|[Goodbye-R06c](Goodbye-R06c.blend)|[PNG](Goodbye-R06c.png)|
-|福来|[Welcome-R03c](Welcome-R03c.blend)|[PNG](Welcome-R03c.png)|
+# 罗曼 101 · 用户指定回退版本
 
-## 重建
-使用空工作目录，将同仓库提交 f0b35114e892407a161cb5c40d6e541170b89bf9 签出至子目录 base。复制 base/Roman101 下 Brando-R12 和 Okk-R02 两个目录中的同名工程到工作目录。将两个脚本也复制至工作目录，依次运行以下命令。脚本会在当前目录生成新工程及预览。
-~~~
-blender -b --factory-startup --disable-autoexec -P second.py
-blender -b --factory-startup --disable-autoexec -P fourc.py
-~~~
-QA.json 记录工程复开检查。SHA256SUMS 列出其余文件的 SHA-256。
+保留没柿哒 Codex R03b，其余五只恢复交接 Codex 前的 Dot 候选。此分支是用户选择的工作基线，旧版和 Codex 分支全部保留，无参考原图、PDF 或私人对照。未声称实拍最终验收通过。
+
+| 角色 | 当前版本 | 下载 | 模型渲染 |
+|---|---|---|---|
+| 咘蓝朵 | R12 | [工程](Brando-R12.blend) | [正面](Brando-R12-Front.png) |
+| 没柿哒 | R03b（保留 Codex） | [工程](Okk-R03b.blend) | [正面](Okk-R03b.png) |
+| 蓝波兔 | R02 | [工程](RabbitTwo-R02.blend) | [正面](RabbitTwo-R02-Front.png) |
+| 动磁哒磁 | R05b | [工程](DJ-R05b-PDF-Editable.blend) | [正面](DJ-R05b-Front.png) |
+| 菇得拜 | R05 | [工程](Goodbye-R05-PDF.blend) | [正面](Goodbye-R05-Front.png) |
+| 福来 | R02b | [工程](Welcome-R02b.blend) | [正面](Welcome-R02b-Front.png) |
+
+Blender 5.2。五只工程沿用原提交的 Git 对象（没有再编辑或转换），没柿哒沿用 Codex 独立审阅分支的原文件；源代码和各自 QA 随附。脚本在相应旧版的独立原目录中运行更方便。完整旧候选参见 [Dot 交接版](https://github.com/yang0w0/tomorrow-world-blender/tree/deliveries/roman101-pdf-handoff-20261222)；[Codex 审阅版](https://github.com/yang0w0/tomorrow-world-blender/tree/review/roman101-handoff-6b2a4f72)。核对模型 SHA 见 MODEL-SHA256SUMS。
