@@ -24,5 +24,6 @@ GitHub Releases 中的模型按[下载清单](明日世界/releases/)另取。�
 | 角色 | 用户确认正式版 | 工程与配套文件 |
 | --- | --- | --- |
 | 咘蓝朵（Brando） | R13 · 2026-12-22 | [下载与说明](https://github.com/yang0w0/tomorrow-world-blender/tree/db003c09c71cf667fec3072f44ca46e406dcd5cc/Roman101/Brando-R13-UserFit) |
+| 动磁哒磁（DJ） | R08 · 2026-12-22 | [下载与说明](https://github.com/yang0w0/tomorrow-world-blender/tree/2042d4eba13a36fd4ed00318466bbcdd7a274db5/Roman101/DJ-R08-HeadBodyFit) |
 
 用户确认的正式版本保留历史工程，不等同实拍测绘验收。

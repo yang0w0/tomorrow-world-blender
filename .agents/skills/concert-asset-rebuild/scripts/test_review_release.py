@@ -8,6 +8,7 @@ def fixture(strict=False):
     scope["strict_photo_match"] = strict
     scope["photo_reference_in_scope"] = strict
     return {"candidate":"release-candidate-hash","scope":scope,
+            "proportion_review":proportion_fixture(),
             **({"required_photo_checks":["front.region"],
                 "required_photo_scopes":{"front.region":"cross-depth"},
                 } if strict else {}),
@@ -125,3 +126,88 @@ class ReleaseTest(unittest.TestCase):
         self.assertIn("matched_view_geometry",delivery["blocking"])
         d["gates"]["reopen_and_package"].pop("evidence")
         self.assertFalse(editable_handoff(d,audit(d))["eligible"])
+
+
+def proportion_fixture():
+    return {
+        "workflow": "revision", "baseline_id": "baseline-hash",
+        "candidate": "release-candidate-hash",
+        "scope": "assembled", "scope_evidence": "part inventory",
+        "frozen_plan_evidence": "pre-edit measurement sheet",
+        "required": {
+            "whole": {"kind":"overall", "basis":"total width / height", "source":"dimension sheet", "reference_method":"measured-dimensions", "min":0.8,"max":0.9},
+            "part": {"kind":"part", "basis":"component width / height", "source":"dimension sheet", "reference_method":"measured-dimensions", "min":0.3,"max":0.4},
+            "relative": {"kind":"relative", "basis":"component width / adjacent width", "source":"dimension sheet", "reference_method":"measured-dimensions", "min":0.5,"max":0.6},
+        },
+        "measurements":{
+            k: {"before":v["max"]+0.1, "before_evidence":"baseline mesh",
+                "blockout":v["min"], "blockout_evidence":"naked mesh",
+                "final":(v["min"]+v["max"])/2, "final_evidence":"reopened final model", "status":"pass"}
+            for k,v in {
+                "whole":{"min":0.8,"max":0.9},
+                "part":{"min":0.3,"max":0.4},
+                "relative":{"min":0.5,"max":0.6}
+            }.items()
+        }
+    }
+
+
+class ProportionRegressionTest(unittest.TestCase):
+    def manifest(self):
+        d=fixture()
+        d["proportion_review"]=proportion_fixture()
+        return d
+
+    def check_blocked(self, d):
+        self.assertIn("mvp_and_proportions", audit(d)["blocking"])
+
+    def test_missing_contract_blocks_even_if_all_other_gates_pass(self):
+        d=self.manifest()
+        del d["proportion_review"]
+        self.check_blocked(d)
+
+    def test_local_pass_does_not_mask_global_regression(self):
+        d=self.manifest()
+        d["proportion_review"]["measurements"]["whole"]["final"]=1.3
+        self.check_blocked(d)
+
+    def test_missing_cross_part_ratio_and_stale_candidate_block(self):
+        d=self.manifest()
+        del d["proportion_review"]["required"]["relative"]
+        del d["proportion_review"]["measurements"]["relative"]
+        self.check_blocked(d)
+        d=self.manifest()
+        d["proportion_review"]["candidate"]="old-model"
+        self.check_blocked(d)
+
+    def test_unknown_reference_and_absent_before_block(self):
+        d=self.manifest()
+        d["proportion_review"]["required"]["whole"]["reference_method"]="uncalibrated-photo"
+        self.check_blocked(d)
+        d=self.manifest()
+        del d["proportion_review"]["measurements"]["whole"]["before"]
+        self.check_blocked(d)
+
+    def test_coarse_model_pass_cannot_replace_final_and_nan_fails(self):
+        d=self.manifest()
+        d["proportion_review"]["measurements"]["whole"]["final"]=float("nan")
+        self.check_blocked(d)
+        d=self.manifest()
+        d["proportion_review"]["measurements"]["whole"]["blockout"]=1.0
+        self.check_blocked(d)
+
+    def test_complete_contract_passes(self):
+        self.assertEqual(audit(self.manifest())["state"],"record-complete")
+
+    def test_single_element_build_and_distinct_evidence(self):
+        d=self.manifest()
+        r=d["proportion_review"]
+        r.update(workflow="build",scope="single-element")
+        del r["baseline_id"]
+        for k in ("part","relative"):
+            del r["required"][k]
+            del r["measurements"][k]
+        del r["measurements"]["whole"]["before"]
+        self.assertEqual(audit(d)["state"],"record-complete")
+        r["measurements"]["whole"]["final_evidence"]=r["measurements"]["whole"]["blockout_evidence"]
+        self.check_blocked(d)

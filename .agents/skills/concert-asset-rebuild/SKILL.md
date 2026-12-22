@@ -2,7 +2,7 @@
 name: concert-asset-rebuild
 description: Build, revise, and verify editable 3D models or scenes in Blender, from individual components to large multi-zone environments. Use for reference research, modeling from photos or dimensions, surface ownership, depth layers, proportions and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
 metadata:
-  version: "1.3.15"
+  version: "1.3.16"
 ---
 
 # 通用 Blender 建模与精修
@@ -23,6 +23,8 @@ metadata:
 - **现有模型精修**：复制基线并圈定改动范围；按[精修流程](references/revision-workflow.md)定位误差，再对编辑区走完粗分色、大形、分块、原图材质与叠图流程，复查邻件和保护区。只改一处时，「从头核对」不等于重建整个资产。
 
 两条路径都按下列步骤执行；任一适用项失败、缺证据或未复验，只算候选，不得当成品发布。
+
+**全局比例回归是每次修改的强制关卡。** 不论改整个模型、单件、材质还是细节，开工先按[全局比例与局部回归](references/proportion-regression.md)冻结比例表：整体外包轮廓、各主要部件自身长宽高、跨部件及相对整体的比例、相连区域的位置关系。局部要求只限制施工范围，不缩减整体验收范围；已保留的网格可能原本就错，哈希不变、接合通过、局部更像或仅有前后图均不能替代整体验收。先读原始证据、确定目标区间和统一尺度，再改裸模；每轮核主视角及受影响机位，最后必须从复开的实际成品重新量测，运行自动关卡。未校准的参考仅能用于趋势，不写成精确通过；如整体原有问题超出授权改动范围，保留并明确请用户确认，不能擅改或假称已验。
 
 **多图先用于建模和精修，不是只在最后验收。** 有多张实拍时，动网格前先完成[多图建模与迭代](references/multiview-modeling.md)：拆分施工图与独立留出图，在锁定的机位上标明每张施工图实际约束哪些部位及属性。先校正主视图的可见大形，再在同一三维模型里用其他可靠机位补深度、转折和不可见面；每轮修改都回查主视图与受影响机位。没有实际修改与回查记录，仅拿旧版做多图叠比称为「诊断」，不能算完成这一阶段。候选冻结后，才用留出图独立验收。
 

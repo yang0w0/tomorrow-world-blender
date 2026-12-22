@@ -35,6 +35,48 @@ def bounded_px(value, limit=None):
             and (limit is None or value <= limit))
 
 
+def proportion_issue(manifest):
+    """Require measured, source-bound whole and local ratios, not a generic pass."""
+    review = manifest.get("proportion_review")
+    if (not isinstance(review, dict) or review.get("candidate") != manifest["candidate"]
+            or review.get("workflow") not in ("build", "revision")
+            or review.get("scope") not in ("assembled", "single-element")
+            or not all(nonempty(review.get(k)) for k in ("scope_evidence", "frozen_plan_evidence"))):
+        return "requires a frozen proportion plan and exact candidate"
+    revision = review["workflow"] == "revision"
+    if revision and (not nonempty(review.get("baseline_id")) or
+                     review["baseline_id"] == manifest["candidate"]):
+        return "revision requires a distinct baseline version"
+    requirements, measurements = review.get("required"), review.get("measurements")
+    if (not isinstance(requirements, dict) or not requirements
+            or not isinstance(measurements, dict) or set(requirements) != set(measurements)):
+        return "requires all frozen proportion measurements"
+    kinds = set()
+    for key, spec in requirements.items():
+        if (not nonempty(key) or not isinstance(spec, dict)
+                or spec.get("kind") not in ("overall", "part", "relative")
+                or not all(nonempty(spec.get(k)) for k in ("basis", "source"))
+                or spec.get("reference_method") not in ("locked-view", "measured-dimensions", "explicit-design")
+                or not bounded_px(spec.get("min")) or not bounded_px(spec.get("max"))
+                or spec["min"] > spec["max"]):
+            return f"proportion {key}: need a reliable reference, common ratio basis and prefixed interval"
+        kinds.add(spec["kind"])
+        row = measurements[key]
+        if not isinstance(row, dict) or row.get("status") != "pass":
+            return f"proportion {key}: failed or unverified"
+        for stage in (("before", "blockout", "final") if revision else ("blockout", "final")):
+            value = row.get(stage)
+            if (not bounded_px(value) or not nonempty(row.get(stage + "_evidence"))
+                    or (stage != "before" and not spec["min"] <= value <= spec["max"])):
+                return f"proportion {key}: {stage} measurement missing or outside the frozen interval"
+        if row["blockout_evidence"] == row["final_evidence"]:
+            return f"proportion {key}: final requires a fresh measurement"
+    required_kinds = {"overall", "part", "relative"} if review["scope"] == "assembled" else {"overall"}
+    if not required_kinds <= kinds:
+        return "proportion review lacks whole, part, or cross-part coverage"
+    return None
+
+
 def photo_check_issue(manifest, row):
     needed, checks = manifest.get("required_photo_checks"), row.get("photo_checks")
     scopes = manifest.get("required_photo_scopes")
@@ -147,6 +189,8 @@ def audit(manifest, load_multiview=None):
                 issue = "must pass with review evidence"
         elif state != "not-applicable" or not isinstance(reason,str) or not reason.strip() or not has_evidence:
             issue = "record why it is out of scope and cite the scope evidence"
+        if not issue and name == "mvp_and_proportions":
+            issue = proportion_issue(manifest)
         if not issue and name == "matched_view_geometry" and flags["photo_reference_in_scope"]:
             issue = photo_check_issue(manifest, row)
         if (not issue and name == "component_and_junction_geometry" and

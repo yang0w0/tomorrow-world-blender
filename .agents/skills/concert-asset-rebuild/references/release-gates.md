@@ -1,6 +1,6 @@
 # 逐关验收：所有适用项通过才可交付
 
-**角色专项验收。** 涉及角色形体、接合和落地时，第 2、3、6 关须附[角色体块、软连接与接地证据](character-form-junctions.md)，分别核比例、宽厚、连续性、接触平面和是否真的有厚度。局部修改须复查被关联的已通过部位。
+**角色专项验收。** 涉及角色形体、接合和落地时，第 2、3、6 关须附[角色体块、软连接与接地证据](character-form-junctions.md)，分别核比例、宽厚、连续性、接触平面和是否真的有厚度。局部修改须复查被关联的已通过部位。所有建造、精修提交均必须附[比例回归记录](proportion-regression.md)，第 2 关自动检查完整性、基线与候选绑定、裸模和最终实际值是否分别进入冻结区间；没有记录、只有局部数据或旧记录不能通过。
 
 开始前冻结验收范围、参考与角度、局部误差预算和性能目标；以版本或校验值标识待验工程。每关只有「通过」「失败」「未验」「不适用」；后两种不是通过。只有预先明确不在范围的条件项可以标「不适用」，并给出范围证据和理由；不能因为困难、缺图、测不了或数据不好看就免验。
 
@@ -26,7 +26,7 @@
 
 **照片交付关卡。** 在冻结范围时列出必验的「机位 × 区域」编号。保持原始画幅，先用不参与精修的稳定地标配准并记录残差；近似共面的图案可用分布在外框的四个非共线点作平面变换，不能把同一个变换套给有深度的其他部件。输出可见实拍描线、同机位同尺度的模型图、实际叠图、遮挡标注和局部差异判定。每个区域单独给结果，不能用总平均掩盖错位。确认遮挡的边段不得硬描或计入分母；全遮挡的机位×局部只写入排除清单与理由，不列入该机位必验编号。若有可见部分，记录遮挡掩膜与可见边段的独立结论，可见项达标即可通过。保留其他机位的可见证据。发送验收预览时，随图一并标明结果和剩余差异。
 
-用 `python scripts/review_release.py manifest.json` 做交付记录检查。清单中 `candidate` 为此次候选版本或摘要，`scope` 明确声明 `appearance_in_scope`、`animated_in_scope`、`strict_photo_match`、`interactive_in_scope` 以及 `photo_reference_in_scope`，共五个布尔值。涉及几何层级且有定量依据时，按[层级记录格式](depth-relations.md)填入 depth_ids 和 depth_checks。只有定性证据时逐对记录已知与未知，不能将未测退距判作通过。九关 ID 见下方，每条记录需有 `status` 和非空 `evidence`（记录、图或测试报告编号）；条件项范围外必须 `"status":"not-applicable"` 并附 `reason` 和范围证据。
+用 `python scripts/review_release.py manifest.json` 做交付记录检查。清单必须包括按[比例回归记录格式](proportion-regression.md)填写的 `proportion_review`（旧清单作为历史记录保留，重验时补齐）。清单中 `candidate` 为此次候选版本或摘要，`scope` 明确声明 `appearance_in_scope`、`animated_in_scope`、`strict_photo_match`、`interactive_in_scope` 以及 `photo_reference_in_scope`，共五个布尔值。涉及几何层级且有定量依据时，按[层级记录格式](depth-relations.md)填入 depth_ids 和 depth_checks。只有定性证据时逐对记录已知与未知，不能将未测退距判作通过。九关 ID 见下方，每条记录需有 `status` 和非空 `evidence`（记录、图或测试报告编号）；条件项范围外必须 `"status":"not-applicable"` 并附 `reason` 和范围证据。
 
 ```
 reference_and_scope
@@ -57,3 +57,7 @@ reopen_and_package
 默认运行只判断正式验收。证据不足且用户明确允许预览时，可另运行 `python scripts/review_release.py manifest.json --editable-handoff`。先验证文件可以重新打开，在清单中加入 `editable_handoff`：`status: "editable-estimate"`、同版 `candidate`、`authorization`、`artifact`、`assumptions`、`uncertainty`、`edit_control`。收件人应能在文件中找到单件或成组控制，改动可撤销。该模式保留原验收状态和阻塞项，不能把候选发为已验成品，也不自动授权公开发布。
 
 严格复刻时，`independent_multiview` 还要填写 `record`（清单同目录内证据 JSON 的相对路径）；脚本实际执行严格多视角记录校验，不能手写「通过」跳过。退出 1 表示至少一关阻断，退出 2 表示记录不合法。脚本检查人工审查记录，不自己判断叠图长得像不像；人工需打开清单引用的证据。不把未经授权的实拍资料随项目发布。
+
+### 用户指定正式版本与实物验收
+
+用户明确指定一个可编辑候选为正式项目版本时，可记录该指定，发布同一文件摘要与限制说明；独立保留逐关真实状态和候选原始 QA。指定是交付选择，不把未校准、未通过或不可见的项目改写为实物验收通过，也不成为后续精修跳过新一轮回归的理由。
