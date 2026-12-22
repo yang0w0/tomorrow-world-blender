@@ -18,3 +18,11 @@ git submodule update --init --recursive
 ```
 
 GitHub Releases 中的模型按[下载清单](明日世界/releases/)另取。工作素材、备份与本地制作目录留在本机。评审文件和独立轨道均单独存放，未替换总装。
+
+## 罗曼 101 · 正式独立模型
+
+| 角色 | 用户确认正式版 | 工程与配套文件 |
+| --- | --- | --- |
+| 咘蓝朵（Brando） | R13 · 2026-12-22 | [下载与说明](https://github.com/yang0w0/tomorrow-world-blender/tree/db003c09c71cf667fec3072f44ca46e406dcd5cc/Roman101/Brando-R13-UserFit) |
+
+用户确认的正式版本保留历史工程，不等同实拍测绘验收。
