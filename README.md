@@ -30,3 +30,10 @@ GitHub Releases 中的模型按[下载清单](明日世界/releases/)另取。�
 | 没柿哒（Okk） | R04b · 2026-12-22 | [下载与说明](Roman101/Okk-R04b-LongPile/) |
 
 用户确认的正式版本保留历史工程，不等同实拍测绘验收。
+
+
+## 《闪电》终场 · 22只玩偶总装
+
+- [R03b 完整可编辑 Blender 工程及配套文件](https://github.com/yang0w0/tomorrow-world-blender/releases/tag/beijing-lightning-finale-r03b-20261222)（独立 Release，不替换正式主舞台源工程）。
+- [复现脚本、角色来源与 QA](https://github.com/yang0w0/tomorrow-world-blender/tree/deliveries/beijing-lightning-lineup-r03b/明日世界/lightning-finale-r03b)。
+- 22 只角色为可编辑单排布局；大屏和中控为自制预览画面/独立输入，原现场媒体与授权音轨待替换。
