@@ -1,4 +1,6 @@
-# Welcome R03 — Editable review candidate
+# Welcome R03 — User-designated official editable version
+
+**用户确认正式交付：2026-12-22。** 本次确认的是模型版本，不代表实物多机位测绘通过；原始 QA、正式验收 HOLD 及可编辑交付记录保持不变。
 
 Model: `Welcome-R03-EggBody.blend`
 
