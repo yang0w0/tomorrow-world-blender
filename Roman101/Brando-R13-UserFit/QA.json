@@ -1,0 +1,199 @@
+{
+  "baseline_sha256": "088fb7024c4338414466cb660183b75f0cd471b18fea6f8d7ebd0d2cfec290f1",
+  "parameters": {
+    "headWidth": 86,
+    "headHeight": 104,
+    "headDepth": 94,
+    "faceHeight": 100,
+    "eyeSpacing": 90,
+    "eyeSize": 100,
+    "bellySquare": 0,
+    "bellyWidth": 104,
+    "legJoin": 113
+  },
+  "modified": [
+    {
+      "name": "Blue drooping eyelid +1",
+      "category": "eye"
+    },
+    {
+      "name": "Blue drooping eyelid -1",
+      "category": "eye"
+    },
+    {
+      "name": "Forehead ice pointed marking",
+      "category": "face"
+    },
+    {
+      "name": "Head side plush point +1",
+      "category": "head"
+    },
+    {
+      "name": "Head side plush point -1",
+      "category": "head"
+    },
+    {
+      "name": "Ice lightning horn +1",
+      "category": "headAttach"
+    },
+    {
+      "name": "Ice lightning horn -1",
+      "category": "headAttach"
+    },
+    {
+      "name": "Ivory sclera +1",
+      "category": "eye"
+    },
+    {
+      "name": "Ivory sclera -1",
+      "category": "eye"
+    },
+    {
+      "name": "Lower dark pupil +1",
+      "category": "eye"
+    },
+    {
+      "name": "Lower dark pupil -1",
+      "category": "eye"
+    },
+    {
+      "name": "Pale embroidered brow mark +1",
+      "category": "eyeTrim"
+    },
+    {
+      "name": "Pale embroidered brow mark -1",
+      "category": "eyeTrim"
+    },
+    {
+      "name": "Pink cheek nuance +1",
+      "category": "eyeTrim"
+    },
+    {
+      "name": "Pink cheek nuance -1",
+      "category": "eyeTrim"
+    },
+    {
+      "name": "Separate fabric hood | scalloped fringe",
+      "category": "head"
+    },
+    {
+      "name": "Suit | continuous torso and two tapered cloth legs",
+      "category": "suit"
+    },
+    {
+      "name": "Tail dorsal padded crest 01",
+      "category": "headAttach"
+    },
+    {
+      "name": "Tail dorsal padded crest 02",
+      "category": "headAttach"
+    },
+    {
+      "name": "Tail dorsal padded crest 03",
+      "category": "headAttach"
+    },
+    {
+      "name": "Tail dorsal padded crest 04",
+      "category": "headAttach"
+    },
+    {
+      "name": "Wide scalloped ivory grin",
+      "category": "face"
+    }
+  ],
+  "removed": [
+    "Sewn fabric toe lobe +1.1",
+    "Sewn fabric toe lobe +1.2",
+    "Sewn fabric toe lobe +1.3",
+    "Sewn fabric toe lobe -1.1",
+    "Sewn fabric toe lobe -1.2",
+    "Sewn fabric toe lobe -1.3",
+    "Sewn fabric toe lobe +1.1 | directional pile",
+    "Sewn fabric toe lobe +1.2 | directional pile",
+    "Sewn fabric toe lobe +1.3 | directional pile",
+    "Sewn fabric toe lobe -1.1 | directional pile",
+    "Sewn fabric toe lobe -1.2 | directional pile",
+    "Sewn fabric toe lobe -1.3 | directional pile"
+  ],
+  "claw_contact": [
+    {
+      "name": "Soft claw tip +1.1",
+      "translation": [
+        -1.2218570191180333e-05,
+        0.02982231043279171,
+        0.020420514047145844
+      ],
+      "old_root_to_paw": 0.023406898602843285,
+      "new_root_to_paw": 0.011540576815605164
+    },
+    {
+      "name": "Soft claw tip +1.2",
+      "translation": [
+        -0.0024490731302648783,
+        0.06886120140552521,
+        0.04972250759601593
+      ],
+      "old_root_to_paw": 0.054174553602933884,
+      "new_root_to_paw": 0.006415096577256918
+    },
+    {
+      "name": "Soft claw tip +1.3",
+      "translation": [
+        -0.04375489801168442,
+        0.0437932163476944,
+        0.04497508332133293
+      ],
+      "old_root_to_paw": 0.0672297477722168,
+      "new_root_to_paw": 0.008442739956080914
+    },
+    {
+      "name": "Soft claw tip -1.1",
+      "translation": [
+        0.06527721881866455,
+        0.037870921194553375,
+        -0.0585385300219059
+      ],
+      "old_root_to_paw": 0.08587892353534698,
+      "new_root_to_paw": 0.008978793397545815
+    },
+    {
+      "name": "Soft claw tip -1.2",
+      "translation": [
+        0.0033715968020260334,
+        0.09283467382192612,
+        -0.07722452282905579
+      ],
+      "old_root_to_paw": 0.06736021488904953,
+      "new_root_to_paw": 0.004409745801240206
+    },
+    {
+      "name": "Soft claw tip -1.3",
+      "translation": [
+        -0.001223455648869276,
+        0.03069719858467579,
+        -0.02561372146010399
+      ],
+      "old_root_to_paw": 0.02623498998582363,
+      "new_root_to_paw": 0.01004663947969675
+    }
+  ],
+  "fur": [
+    {
+      "name": "Head side plush point +1 | directional pile",
+      "moved": 3400
+    },
+    {
+      "name": "Head side plush point -1 | directional pile",
+      "moved": 3400
+    },
+    {
+      "name": "Separate fabric hood | scalloped fringe | directional pile",
+      "moved": 35000
+    },
+    {
+      "name": "Suit | continuous torso and two tapered cloth legs | directional pile",
+      "moved": 49173
+    }
+  ],
+  "output_sha256": "cc76d10f41b0443cd0b8ed8da5740cd358562eb0e750a5f031d849946f3f705f"
+}
