@@ -1,0 +1,62 @@
+{
+  "input_sha256": "8792a112df1f405cb4dff64666fb5e8288394c082f46af06c4d1c9baa3c5b37b",
+  "sha256": "b999c0b2b7d89fdf70acf7664a2bd20fc124483b81733c6f7a63214476304a0a",
+  "reopened": true,
+  "leg_and_sole_vertices_below_z_0_49_preserved": true,
+  "crest_buried_counts": [
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      11,
+      6
+    ],
+    [
+      12,
+      6
+    ],
+    [
+      13,
+      6
+    ]
+  ],
+  "evidence": "user green outline, supplied PDF pages 34\u201337 thumbnail only; shape/eye edit uncalibrated",
+  "photo_calibrated": false
+}

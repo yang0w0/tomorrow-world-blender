@@ -1,0 +1,2 @@
+# 咘蓝朵 R11b
+Editable Blender 5.2 candidate. Straightened lower torso silhouette and reduced hip bulges; slightly broadened and shortened hood, adjusted eye scale. User-provided green outline and PDF thumbnail only, no web reference photos. Exact real-photo acceptance not claimed. Model SHA256 b999c0b2b7d89fdf70acf7664a2bd20fc124483b81733c6f7a63214476304a0a. Prior revision retained.
