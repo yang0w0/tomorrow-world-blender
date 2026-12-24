@@ -1,11 +1,15 @@
 ---
 name: concert-asset-rebuild
-description: Build, revise, and verify editable 3D models or scenes in Blender, from individual components to large multi-zone environments. Use for reference research, modeling from photos or dimensions, surface ownership, depth layers, proportions and junctions, materials, lighting and animation, rendering, viewport performance, and versioned handoff across projects.
+description: Build, revise, and verify editable 3D models or scenes in Blender, from individual components to large multi-zone environments. Use for reference research, modeling from photos or dimensions, surface ownership, depth layers, proportions and junctions, materials, lighting and animation, render preflight, post-production planning, multilayer EXR and reversible compositing, viewport performance, and versioned handoff across projects.
 metadata:
-  version: "1.3.17"
+  version: "1.3.19"
 ---
 
 # 通用 Blender 建模与精修
+
+**按任务进入渲染流程。** 建模时若后续要独立选区、调光或替换部件，分件前读[后期可编辑性规划](references/post-editability.md)。优化画质、判断成本或准备成片时读[渲染前检查](references/render-preflight.md)。需要分层输出或可逆后期时读[多通道与合成](references/passes-compositing.md)。仅做渲染或后期时直接走对应模块，保护原构图、几何、灯光和材质，未涉及的建模步骤不重复执行。
+
+**区分规划、检查、试渲和正式输出。** 仅讨论时只给方案。只读检查不写工程。禁止渲染时不触发任何渲染，包括预览、局部和动画测试。仅授权试渲时交对比与预算后停止。用户要求先确认时，取得确认再正式输出。已明确授权且没有等待要求时按约定范围执行。
 
 **开工检查：先核文件和指定证据。** 精修先记录基线的版本、路径、SHA-256、兼容的 Blender 版本，实际复开确认后复制到新版本；列出本轮须保护的部位。用户提供 PDF、图册等文件时，必须在建模前打开并检查有关页的原始图像，记录页码、目标版本、实物照片／手绘、可约束的部位与视角、缺失信息。仅有文件名、索引或低清缩略图不等于已完成比例核对。用户指定只用某份参考时，不擅自加入外部图像；该参考无法读取或缺少清晰有效视图，先恢复文件或请求补充，仅推进有用户授权且已有明确证据的独立改动，不凭默认体块假定尺寸。用户手绘修形标记是明确的设计要求，与实物测量证据分开记录；后续验收仍按适用的对照关卡执行。**公开交付的资料隔离：** 用户提供或收集的参考原图、PDF、视频帧、裁切、描边标注、含原图的对照板及其嵌入／打包副本均标记为 PRIVATE；不得发布到公共仓库。公开版本仅包含自制模型、模型渲染、脚本和不含参考像素的说明／数值记录。发布前检查文件清单、Blender 打包图像和引用，发现参考原图即停止该文件上传；私人审图材料另外交付。
 
